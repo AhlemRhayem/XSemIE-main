@@ -1,0 +1,41 @@
+[
+  {
+    "file": "457361_on_the_campaign_trail_june_2012.txt",
+    "title": "On the campaign trail, June 2012",
+    "url": "https://en.wikinews.org/wiki/On_the_campaign_trail,_June_2012",
+    "published": "2024-12-18T15:43:15Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Political Event": 1
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 16847
+  },
+  {
+    "file": "3017619_wikinews_interviews_australian_fusion_party_president_drew_w.txt",
+    "title": "Wikinews interviews Australian Fusion Party President Drew Wolfendale",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Australian_Fusion_Party_President_Drew_Wolfendale",
+    "published": "2026-01-04T15:25:31Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Geopolitical Event": 1
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 7772
+  },
+  {
+    "file": "202751_glenn_beck_to_hold_controversial_restoring_honor_rally_at_li.txt",
+    "title": "Glenn Beck to hold controversial 'Restoring Honor' rally at Lincoln Memorial",
+    "url": "https://en.wikinews.org/wiki/Glenn_Beck_to_hold_controversial_%27Restoring_Honor%27_rally_at_Lincoln_Memorial",
+    "published": "2026-04-18T15:31:24Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Political Event": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 5931
+  }
+]

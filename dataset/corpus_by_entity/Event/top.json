@@ -1,0 +1,341 @@
+[
+  {
+    "file": "202751_glenn_beck_to_hold_controversial_restoring_honor_rally_at_li.txt",
+    "title": "Glenn Beck to hold controversial 'Restoring Honor' rally at Lincoln Memorial",
+    "url": "https://en.wikinews.org/wiki/Glenn_Beck_to_hold_controversial_%27Restoring_Honor%27_rally_at_Lincoln_Memorial",
+    "published": "2026-04-18T15:31:24Z",
+    "entity_mentions": 19,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Event": 19
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 5931
+  },
+  {
+    "file": "3000453_england_staffordshire_town_celebrates_lgbtq_pride_despite_fu.txt",
+    "title": "England: Staffordshire town celebrates LGBTQ+ pride despite funding issues",
+    "url": "https://en.wikinews.org/wiki/England:_Staffordshire_town_celebrates_LGBTQ%2B_pride_despite_funding_issues",
+    "published": "2024-12-25T16:21:14Z",
+    "entity_mentions": 17,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Event": 17
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 5943
+  },
+  {
+    "file": "69464_uks_radio_1_big_weekend_closes_sinister_plot_game_continues.txt",
+    "title": "UK's Radio 1 \"Big Weekend\" closes, sinister plot game continues",
+    "url": "https://en.wikinews.org/wiki/UK%27s_Radio_1_%22Big_Weekend%22_closes,_sinister_plot_game_continues",
+    "published": "2024-12-19T04:30:19Z",
+    "entity_mentions": 17,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Event": 17
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 6996
+  },
+  {
+    "file": "43264_four_incidents_occur_at_australian_reactor_in_a_week.txt",
+    "title": "Four incidents occur at Australian reactor in a week",
+    "url": "https://en.wikinews.org/wiki/Four_incidents_occur_at_Australian_reactor_in_a_week",
+    "published": "2024-12-18T12:11:22Z",
+    "entity_mentions": 16,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Incident": 16
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 4336
+  },
+  {
+    "file": "143539_thirteen_dead_several_wounded_in_fort_hood_texas_shooting.txt",
+    "title": "Thirteen dead, several wounded in Fort Hood, Texas shooting",
+    "url": "https://en.wikinews.org/wiki/Thirteen_dead,_several_wounded_in_Fort_Hood,_Texas_shooting",
+    "published": "2024-12-19T03:45:11Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Event": 4,
+      "Happening": 1,
+      "Incident": 9
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 11686
+  },
+  {
+    "file": "212316_author_amy_scobee_recounts_abuse_as_scientology_executive.txt",
+    "title": "Author Amy Scobee recounts abuse as Scientology executive",
+    "url": "https://en.wikinews.org/wiki/Author_Amy_Scobee_recounts_abuse_as_Scientology_executive",
+    "published": "2024-12-18T09:45:40Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Event": 9,
+      "Incident": 5
+    },
+    "distinct_entities_in_article": 16,
+    "char_count": 54319
+  },
+  {
+    "file": "99084_wikinews_international_report_anonymous_holds_anti_scientolo.txt",
+    "title": "Wikinews international report: \"Anonymous\" holds anti-Scientology protests worldwide",
+    "url": "https://en.wikinews.org/wiki/Wikinews_international_report:_%22Anonymous%22_holds_anti-Scientology_protests_worldwide",
+    "published": "2024-12-19T05:21:47Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Event": 11,
+      "Incident": 3
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 40832
+  },
+  {
+    "file": "3022940_russian_art_night_in_crimea_wikinews_interviews_traveler_vik.txt",
+    "title": "Russian \"Art Night\" in Crimea: Wikinews interviews Traveler Viktor Pinchuk",
+    "url": "https://en.wikinews.org/wiki/Russian_%22Art_Night%22_in_Crimea:_Wikinews_interviews_Traveler_Viktor_Pinchuk",
+    "published": "2026-01-18T16:43:35Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Event": 10,
+      "Incident": 1
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 18956
+  },
+  {
+    "file": "44459_report_into_whether_australian_big_brother_breached_online_c.txt",
+    "title": "Report into whether Australian Big Brother breached online content laws to be handed down today",
+    "url": "https://en.wikinews.org/wiki/Report_into_whether_Australian_Big_Brother_breached_online_content_laws_to_be_handed_down_today",
+    "published": "2014-03-16T16:13:21Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Incident": 10
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2764
+  },
+  {
+    "file": "470481_african_olympians_and_paralympians_prepare_for_their_london_.txt",
+    "title": "African Olympians and Paralympians prepare for their London odyssey",
+    "url": "https://en.wikinews.org/wiki/African_Olympians_and_Paralympians_prepare_for_their_London_odyssey",
+    "published": "2024-12-18T03:09:30Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Event": 8,
+      "Happening": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 9639
+  },
+  {
+    "file": "1491471_india_and_pakistan_accuse_each_other_of_ceasefire_violation.txt",
+    "title": "India and Pakistan accuse each other of ceasefire violation",
+    "url": "https://en.wikinews.org/wiki/India_and_Pakistan_accuse_each_other_of_ceasefire_violation",
+    "published": "2024-12-18T12:57:54Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Happening": 1,
+      "Incident": 8
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 2107
+  },
+  {
+    "file": "1812774_wikinews_2014_an_original_reporting_year_in_review.txt",
+    "title": "Wikinews 2014: An 'Original reporting' year in review",
+    "url": "https://en.wikinews.org/wiki/Wikinews_2014:_An_%27Original_reporting%27_year_in_review",
+    "published": "2024-12-19T05:15:06Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Event": 9
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 9837
+  },
+  {
+    "file": "938196_wikinews_interviews_academic_simon_licen_about_attitudes_tow.txt",
+    "title": "Wikinews interviews academic Simon Ličen about attitudes towards US Paralympics",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_academic_Simon_Li%C4%8Den_about_attitudes_towards_US_Paralympics",
+    "published": "2024-12-19T05:27:59Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Event": 9
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 9287
+  },
+  {
+    "file": "13860_coordinated_terrorist_attack_hits_london.txt",
+    "title": "Coordinated terrorist attack hits London",
+    "url": "https://en.wikinews.org/wiki/Coordinated_terrorist_attack_hits_London",
+    "published": "2024-12-17T16:04:28Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Event": 2,
+      "Incident": 6
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 11804
+  },
+  {
+    "file": "8229_freelance_reporter_fired_from_boston_globe_for_adding_fictit.txt",
+    "title": "Freelance reporter fired from Boston Globe for adding fictitious details to story",
+    "url": "https://en.wikinews.org/wiki/Freelance_reporter_fired_from_Boston_Globe_for_adding_fictitious_details_to_story",
+    "published": "2024-12-18T12:15:02Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Event": 4,
+      "Incident": 4
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 3579
+  },
+  {
+    "file": "2878799_millions_dont_turn_up_to_storm_us_airbase_for_extraterrestri.txt",
+    "title": "Millions don't turn up to 'storm' US airbase for extraterrestrial evidence",
+    "url": "https://en.wikinews.org/wiki/Millions_don%27t_turn_up_to_%27storm%27_US_airbase_for_extraterrestrial_evidence",
+    "published": "2024-12-18T14:52:27Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Event": 7,
+      "Incident": 1
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 2666
+  },
+  {
+    "file": "74522_anthrocon_2007_draws_thousands_to_pittsburgh_for_furry_weeke.txt",
+    "title": "Anthrocon 2007 draws thousands to Pittsburgh for furry weekend",
+    "url": "https://en.wikinews.org/wiki/Anthrocon_2007_draws_thousands_to_Pittsburgh_for_furry_weekend",
+    "published": "2024-12-18T03:23:35Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Event": 8
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 11986
+  },
+  {
+    "file": "19236_dance_party_broken_up_by_police_in_utah_usa.txt",
+    "title": "Dance party broken up by police in Utah, USA",
+    "url": "https://en.wikinews.org/wiki/Dance_party_broken_up_by_police_in_Utah,_USA",
+    "published": "2024-12-17T16:04:54Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Event": 8
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 6318
+  },
+  {
+    "file": "202496_apple_to_hold_media_event_on_september_1_may_update_ipods_an.txt",
+    "title": "Apple to hold media event on September 1, may update iPods and Apple TV",
+    "url": "https://en.wikinews.org/wiki/Apple_to_hold_media_event_on_September_1,_may_update_iPods_and_Apple_TV",
+    "published": "2024-12-18T03:25:39Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Event": 8
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 1809
+  },
+  {
+    "file": "104459_wikinews_interviews_flame_about_special_effects_at_new_zeala.txt",
+    "title": "Wikinews interviews Flame about special effects at New Zealand's Rock2Wgtn festival",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Flame_about_special_effects_at_New_Zealand%27s_Rock2Wgtn_festival",
+    "published": "2024-12-19T05:24:27Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Event": 8
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 9003
+  },
+  {
+    "file": "737213_fifth_expo_gastronomia_finishes_in_caracas.txt",
+    "title": "Fifth Expo Gastronomía finishes in Caracas",
+    "url": "https://en.wikinews.org/wiki/Fifth_Expo_Gastronom%C3%ADa_finishes_in_Caracas",
+    "published": "2024-12-18T11:49:06Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Event": 8
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1560
+  },
+  {
+    "file": "398898_australian_archer_alice_ingley_readies_for_potential_olympic.txt",
+    "title": "Australian archer Alice Ingley readies for potential Olympic spot",
+    "url": "https://en.wikinews.org/wiki/Australian_archer_Alice_Ingley_readies_for_potential_Olympic_spot",
+    "published": "2024-12-18T09:39:17Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Event": 8
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 2841
+  },
+  {
+    "file": "34074_preparations_for_inaugural_bathurst_international_motor_fest.txt",
+    "title": "Preparations for inaugural Bathurst International Motor Festival begin",
+    "url": "https://en.wikinews.org/wiki/Preparations_for_inaugural_Bathurst_International_Motor_Festival_begin",
+    "published": "2024-12-18T16:12:22Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Event": 8
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 1911
+  },
+  {
+    "file": "101247_scientology_protest_group_celebrates_founders_birthday_world.txt",
+    "title": "Scientology protest group celebrates founder's birthday worldwide",
+    "url": "https://en.wikinews.org/wiki/Scientology_protest_group_celebrates_founder%27s_birthday_worldwide",
+    "published": "2024-12-19T02:42:09Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Event": 5,
+      "Happening": 1,
+      "Incident": 1
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 32120
+  },
+  {
+    "file": "120875_500_stranded_melon_headed_whales_rescued_in_philippine_bay.txt",
+    "title": "500 stranded melon-headed whales rescued in Philippine bay",
+    "url": "https://en.wikinews.org/wiki/500_stranded_melon-headed_whales_rescued_in_Philippine_bay",
+    "published": "2024-12-18T02:59:41Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Event": 3,
+      "Incident": 2,
+      "Occurrence": 2
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 16725
+  }
+]

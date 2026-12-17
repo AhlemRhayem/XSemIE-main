@@ -1,0 +1,336 @@
+[
+  {
+    "file": "79948_a_1_year_long_strike_against_fmc_novamed_women_workers_alleg.txt",
+    "title": "A 1-year long strike against FMC Novamed: Women workers allege unfair treatment",
+    "url": "https://en.wikinews.org/wiki/A_1-year_long_strike_against_FMC_Novamed:_Women_workers_allege_unfair_treatment",
+    "published": "2024-12-18T03:02:51Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 12
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 5201
+  },
+  {
+    "file": "270045_hundreds_of_thousands_of_british_public_sector_workers_strik.txt",
+    "title": "Hundreds of thousands of British public sector workers strike over planned pension changes",
+    "url": "https://en.wikinews.org/wiki/Hundreds_of_thousands_of_British_public_sector_workers_strike_over_planned_pension_changes",
+    "published": "2024-12-18T12:50:25Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 11
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 3671
+  },
+  {
+    "file": "238937_uk_jobcentre_call_centre_staff_on_48_hour_strike.txt",
+    "title": "UK Jobcentre call centre staff on 48-hour strike",
+    "url": "https://en.wikinews.org/wiki/UK_Jobcentre_call_centre_staff_on_48-hour_strike",
+    "published": "2024-12-19T04:18:00Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Strike": 4,
+      "Industrial Action": 4,
+      "Strike Action": 2
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3765
+  },
+  {
+    "file": "3014830_trainmen_and_engineers_go_on_statewide_strike_in_new_jersey_.txt",
+    "title": "Trainmen and engineers go on statewide strike in New Jersey, first time in 42 years",
+    "url": "https://en.wikinews.org/wiki/Trainmen_and_engineers_go_on_statewide_strike_in_New_Jersey,_first_time_in_42_years",
+    "published": "2025-10-19T01:35:08Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 10
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3437
+  },
+  {
+    "file": "278662_la_liga_fixtures_face_delay_due_to_players_strike.txt",
+    "title": "La Liga fixtures face delay due to players' strike",
+    "url": "https://en.wikinews.org/wiki/La_Liga_fixtures_face_delay_due_to_players%27_strike",
+    "published": "2024-12-18T13:37:53Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 10
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2394
+  },
+  {
+    "file": "157477_lufthansa_pilots_begin_strike.txt",
+    "title": "Lufthansa pilots begin strike",
+    "url": "https://en.wikinews.org/wiki/Lufthansa_pilots_begin_strike",
+    "published": "2024-12-18T13:49:54Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 10
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2033
+  },
+  {
+    "file": "261010_australian_airline_qantas_faces_engineers_strike.txt",
+    "title": "Australian airline Qantas faces engineers strike",
+    "url": "https://en.wikinews.org/wiki/Australian_airline_Qantas_faces_engineers_strike",
+    "published": "2024-12-18T09:39:05Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Strike": 7,
+      "Industrial Action": 1,
+      "Strike Action": 1
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 1387
+  },
+  {
+    "file": "123490_interview_with_us_political_activist_and_philosopher_noam_ch.txt",
+    "title": "Interview with US political activist and philosopher Noam Chomsky",
+    "url": "https://en.wikinews.org/wiki/Interview_with_US_political_activist_and_philosopher_Noam_Chomsky",
+    "published": "2024-12-18T13:07:15Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 9
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 15462
+  },
+  {
+    "file": "63922_israeli_website_reports_speculation_over_us_attack_on_iran_i.txt",
+    "title": "Israeli website reports speculation over U.S. attack on Iran in April",
+    "url": "https://en.wikinews.org/wiki/Israeli_website_reports_speculation_over_U.S._attack_on_Iran_in_April",
+    "published": "2020-09-05T01:33:36Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 9
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 4900
+  },
+  {
+    "file": "80655_70000_general_motors_employees_go_on_strike.txt",
+    "title": "70,000 General Motors employees go on strike",
+    "url": "https://en.wikinews.org/wiki/70,000_General_Motors_employees_go_on_strike",
+    "published": "2024-12-18T03:01:48Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 9
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1652
+  },
+  {
+    "file": "488362_uk_border_staff_olympic_strike_abandoned.txt",
+    "title": "UK border staff Olympic strike abandoned",
+    "url": "https://en.wikinews.org/wiki/UK_border_staff_Olympic_strike_abandoned",
+    "published": "2024-12-19T04:25:01Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Strike": 6,
+      "Industrial Action": 1,
+      "Strike Action": 1
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2358
+  },
+  {
+    "file": "140881_uk_royal_mail_workers_vote_in_favour_of_strike_action.txt",
+    "title": "UK Royal Mail workers vote in favour of strike action",
+    "url": "https://en.wikinews.org/wiki/UK_Royal_Mail_workers_vote_in_favour_of_strike_action",
+    "published": "2024-12-19T04:18:56Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Strike": 5,
+      "Strike Action": 3
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 769
+  },
+  {
+    "file": "30695_us_airstrike_targeting_ayman_al_zawahiri_leaves_18_dead_in_p.txt",
+    "title": "U.S. airstrike targeting Ayman al-Zawahiri leaves 18 dead in Pakistani village",
+    "url": "https://en.wikinews.org/wiki/U.S._airstrike_targeting_Ayman_al-Zawahiri_leaves_18_dead_in_Pakistani_village",
+    "published": "2024-12-19T04:11:41Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 8
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 3150
+  },
+  {
+    "file": "99394_writers_guild_of_america_ends_strike.txt",
+    "title": "Writers Guild of America ends strike",
+    "url": "https://en.wikinews.org/wiki/Writers_Guild_of_America_ends_strike",
+    "published": "2024-12-19T05:36:44Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 8
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2473
+  },
+  {
+    "file": "2257260_palestinian_prisoner_khader_adnan_stops_hunger_strike_due_to.txt",
+    "title": "Palestinian prisoner Khader Adnan stops hunger strike, due to be released",
+    "url": "https://en.wikinews.org/wiki/Palestinian_prisoner_Khader_Adnan_stops_hunger_strike,_due_to_be_released",
+    "published": "2024-12-18T15:54:54Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 8
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 1753
+  },
+  {
+    "file": "183053_kke_interview_with_the_greek_communist_party.txt",
+    "title": "KKE: Interview with the Greek Communist Party",
+    "url": "https://en.wikinews.org/wiki/KKE:_Interview_with_the_Greek_Communist_Party",
+    "published": "2024-12-18T13:31:53Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 7
+    },
+    "distinct_entities_in_article": 16,
+    "char_count": 19227
+  },
+  {
+    "file": "38964_employees_of_mumbais_bus_service_best_announce_indefinite_st.txt",
+    "title": "Employees of Mumbai's bus service BEST announce indefinite strike",
+    "url": "https://en.wikinews.org/wiki/Employees_of_Mumbai%27s_bus_service_BEST_announce_indefinite_strike",
+    "published": "2009-07-18T21:10:12Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 7
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1595
+  },
+  {
+    "file": "85697_sabotage_strikes_french_railways.txt",
+    "title": "Sabotage strikes French railways",
+    "url": "https://en.wikinews.org/wiki/Sabotage_strikes_French_railways",
+    "published": "2024-12-19T02:35:53Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Strike": 5,
+      "Work Stoppage": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2775
+  },
+  {
+    "file": "369409_syrian_citizen_journalists_risk_death_targeted_city_of_homs_.txt",
+    "title": "Syrian citizen journalists risk death, targeted; city of Homs facing starvation",
+    "url": "https://en.wikinews.org/wiki/Syrian_citizen_journalists_risk_death,_targeted;_city_of_Homs_facing_starvation",
+    "published": "2024-12-19T03:31:31Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 6
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 15785
+  },
+  {
+    "file": "80747_wikinews_shorts_september_25_2007.txt",
+    "title": "Wikinews Shorts: September 25, 2007",
+    "url": "https://en.wikinews.org/wiki/Wikinews_Shorts:_September_25,_2007",
+    "published": "2024-12-21T06:02:37Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 6
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 3077
+  },
+  {
+    "file": "2474158_russian_jets_carry_out_strikes_in_syria.txt",
+    "title": "Russian jets carry out strikes in Syria",
+    "url": "https://en.wikinews.org/wiki/Russian_jets_carry_out_strikes_in_Syria",
+    "published": "2024-12-19T02:33:17Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 6
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1735
+  },
+  {
+    "file": "7308_talks_held_to_avert_nigerian_oil_production_strike.txt",
+    "title": "Talks held to avert Nigerian oil production strike",
+    "url": "https://en.wikinews.org/wiki/Talks_held_to_avert_Nigerian_oil_production_strike",
+    "published": "2024-12-19T03:34:31Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 6
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1291
+  },
+  {
+    "file": "484557_uk_border_officers_go_on_olympic_strike.txt",
+    "title": "UK border officers go on Olympic strike",
+    "url": "https://en.wikinews.org/wiki/UK_border_officers_go_on_Olympic_strike",
+    "published": "2024-12-19T04:24:59Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 6
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1103
+  },
+  {
+    "file": "7990_unions_ballot_to_shut_down_the_bbc.txt",
+    "title": "Unions ballot to \"shut down the BBC\"",
+    "url": "https://en.wikinews.org/wiki/Unions_ballot_to_%22shut_down_the_BBC%22",
+    "published": "2024-12-19T04:55:25Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Strike": 3,
+      "Strike Action": 2
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 1416
+  },
+  {
+    "file": "45898_lebanon_faces_humanitarian_crisis.txt",
+    "title": "Lebanon faces humanitarian crisis",
+    "url": "https://en.wikinews.org/wiki/Lebanon_faces_humanitarian_crisis",
+    "published": "2012-11-14T18:48:19Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Strike": 5
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 6404
+  }
+]

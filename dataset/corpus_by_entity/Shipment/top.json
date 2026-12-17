@@ -1,0 +1,343 @@
+[
+  {
+    "file": "105845_ex_head_of_qantas_freight_operations_in_us_jailed_for_price_.txt",
+    "title": "Ex-head of Qantas freight operations in US jailed for price fixing",
+    "url": "https://en.wikinews.org/wiki/Ex-head_of_Qantas_freight_operations_in_US_jailed_for_price_fixing",
+    "published": "2024-12-18T11:36:58Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Shipment": 1,
+      "Cargo": 3,
+      "Freight": 9
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 3081
+  },
+  {
+    "file": "109408_philippines_ferry_disaster_ship_owner_sues_over_toxic_cargo_.txt",
+    "title": "Philippines ferry disaster: ship owner sues over toxic cargo; recovery deadline set & more",
+    "url": "https://en.wikinews.org/wiki/Philippines_ferry_disaster:_ship_owner_sues_over_toxic_cargo;_recovery_deadline_set_%26_more",
+    "published": "2024-12-18T16:01:12Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Shipment": 3,
+      "Cargo": 7
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 5872
+  },
+  {
+    "file": "351068_new_york_police_confirm_cocaine_shipment_seizure_at_un_headq.txt",
+    "title": "New York police confirm cocaine shipment seizure at UN Headquarters",
+    "url": "https://en.wikinews.org/wiki/New_York_police_confirm_cocaine_shipment_seizure_at_UN_Headquarters",
+    "published": "2024-12-18T15:18:46Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Shipment": 7,
+      "Delivery": 1
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 1949
+  },
+  {
+    "file": "2926746_technological_university_dublin_senior_lecturer_dr_lorcan_si.txt",
+    "title": "Technological University Dublin senior lecturer Dr Lorcan Sirr speaks to Wikinews on housing market in Ireland",
+    "url": "https://en.wikinews.org/wiki/Technological_University_Dublin_senior_lecturer_Dr_Lorcan_Sirr_speaks_to_Wikinews_on_housing_market_in_Ireland",
+    "published": "2026-04-15T22:58:08Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Delivery": 5
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 33508
+  },
+  {
+    "file": "2859762_wikinews_investigates_disappearance_of_indonesian_cargo_ship.txt",
+    "title": "Wikinews investigates disappearance of Indonesian cargo ship Namse Bangdzod",
+    "url": "https://en.wikinews.org/wiki/Wikinews_investigates_disappearance_of_Indonesian_cargo_ship_Namse_Bangdzod",
+    "published": "2024-12-19T05:29:22Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Cargo": 5
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 7155
+  },
+  {
+    "file": "2834211_united_states_two_killed_more_than_a_hundred_injured_in_amtr.txt",
+    "title": "United States: Two killed, more than a hundred injured in Amtrak train collision in South Carolina",
+    "url": "https://en.wikinews.org/wiki/United_States:_Two_killed,_more_than_a_hundred_injured_in_Amtrak_train_collision_in_South_Carolina",
+    "published": "2024-12-19T04:58:14Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Freight": 5
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3067
+  },
+  {
+    "file": "130066_food_packages_to_vestas_occupiers_cut_off.txt",
+    "title": "Food packages to Vestas occupiers cut off",
+    "url": "https://en.wikinews.org/wiki/Food_packages_to_Vestas_occupiers_cut_off",
+    "published": "2024-12-18T11:59:04Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Delivery": 5
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 4156
+  },
+  {
+    "file": "121198_chinese_cargo_ship_sinks_after_being_shot_by_russian_navy.txt",
+    "title": "Chinese cargo ship sinks after being shot by Russian navy",
+    "url": "https://en.wikinews.org/wiki/Chinese_cargo_ship_sinks_after_being_shot_by_Russian_navy",
+    "published": "2024-12-18T10:44:59Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Shipment": 1,
+      "Cargo": 3
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 2118
+  },
+  {
+    "file": "2824159_as_shipping_exemption_expires_hurricane_torn_puerto_rico_may.txt",
+    "title": "As shipping exemption expires, hurricane-torn Puerto Rico may face changes in relief from mainland United States",
+    "url": "https://en.wikinews.org/wiki/As_shipping_exemption_expires,_hurricane-torn_Puerto_Rico_may_face_changes_in_relief_from_mainland_United_States",
+    "published": "2024-12-18T03:29:23Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Cargo": 2,
+      "Delivery": 2
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3496
+  },
+  {
+    "file": "119223_ukrainian_ship_mv_faina_with_cargo_of_tanks_freed_by_pirates.txt",
+    "title": "Ukrainian ship MV Faina with cargo of tanks freed by pirates",
+    "url": "https://en.wikinews.org/wiki/Ukrainian_ship_MV_Faina_with_cargo_of_tanks_freed_by_pirates",
+    "published": "2024-12-19T04:54:39Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Shipment": 1,
+      "Cargo": 3
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 1890
+  },
+  {
+    "file": "2860199_iranian_cargo_plane_crashes_into_karaj_houses.txt",
+    "title": "Iranian cargo plane crashes into Karaj houses",
+    "url": "https://en.wikinews.org/wiki/Iranian_cargo_plane_crashes_into_Karaj_houses",
+    "published": "2024-12-18T13:11:01Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Cargo": 3,
+      "Freight": 1
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 2439
+  },
+  {
+    "file": "2803097_drone_delivers_transfusion_blood_intact.txt",
+    "title": "Drone delivers transfusion blood intact",
+    "url": "https://en.wikinews.org/wiki/Drone_delivers_transfusion_blood_intact",
+    "published": "2024-12-18T11:18:53Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Cargo": 1,
+      "Delivery": 3
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1996
+  },
+  {
+    "file": "87561_russia_makes_first_nuclear_fuel_shipments_to_iran.txt",
+    "title": "Russia makes first nuclear fuel shipments to Iran",
+    "url": "https://en.wikinews.org/wiki/Russia_makes_first_nuclear_fuel_shipments_to_Iran",
+    "published": "2024-12-19T02:31:29Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Shipment": 3,
+      "Delivery": 1
+    },
+    "distinct_entities_in_article": 2,
+    "char_count": 1532
+  },
+  {
+    "file": "2890848_stores_in_australia_lower_toilet_paper_limits_per_transactio.txt",
+    "title": "Stores in Australia lower toilet paper limits per transaction",
+    "url": "https://en.wikinews.org/wiki/Stores_in_Australia_lower_toilet_paper_limits_per_transaction",
+    "published": "2024-12-19T03:19:27Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Delivery": 4
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 3487
+  },
+  {
+    "file": "227881_us_suspects_north_korea_and_burma_participating_in_covert_mi.txt",
+    "title": "US suspects North Korea and Burma participating in 'covert military' activities",
+    "url": "https://en.wikinews.org/wiki/US_suspects_North_Korea_and_Burma_participating_in_%27covert_military%27_activities",
+    "published": "2024-12-19T04:50:50Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Shipment": 4
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 5021
+  },
+  {
+    "file": "89161_alaskan_plane_crash_survivors_say_cargo_door_swung_open.txt",
+    "title": "Alaskan plane crash survivors say cargo door swung open",
+    "url": "https://en.wikinews.org/wiki/Alaskan_plane_crash_survivors_say_cargo_door_swung_open",
+    "published": "2024-12-18T03:14:43Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Cargo": 4
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 3229
+  },
+  {
+    "file": "194456_captain_and_four_shipping_companies_face_legal_action_over_2.txt",
+    "title": "Captain and four shipping companies face legal action over 2009 Australian oil spill",
+    "url": "https://en.wikinews.org/wiki/Captain_and_four_shipping_companies_face_legal_action_over_2009_Australian_oil_spill",
+    "published": "2024-12-18T10:34:17Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Cargo": 4
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 1739
+  },
+  {
+    "file": "47308_tanker_spills_1000s_of_tonnes_of_crude_oil_off_nicobar_islan.txt",
+    "title": "Tanker spills 1000s of tonnes of crude oil off Nicobar Islands",
+    "url": "https://en.wikinews.org/wiki/Tanker_spills_1000s_of_tonnes_of_crude_oil_off_Nicobar_Islands",
+    "published": "2018-05-07T11:50:36Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Cargo": 4
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1925
+  },
+  {
+    "file": "106691_boeing_747_cargo_plane_breaks_in_two_after_failed_takeoff_at.txt",
+    "title": "Boeing 747 cargo plane breaks in two after failed takeoff at Brussels Airport",
+    "url": "https://en.wikinews.org/wiki/Boeing_747_cargo_plane_breaks_in_two_after_failed_takeoff_at_Brussels_Airport",
+    "published": "2024-12-18T10:00:54Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Cargo": 4
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1684
+  },
+  {
+    "file": "130639_cargo_ship_arctic_sea_may_be_found.txt",
+    "title": "Cargo ship Arctic Sea may be found",
+    "url": "https://en.wikinews.org/wiki/Cargo_ship_Arctic_Sea_may_be_found",
+    "published": "2024-12-18T10:35:43Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Cargo": 4
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1675
+  },
+  {
+    "file": "1849477_spacex_launches_fifth_resupply_rocket_to_international_space.txt",
+    "title": "SpaceX launches fifth resupply rocket to International Space Station",
+    "url": "https://en.wikinews.org/wiki/SpaceX_launches_fifth_resupply_rocket_to_International_Space_Station",
+    "published": "2024-12-19T03:07:21Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Shipment": 1,
+      "Cargo": 1,
+      "Delivery": 1
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1266
+  },
+  {
+    "file": "160772_threat_to_ships_in_malacca_strait_says_singapore_navy.txt",
+    "title": "Threat to ships in Malacca Strait, says Singapore Navy",
+    "url": "https://en.wikinews.org/wiki/Threat_to_ships_in_Malacca_Strait,_says_Singapore_Navy",
+    "published": "2024-12-19T03:46:46Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Shipment": 2,
+      "Cargo": 1
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 1542
+  },
+  {
+    "file": "169005_rancagua_chile_servicio_medico_legal_boss_juan_diaz_suspende.txt",
+    "title": "Rancagua, Chile Servicio Médico Legal boss, Juan Díaz, suspended on Juanita Carey case",
+    "url": "https://en.wikinews.org/wiki/Rancagua,_Chile_Servicio_M%C3%A9dico_Legal_boss,_Juan_D%C3%ADaz,_suspended_on_Juanita_Carey_case",
+    "published": "2024-12-18T16:22:29Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Cargo": 2,
+      "Delivery": 1
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1735
+  },
+  {
+    "file": "128829_toyota_employs_the_japanese_hybrid_solar_powered_vehicle_car.txt",
+    "title": "Toyota employs the Japanese hybrid solar powered vehicle carrier ship 'Auriga Leader'",
+    "url": "https://en.wikinews.org/wiki/Toyota_employs_the_Japanese_hybrid_solar_powered_vehicle_carrier_ship_%27Auriga_Leader%27",
+    "published": "2024-12-19T03:54:24Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Shipment": 1,
+      "Cargo": 2
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1566
+  },
+  {
+    "file": "113876_somalian_pirates_capture_military_ship_weapons_tanks.txt",
+    "title": "Somalian pirates capture military ship, weapons, tanks",
+    "url": "https://en.wikinews.org/wiki/Somalian_pirates_capture_military_ship,_weapons,_tanks",
+    "published": "2024-12-19T03:01:01Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Cargo": 2,
+      "Delivery": 1
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1401
+  }
+]

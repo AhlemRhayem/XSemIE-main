@@ -1,0 +1,341 @@
+[
+  {
+    "file": "103804_wikinews_interviews_team_behind_the_2000th_featured_wikipedi.txt",
+    "title": "Wikinews interviews team behind the 2,000th featured Wikipedia article",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_team_behind_the_2,000th_featured_Wikipedia_article",
+    "published": "2024-12-19T05:29:05Z",
+    "entity_mentions": 97,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Product": 1,
+      "Article": 96
+    },
+    "distinct_entities_in_article": 15,
+    "char_count": 44364
+  },
+  {
+    "file": "180737_wikinews_investigates_advertisements_disguised_as_news_artic.txt",
+    "title": "Wikinews investigates: Advertisements disguised as news articles trick unknowing users out of money, credit card information",
+    "url": "https://en.wikinews.org/wiki/Wikinews_investigates:_Advertisements_disguised_as_news_articles_trick_unknowing_users_out_of_money,_credit_card_information",
+    "published": "2024-12-19T05:29:26Z",
+    "entity_mentions": 28,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Product": 20,
+      "Article": 8
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 9113
+  },
+  {
+    "file": "119813_encyclopdia_britannica_fights_back_against_wikipedia_soon_to.txt",
+    "title": "Encyclopædia Britannica fights back against Wikipedia, soon to let users edit contents",
+    "url": "https://en.wikinews.org/wiki/Encyclop%C3%A6dia_Britannica_fights_back_against_Wikipedia,_soon_to_let_users_edit_contents",
+    "published": "2024-12-18T11:29:27Z",
+    "entity_mentions": 25,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Article": 25
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 17635
+  },
+  {
+    "file": "30016_english_wikipedia_reaches_one_million_articles.txt",
+    "title": "English Wikipedia reaches one million articles",
+    "url": "https://en.wikinews.org/wiki/English_Wikipedia_reaches_one_million_articles",
+    "published": "2024-12-18T11:31:01Z",
+    "entity_mentions": 23,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Article": 23
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 5281
+  },
+  {
+    "file": "32209_congressional_staff_actions_prompt_wikipedia_investigation.txt",
+    "title": "Congressional staff actions prompt Wikipedia investigation",
+    "url": "https://en.wikinews.org/wiki/Congressional_staff_actions_prompt_Wikipedia_investigation",
+    "published": "2024-12-18T10:54:17Z",
+    "entity_mentions": 20,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Article": 20
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 7372
+  },
+  {
+    "file": "120194_post_probe_problematic_peanut_paste_products_pulled.txt",
+    "title": "Post-probe, problematic peanut paste products pulled",
+    "url": "https://en.wikinews.org/wiki/Post-probe,_problematic_peanut_paste_products_pulled",
+    "published": "2024-12-18T16:10:57Z",
+    "entity_mentions": 16,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Product": 14,
+      "Item": 2
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 3190
+  },
+  {
+    "file": "84920_more_us_recalls_fish_pool_toy_rips_fingernail_off_child_nume.txt",
+    "title": "More US recalls: Fish pool toy rips fingernail off child, numerous toys with excessive lead",
+    "url": "https://en.wikinews.org/wiki/More_US_recalls:_Fish_pool_toy_rips_fingernail_off_child,_numerous_toys_with_excessive_lead",
+    "published": "2024-12-18T14:56:17Z",
+    "entity_mentions": 16,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Product": 16
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 5991
+  },
+  {
+    "file": "32490_united_states_department_of_justice_workers_among_government.txt",
+    "title": "United States Department of Justice workers among government Wikipedia vandals",
+    "url": "https://en.wikinews.org/wiki/United_States_Department_of_Justice_workers_among_government_Wikipedia_vandals",
+    "published": "2024-12-19T04:56:25Z",
+    "entity_mentions": 16,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Article": 16
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 6118
+  },
+  {
+    "file": "266864_wikinews_interviews_us_national_archives_wikipedian_in_resid.txt",
+    "title": "Wikinews interviews US National Archives Wikipedian in Residence",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_US_National_Archives_Wikipedian_in_Residence",
+    "published": "2024-12-19T05:27:38Z",
+    "entity_mentions": 15,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Article": 12,
+      "Item": 3
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 16498
+  },
+  {
+    "file": "109019_libel_case_against_wikimedia_foundation_dismissed.txt",
+    "title": "Libel case against Wikimedia Foundation dismissed",
+    "url": "https://en.wikinews.org/wiki/Libel_case_against_Wikimedia_Foundation_dismissed",
+    "published": "2024-12-18T13:44:33Z",
+    "entity_mentions": 15,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Article": 15
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 8937
+  },
+  {
+    "file": "125837_congressional_computers_continue_to_be_used_to_vandalize_wik.txt",
+    "title": "Congressional computers continue to be used to vandalize Wikipedia",
+    "url": "https://en.wikinews.org/wiki/Congressional_computers_continue_to_be_used_to_vandalize_Wikipedia",
+    "published": "2024-12-18T10:54:11Z",
+    "entity_mentions": 15,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Article": 15
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 8681
+  },
+  {
+    "file": "78931_english_wikinews_publishes_10000th_article.txt",
+    "title": "English Wikinews publishes 10000th article",
+    "url": "https://en.wikinews.org/wiki/English_Wikinews_publishes_10000th_article",
+    "published": "2024-12-18T11:30:53Z",
+    "entity_mentions": 15,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Article": 15
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2633
+  },
+  {
+    "file": "32786_wikinews_investigates_wikipedia_usage_by_us_senate_staff_mem.txt",
+    "title": "Wikinews investigates Wikipedia usage by U.S. Senate staff members",
+    "url": "https://en.wikinews.org/wiki/Wikinews_investigates_Wikipedia_usage_by_U.S._Senate_staff_members",
+    "published": "2024-12-19T05:29:18Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Article": 14
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 7921
+  },
+  {
+    "file": "115520_2008_09_wikipedia_for_schools_goes_online.txt",
+    "title": "2008-09 Wikipedia for Schools goes online",
+    "url": "https://en.wikinews.org/wiki/2008-09_Wikipedia_for_Schools_goes_online",
+    "published": "2024-12-18T02:54:33Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Product": 1,
+      "Article": 12
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 10780
+  },
+  {
+    "file": "104857_us_dept_of_justice_ip_address_blocked_after_vandalism_edits_.txt",
+    "title": "US Dept. of Justice IP address blocked after 'vandalism' edits to Wikipedia",
+    "url": "https://en.wikinews.org/wiki/US_Dept._of_Justice_IP_address_blocked_after_%27vandalism%27_edits_to_Wikipedia",
+    "published": "2024-12-19T04:35:14Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Article": 13
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 4793
+  },
+  {
+    "file": "174271_wikinews_interviews_joe_schriner_independent_us_presidential.txt",
+    "title": "Wikinews interviews Joe Schriner, Independent U.S. presidential candidate",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Joe_Schriner,_Independent_U.S._presidential_candidate",
+    "published": "2024-12-19T05:25:16Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Product": 2,
+      "Article": 9,
+      "Item": 1
+    },
+    "distinct_entities_in_article": 17,
+    "char_count": 37578
+  },
+  {
+    "file": "87701_israel_journal_is_yossi_vardi_a_good_father_to_his_entrepren.txt",
+    "title": "Israel Journal: Is Yossi Vardi a good father to his entrepreneurial children?",
+    "url": "https://en.wikinews.org/wiki/Israel_Journal:_Is_Yossi_Vardi_a_good_father_to_his_entrepreneurial_children%3F",
+    "published": "2024-12-18T13:16:18Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Product": 10,
+      "Article": 1,
+      "Commodity": 1
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 9825
+  },
+  {
+    "file": "72208_recall_of_thomas_the_tank_engine_toys_due_to_lead_paint_fear.txt",
+    "title": "Recall of Thomas the Tank Engine toys due to lead-paint fears",
+    "url": "https://en.wikinews.org/wiki/Recall_of_Thomas_the_Tank_Engine_toys_due_to_lead-paint_fears",
+    "published": "2024-12-18T16:24:07Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Product": 5,
+      "Article": 4,
+      "Item": 3
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 4747
+  },
+  {
+    "file": "2909197_wikinews_discusses_drm_and_dmca_with_richard_stallman_after_.txt",
+    "title": "Wikinews discusses DRM and DMCA with Richard Stallman after GitHub re-enables public access to youtube-dl",
+    "url": "https://en.wikinews.org/wiki/Wikinews_discusses_DRM_and_DMCA_with_Richard_Stallman_after_GitHub_re-enables_public_access_to_youtube-dl",
+    "published": "2024-12-19T05:21:26Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Product": 11,
+      "Article": 1
+    },
+    "distinct_entities_in_article": 17,
+    "char_count": 39653
+  },
+  {
+    "file": "119672_death_sentences_in_2008_chinese_tainted_milk_scandal.txt",
+    "title": "Death sentences in 2008 Chinese tainted milk scandal",
+    "url": "https://en.wikinews.org/wiki/Death_sentences_in_2008_Chinese_tainted_milk_scandal",
+    "published": "2024-12-18T11:09:38Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Product": 10,
+      "Article": 1
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 15939
+  },
+  {
+    "file": "79066_fox_news_fares_poorly_in_investigation_of_media_edits_to_wik.txt",
+    "title": "FOX News fares poorly in investigation of media edits to Wikipedia",
+    "url": "https://en.wikinews.org/wiki/FOX_News_fares_poorly_in_investigation_of_media_edits_to_Wikipedia",
+    "published": "2024-12-18T11:43:40Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Article": 11
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 6493
+  },
+  {
+    "file": "59119_microsoft_offers_to_pay_blogger_to_correct_wikipedia_article.txt",
+    "title": "Microsoft offers to pay blogger to 'correct' Wikipedia article",
+    "url": "https://en.wikinews.org/wiki/Microsoft_offers_to_pay_blogger_to_%27correct%27_Wikipedia_article",
+    "published": "2024-12-18T14:50:29Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Article": 11
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 2622
+  },
+  {
+    "file": "2969913_european_commission_five_eu_members_agree_to_permit_members_.txt",
+    "title": "European Commission, five EU members agree to permit members to ban domestic sale of some Ukrainian agricultural products",
+    "url": "https://en.wikinews.org/wiki/European_Commission,_five_EU_members_agree_to_permit_members_to_ban_domestic_sale_of_some_Ukrainian_agricultural_products",
+    "published": "2024-12-18T11:33:55Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Product": 8,
+      "Goods": 2
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 3362
+  },
+  {
+    "file": "6104_farc_and_brazilian_workers_partythe_general_didnt_tell_the_t.txt",
+    "title": "FARC and Brazilian Workers' Party:the general didn't tell the truth, says former Abin superior to Veja",
+    "url": "https://en.wikinews.org/wiki/FARC_and_Brazilian_Workers%27_Party:the_general_didn%27t_tell_the_truth,_says_former_Abin_superior_to_Veja",
+    "published": "2024-12-18T11:40:56Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Article": 10
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 22043
+  },
+  {
+    "file": "83149_wikimedia_fundraiser_highlights_webcomic_communitys_frustrat.txt",
+    "title": "Wikimedia fundraiser highlights webcomic community's frustration with Wikipedia guidelines",
+    "url": "https://en.wikinews.org/wiki/Wikimedia_fundraiser_highlights_webcomic_community%27s_frustration_with_Wikipedia_guidelines",
+    "published": "2024-12-19T05:14:57Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Article": 10
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 3590
+  }
+]

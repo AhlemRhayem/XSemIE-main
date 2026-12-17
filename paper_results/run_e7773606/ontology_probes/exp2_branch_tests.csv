@@ -1,0 +1,3 @@
+comparison,mean diff,n,wilcoxon p
+other branch − same branch,0.04212984228553181,74,1.0743631411331028e-08
+same branch − same class,0.014021918863956906,74,0.07767815810504393

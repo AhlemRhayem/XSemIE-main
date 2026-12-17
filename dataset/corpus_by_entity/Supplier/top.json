@@ -1,0 +1,338 @@
+[
+  {
+    "file": "2911067_red_hat_to_move_focus_away_from_centos_in_favour_of_stream_c.txt",
+    "title": "Red Hat to move focus away from CentOS in favour of Stream; CentOS team discuss implications with Wikinews",
+    "url": "https://en.wikinews.org/wiki/Red_Hat_to_move_focus_away_from_CentOS_in_favour_of_Stream;_CentOS_team_discuss_implications_with_Wikinews",
+    "published": "2024-12-18T16:25:06Z",
+    "entity_mentions": 22,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Source": 20,
+      "Vendor": 2
+    },
+    "distinct_entities_in_article": 15,
+    "char_count": 33607
+  },
+  {
+    "file": "203779_four_british_energy_suppliers_face_investigation_into_claims.txt",
+    "title": "Four British energy suppliers face investigation into claims of misselling",
+    "url": "https://en.wikinews.org/wiki/Four_British_energy_suppliers_face_investigation_into_claims_of_misselling",
+    "published": "2024-12-18T12:10:07Z",
+    "entity_mentions": 18,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Supplier": 15,
+      "Provider": 2,
+      "Source": 1
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 6683
+  },
+  {
+    "file": "2909197_wikinews_discusses_drm_and_dmca_with_richard_stallman_after_.txt",
+    "title": "Wikinews discusses DRM and DMCA with Richard Stallman after GitHub re-enables public access to youtube-dl",
+    "url": "https://en.wikinews.org/wiki/Wikinews_discusses_DRM_and_DMCA_with_Richard_Stallman_after_GitHub_re-enables_public_access_to_youtube-dl",
+    "published": "2024-12-19T05:21:26Z",
+    "entity_mentions": 18,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Seller": 2,
+      "Source": 16
+    },
+    "distinct_entities_in_article": 17,
+    "char_count": 39653
+  },
+  {
+    "file": "103804_wikinews_interviews_team_behind_the_2000th_featured_wikipedi.txt",
+    "title": "Wikinews interviews team behind the 2,000th featured Wikipedia article",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_team_behind_the_2,000th_featured_Wikipedia_article",
+    "published": "2024-12-19T05:29:05Z",
+    "entity_mentions": 17,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Source": 17
+    },
+    "distinct_entities_in_article": 15,
+    "char_count": 44364
+  },
+  {
+    "file": "41883_in_the_land_of_the_open_source_elves_interview_with_battle_f.txt",
+    "title": "In the land of the open source elves: Interview with \"Battle for Wesnoth\" creator David White",
+    "url": "https://en.wikinews.org/wiki/In_the_land_of_the_open_source_elves:_Interview_with_%22Battle_for_Wesnoth%22_creator_David_White",
+    "published": "2024-12-18T12:57:20Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Source": 14
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 15293
+  },
+  {
+    "file": "1062935_wikinews_interviews_on_contributions_to_open_source_opera.txt",
+    "title": "Wikinews interviews on contributions to open-source: Opera",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_on_contributions_to_open-source:_Opera",
+    "published": "2024-12-19T05:28:45Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Source": 12,
+      "Vendor": 1
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1828
+  },
+  {
+    "file": "130347_wikinews_shorts_august_9_2009.txt",
+    "title": "Wikinews Shorts: August 9, 2009",
+    "url": "https://en.wikinews.org/wiki/Wikinews_Shorts:_August_9,_2009",
+    "published": "2024-12-21T05:58:35Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Source": 12
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 6024
+  },
+  {
+    "file": "130273_wikinews_shorts_august_8_2009.txt",
+    "title": "Wikinews Shorts: August 8, 2009",
+    "url": "https://en.wikinews.org/wiki/Wikinews_Shorts:_August_8,_2009",
+    "published": "2024-12-21T05:58:31Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Source": 11
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 6806
+  },
+  {
+    "file": "2911401_wikinews_2020_an_original_reporting_year_in_review.txt",
+    "title": "Wikinews 2020: An 'Original reporting' year in review",
+    "url": "https://en.wikinews.org/wiki/Wikinews_2020:_An_%27Original_reporting%27_year_in_review",
+    "published": "2026-05-04T04:36:38Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Supplier": 1,
+      "Source": 9
+    },
+    "distinct_entities_in_article": 20,
+    "char_count": 49265
+  },
+  {
+    "file": "2907602_github_blocks_public_access_to_youtube_dl_after_riaa_issues_.txt",
+    "title": "GitHub blocks public access to youtube-dl after RIAA issues DMCA notice",
+    "url": "https://en.wikinews.org/wiki/GitHub_blocks_public_access_to_youtube-dl_after_RIAA_issues_DMCA_notice",
+    "published": "2024-12-18T12:27:56Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Source": 10
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 9075
+  },
+  {
+    "file": "3703_sun_donates_solaris_operating_system_1600_patents_to_communi.txt",
+    "title": "Sun donates Solaris operating system, 1,600 patents to community",
+    "url": "https://en.wikinews.org/wiki/Sun_donates_Solaris_operating_system,_1,600_patents_to_community",
+    "published": "2024-12-19T03:25:36Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Source": 8,
+      "Vendor": 1
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 2314
+  },
+  {
+    "file": "119284_wikinews_shorts_january_13_2009.txt",
+    "title": "Wikinews Shorts: January 13, 2009",
+    "url": "https://en.wikinews.org/wiki/Wikinews_Shorts:_January_13,_2009",
+    "published": "2024-12-21T05:59:47Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Source": 9
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 4824
+  },
+  {
+    "file": "96727_obituaries_january_21_2008.txt",
+    "title": "Obituaries: January 21, 2008",
+    "url": "https://en.wikinews.org/wiki/Obituaries:_January_21,_2008",
+    "published": "2024-12-18T15:38:53Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Source": 9
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2514
+  },
+  {
+    "file": "2911293_gregory_kurtzer_discusses_plans_for_rocky_linux_with_wikinew.txt",
+    "title": "Gregory Kurtzer discusses plans for Rocky Linux with Wikinews as Red Hat announces moving focus away from CentOS",
+    "url": "https://en.wikinews.org/wiki/Gregory_Kurtzer_discusses_plans_for_Rocky_Linux_with_Wikinews_as_Red_Hat_announces_moving_focus_away_from_CentOS",
+    "published": "2024-12-18T12:34:40Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Source": 7,
+      "Vendor": 1
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 11950
+  },
+  {
+    "file": "109019_libel_case_against_wikimedia_foundation_dismissed.txt",
+    "title": "Libel case against Wikimedia Foundation dismissed",
+    "url": "https://en.wikinews.org/wiki/Libel_case_against_Wikimedia_Foundation_dismissed",
+    "published": "2024-12-18T13:44:33Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Provider": 5,
+      "Source": 3
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 8937
+  },
+  {
+    "file": "41270_interview_with_ton_roosendaal_about_elephants_dream_and_free.txt",
+    "title": "Interview with Ton Roosendaal about Elephants Dream and free content movies",
+    "url": "https://en.wikinews.org/wiki/Interview_with_Ton_Roosendaal_about_Elephants_Dream_and_free_content_movies",
+    "published": "2021-08-17T13:06:18Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Source": 8
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 10190
+  },
+  {
+    "file": "10332_fcc_requires_voip_providers_to_have_911_service.txt",
+    "title": "FCC requires VoIP providers to have 911 service",
+    "url": "https://en.wikinews.org/wiki/FCC_requires_VoIP_providers_to_have_911_service",
+    "published": "2024-12-18T11:42:06Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Provider": 8
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 2587
+  },
+  {
+    "file": "110618_2008_tica_highlights_open_source_applications_at_linux_forum.txt",
+    "title": "2008 TICA highlights open source applications at Linux Forum & Expo",
+    "url": "https://en.wikinews.org/wiki/2008_TICA_highlights_open_source_applications_at_Linux_Forum_%26_Expo",
+    "published": "2024-12-18T02:53:16Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Source": 8
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 1790
+  },
+  {
+    "file": "396334_wikimania_2012_announces_mary_gardiner_as_keynote_speaker.txt",
+    "title": "Wikimania 2012 announces Mary Gardiner as keynote speaker",
+    "url": "https://en.wikinews.org/wiki/Wikimania_2012_announces_Mary_Gardiner_as_keynote_speaker",
+    "published": "2026-04-14T11:08:45Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Source": 8
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 2170
+  },
+  {
+    "file": "63914_us_food_and_drug_administration_reports_melamine_found_in_co.txt",
+    "title": "US Food and Drug Administration reports melamine found in contaminated pet food",
+    "url": "https://en.wikinews.org/wiki/US_Food_and_Drug_Administration_reports_melamine_found_in_contaminated_pet_food",
+    "published": "2023-05-06T10:58:10Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Supplier": 5,
+      "Source": 2
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 3349
+  },
+  {
+    "file": "65573_wikinewsbriefsapril_17_2007.txt",
+    "title": "Wikinews:Briefs/April 17, 2007",
+    "url": "https://en.wikinews.org/wiki/Wikinews:Briefs/April_17,_2007",
+    "published": "2024-12-21T05:46:45Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Source": 7
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 5612
+  },
+  {
+    "file": "2815774_us_president_trump_defends_decision_to_share_classified_info.txt",
+    "title": "U.S. President Trump defends decision to share classified information with Russians",
+    "url": "https://en.wikinews.org/wiki/U.S._President_Trump_defends_decision_to_share_classified_information_with_Russians",
+    "published": "2024-12-19T04:10:04Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Source": 7
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 4808
+  },
+  {
+    "file": "44403_full_length_open_source_movie_boy_who_never_slept_is_release.txt",
+    "title": "Full-length open source movie ‘Boy Who Never Slept’ is released online",
+    "url": "https://en.wikinews.org/wiki/Full-length_open_source_movie_%E2%80%98Boy_Who_Never_Slept%E2%80%99_is_released_online",
+    "published": "2024-12-18T12:17:51Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Source": 7
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 2371
+  },
+  {
+    "file": "37709_sun_releases_t1_source_code.txt",
+    "title": "Sun releases T1 source code",
+    "url": "https://en.wikinews.org/wiki/Sun_releases_T1_source_code",
+    "published": "2008-01-26T12:03:36Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Source": 7
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 1410
+  },
+  {
+    "file": "62619_wikinews_shorts_march_15_2007.txt",
+    "title": "Wikinews Shorts: March 15, 2007",
+    "url": "https://en.wikinews.org/wiki/Wikinews_Shorts:_March_15,_2007",
+    "published": "2024-12-21T06:01:02Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Source": 5,
+      "Vendor": 1
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 3157
+  }
+]

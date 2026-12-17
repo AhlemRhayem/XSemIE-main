@@ -1,0 +1,2209 @@
+{
+ "2922321#s024|29-35|20-28": {
+  "head": [
+   "ontology_labels",
+   [
+    "individual"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "export consignment"
+   ]
+  ]
+ },
+ "2803097#s009|132-140|114-122": {
+  "head": [
+   "ontology_labels",
+   [
+    "goods",
+    "commodity",
+    "product",
+    "item"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment",
+    "consignment"
+   ]
+  ]
+ },
+ "106691#s009|95-104|165-170": {
+  "head": [
+   "ontology_labels",
+   [
+    "product",
+    "commodity",
+    "goods"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "delivery",
+    "consignment",
+    "freight",
+    "shipment"
+   ]
+  ]
+ },
+ "116886#s016|50-60|90-94": {
+  "head": [
+   "training_entity",
+   [
+    "Kathite Industries",
+    "Bureau of Labor Statistics",
+    "Executive Committee of Council",
+    "Wikimedia Foundation",
+    "UN Security Council",
+    "Oklahoma State University",
+    "Chamber of Shipping",
+    "House of Commons Committee"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "company"
+   ]
+  ]
+ },
+ "45898#s023|46-54|28-37": {
+  "head": [
+   "ontology_labels",
+   [
+    "goods",
+    "commodity",
+    "product",
+    "item"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "shipment",
+    "freight",
+    "cargo",
+    "consignment",
+    "delivery"
+   ]
+  ]
+ },
+ "31979#s001|112-121|27-36": {
+  "head": [
+   "ontology_labels",
+   [
+    "accident",
+    "mishap",
+    "incident"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "Black Sea",
+    "Switzerland",
+    "Japan",
+    "Mumbai",
+    "Republic of Congo",
+    "Britain",
+    "City",
+    "Washington"
+   ]
+  ]
+ },
+ "115227#s002|0-9|21-29": {
+  "head": [
+   "training_entity",
+   [
+    "Paper",
+    "Products",
+    "Textiles"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment"
+   ]
+  ]
+ },
+ "68864#s001|10-19|79-87": {
+  "head": [
+   "training_entity",
+   [
+    "container depot",
+    "distribution center",
+    "warehouses",
+    "distribution centre",
+    "bonded warehouse",
+    "grain silo",
+    "freight terminal",
+    "container yard"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "Buffalo",
+    "Iran's",
+    "Chicago-area",
+    "Brussels",
+    "Suez Canal",
+    "Horn of Africa's",
+    "Republic of Cyprus",
+    "Vietnam"
+   ]
+  ]
+ },
+ "31979#s016|67-78|86-99": {
+  "head": [
+   "ontology_labels",
+   [
+    "accident",
+    "incident",
+    "mishap"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Singapore Strait",
+    "Lombok Strait",
+    "Sunda Strait",
+    "Strait of Otranto"
+   ]
+  ]
+ },
+ "116886#s016|24-32|50-60": {
+  "head": [
+   "training_entity",
+   [
+    "employee",
+    "manager",
+    "crew",
+    "spokesperson",
+    "spokesman",
+    "spokeswoman",
+    "worker",
+    "staff"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "Kathite Industries",
+    "Bureau of Labor Statistics",
+    "Executive Committee of Council",
+    "Wikimedia Foundation",
+    "UN Security Council",
+    "Oklahoma State University",
+    "Chamber of Shipping",
+    "House of Commons Committee"
+   ]
+  ]
+ },
+ "116886#s016|24-32|90-94": {
+  "head": [
+   "training_entity",
+   [
+    "employee",
+    "manager",
+    "crew",
+    "spokesperson",
+    "spokesman",
+    "spokeswoman",
+    "worker",
+    "staff"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "company"
+   ]
+  ]
+ },
+ "638969#s011|186-201|137-163": {
+  "head": [
+   "ontology_labels",
+   [
+    "person"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Mongolian National Olympic Committee",
+    "Spanish Olympic Committee",
+    "Chinese Olympic Committee",
+    "Polish Olympic Committee",
+    "Argentine Olympic Committee",
+    "Uruguayan Olympic Committee",
+    "Latvian Olympic Committee",
+    "South Sudan National Olympic Committee"
+   ]
+  ]
+ },
+ "31979#s016|16-25|86-99": {
+  "head": [
+   "ontology_labels",
+   [
+    "accident",
+    "mishap",
+    "incident"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Singapore Strait",
+    "Lombok Strait",
+    "Sunda Strait",
+    "Strait of Otranto"
+   ]
+  ]
+ },
+ "45218#s064|27-35|168-174": {
+  "head": [
+   "training_entity",
+   [
+    "trade embargo",
+    "regime change",
+    "coup",
+    "naval blockade",
+    "arms embargo",
+    "shipping ban",
+    "trade sanctions",
+    "port ban"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "Japan",
+    "City",
+    "Norway",
+    "Bangkok",
+    "Denmark-based",
+    "Belgium",
+    "Yemen",
+    "South Korea's"
+   ]
+  ]
+ },
+ "52909#s009|318-329|265-279": {
+  "head": [
+   "ontology_labels",
+   [
+    "goods",
+    "commodity",
+    "product"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "7. 5 kg",
+    "14, 500 kg",
+    "300 tons",
+    "250, 000 litres",
+    "6 tons",
+    "3L",
+    "18, 858 units",
+    "6, 800 gallons"
+   ]
+  ]
+ },
+ "106691#s009|95-104|67-74": {
+  "head": [
+   "ontology_labels",
+   [
+    "product",
+    "commodity",
+    "goods"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "6. 8 kg",
+    "10 metric tons",
+    "2, 105 gallons",
+    "4. 9 million barrels",
+    "200 tons",
+    "100, 000 units",
+    "16. 5 lb",
+    "4. 2 million bpd"
+   ]
+  ]
+ },
+ "140881#s001|11-18|81-95": {
+  "head": [
+   "training_entity",
+   [
+    "worker",
+    "official",
+    "chief executive",
+    "chairman",
+    "spokeswoman",
+    "spokesman",
+    "employee",
+    "staff"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Singapore",
+    "Timor-Leste",
+    "Ireland",
+    "Republic of Formosa",
+    "Dominican Republic",
+    "Bahrain",
+    "Papua New Guinea"
+   ]
+  ]
+ },
+ "2955091#s012|25-33|76-83": {
+  "head": [
+   "ontology_labels",
+   [
+    "person"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "business entity"
+   ]
+  ]
+ },
+ "638969#s011|224-232|137-163": {
+  "head": [
+   "training_entity",
+   [
+    "employee",
+    "manager",
+    "crew",
+    "official",
+    "spokesperson",
+    "spokesman",
+    "spokeswoman",
+    "worker"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Mongolian National Olympic Committee",
+    "Spanish Olympic Committee",
+    "Chinese Olympic Committee",
+    "Polish Olympic Committee",
+    "Argentine Olympic Committee",
+    "Uruguayan Olympic Committee",
+    "Latvian Olympic Committee",
+    "South Sudan National Olympic Committee"
+   ]
+  ]
+ },
+ "106691#s009|95-104|142-149": {
+  "head": [
+   "ontology_labels",
+   [
+    "product",
+    "commodity",
+    "goods"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "9000kg",
+    "935 tons",
+    "7, 500 units",
+    "77 items",
+    "7, 938 liters",
+    "10 tons",
+    "4, 500 tonnes",
+    "44 grams"
+   ]
+  ]
+ },
+ "52909#s008|85-92|93-107": {
+  "head": [
+   "ontology_labels",
+   [
+    "goods",
+    "product"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "250, 000 litres",
+    "2L",
+    "2. 4 million barrels",
+    "19 kg",
+    "9000kg",
+    "935 tons",
+    "3L",
+    "7, 500 crates"
+   ]
+  ]
+ },
+ "26146#s006|4-12|78-86": {
+  "head": [
+   "training_entity",
+   [
+    "Caterpillar\u2019s",
+    "General Motors",
+    "Sony",
+    "General Motors-owned",
+    "AMD\u2019s"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "manufacturer"
+   ]
+  ]
+ },
+ "6174#s004|179-187|191-199": {
+  "head": [
+   "training_entity",
+   [
+    "employee",
+    "manager",
+    "crew",
+    "official",
+    "spokesperson",
+    "spokesman",
+    "spokeswoman",
+    "worker"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Siemens",
+    "AB Volvo"
+   ]
+  ]
+ },
+ "15438#s002|106-112|241-248": {
+  "head": [
+   "ontology_labels",
+   [
+    "warehouse"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Indonesia"
+   ]
+  ]
+ },
+ "6174#s004|191-199|142-147": {
+  "head": [
+   "wikidata",
+   [
+    "Siemens",
+    "AB Volvo"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "Indonesia's",
+    "UK-Japan",
+    "Romania",
+    "Iran's",
+    "Bulgaria's",
+    "Indonesia",
+    "Australia",
+    "Mumbai"
+   ]
+  ]
+ },
+ "31979#s003|144-148|102-115": {
+  "head": [
+   "training_entity",
+   [
+    "rice",
+    "iron ore",
+    "petrochemicals",
+    "solar panels",
+    "medical supplies",
+    "liquefied natural gas",
+    "natural gas",
+    "paper"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "250, 000 litres",
+    "18, 000 units",
+    "6, 800 gallons",
+    "300 kilograms",
+    "1, 300 units",
+    "129, 094 units",
+    "210 kilograms",
+    "45, 000 kg"
+   ]
+  ]
+ },
+ "syn#01012|24-32|4-20": {
+  "head": [
+   "ontology_labels",
+   [
+    "item",
+    "goods",
+    "commodity",
+    "product",
+    "article"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "cargo",
+    "shipment",
+    "delivery",
+    "freight",
+    "consignment"
+   ]
+  ]
+ },
+ "syn#00812|4-22|33-49": {
+  "head": [
+   "ontology_labels",
+   [
+    "shipment",
+    "freight",
+    "delivery",
+    "cargo",
+    "consignment"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "threat",
+    "hazard",
+    "exposure",
+    "risk"
+   ]
+  ]
+ },
+ "syn#01881|23-35|43-57": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment",
+    "delivery",
+    "consignment"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "cost",
+    "price",
+    "amount",
+    "monetary value"
+   ]
+  ]
+ },
+ "syn#01331|0-20|50-77": {
+  "head": [
+   "training_entity",
+   [
+    "Ford's",
+    "Producers",
+    "Ferro Nordic Alloys",
+    "AMD-powered",
+    "HP",
+    "Unilever",
+    "Cascadia Chemical Works",
+    "Intel-exclusive"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "business entity",
+    "company",
+    "supply chain organization",
+    "legal entity"
+   ]
+  ]
+ },
+ "syn#00750|27-44|59-74": {
+  "head": [
+   "ontology_labels",
+   [
+    "hazard",
+    "threat",
+    "risk",
+    "exposure"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "labour strike",
+    "strike action",
+    "work stoppage",
+    "industrial action",
+    "strike"
+   ]
+  ]
+ },
+ "syn#00543|16-30|4-12": {
+  "head": [
+   "ontology_labels",
+   [
+    "item",
+    "commodity",
+    "article",
+    "goods",
+    "product"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment",
+    "consignment"
+   ]
+  ]
+ },
+ "syn#01203|4-18|47-59": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "consignment",
+    "freight",
+    "delivery",
+    "shipment"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "Secretary General Ban Ki-Moon",
+    "President Susilo Bambang Yudhoyono",
+    "Captain",
+    "Dr. Susilo Bambang Yudhoyono",
+    "President Barack Obama",
+    "Lucas Brenner",
+    "Chief Executive",
+    "Logistics manager Daniel Osei"
+   ]
+  ]
+ },
+ "syn#00325|33-46|50-65": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "consignment",
+    "shipment",
+    "delivery"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "947 million pounds",
+    "US $64 million",
+    "US $2. 8 million",
+    "US $750 million",
+    "US $162 billion",
+    "6. 6 billion yen",
+    "1000 rupee",
+    "$860, 000"
+   ]
+  ]
+ },
+ "syn#01246|0-29|47-71": {
+  "head": [
+   "training_entity",
+   [
+    "Staff",
+    "Mr. Blum",
+    "Secretary Leandro Mendoza",
+    "Minister Lee Hai-chan",
+    "Dr. Tristan Smith",
+    "Mr. Moronuki",
+    "President Don Markland",
+    "Secretary John Reid"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "Department of Homeland Security",
+    "Florida Gulf Coast University",
+    "Ministry of Austria",
+    "Department of Labor",
+    "Meridian Trading Corp",
+    "Logistics Association",
+    "Companies",
+    "Iranian Chess Federation"
+   ]
+  ]
+ },
+ "syn#01254|4-12|23-40": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment",
+    "consignment"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "hazard",
+    "exposure",
+    "risk",
+    "threat"
+   ]
+  ]
+ },
+ "syn#01612|0-24|54-75": {
+  "head": [
+   "training_entity",
+   [
+    "Brightforge Steelworks",
+    "Pfizer",
+    "Manufacturers",
+    "HP",
+    "Del Monte",
+    "Sanlu",
+    "AMD-powered",
+    "Dell"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "Dillard University",
+    "British Medical Association",
+    "Grand Arbitrator Committee",
+    "World Health Organisation's",
+    "Microsoft Corp",
+    "Japan Airlines",
+    "The Japanese Institute",
+    "Tyco Industries"
+   ]
+  ]
+ },
+ "syn#01275|0-17|64-95": {
+  "head": [
+   "training_entity",
+   [
+    "Ford",
+    "Sanlu",
+    "Calderon Pharmaceuticals",
+    "Brightforge Steelworks",
+    "General Motors",
+    "Sunhollow Foods",
+    "Kepler Optics",
+    "BMW"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "40. 6413 \u00b0 N, 73. 7781 \u00b0 W",
+    "29 \u00b0 58'N, 32 \u00b0 33'E",
+    "- 33. 918, 18. 423",
+    "35. 6762 \u00b0 N, 139. 6503 \u00b0 E",
+    "position 47 \u00b0 33'N, 2 \u00b0 45'W",
+    "3. 298 \u00b0 N, 95. 779 \u00b0 E",
+    "1. 29 \u00b0 N, 103. 85 \u00b0 E",
+    "51. 9225 \u00b0 N, 4. 4792 \u00b0 E"
+   ]
+  ]
+ },
+ "syn#00161|29-43|58-72": {
+  "head": [
+   "ontology_labels",
+   [
+    "threat",
+    "hazard",
+    "risk",
+    "exposure"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "strike",
+    "industrial action",
+    "labour strike",
+    "work stoppage",
+    "strike action"
+   ]
+  ]
+ },
+ "syn#00214|20-28|84-98": {
+  "head": [
+   "training_entity",
+   [
+    "3, 000 Euro",
+    "$1, 450 per tonne",
+    "900 million yuan",
+    "EUR 3 million",
+    "GBP10 billion",
+    "US $1. 88 billion",
+    "US $80",
+    "98. 5 cents"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "currency",
+    "monetary unit"
+   ]
+  ]
+ },
+ "syn#00565|16-20|4-12": {
+  "head": [
+   "ontology_labels",
+   [
+    "article",
+    "goods",
+    "item",
+    "commodity",
+    "product"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "cargo",
+    "consignment",
+    "freight",
+    "delivery"
+   ]
+  ]
+ },
+ "syn#01009|62-70|44-58": {
+  "head": [
+   "ontology_labels",
+   [
+    "commodity",
+    "goods",
+    "item",
+    "article",
+    "product"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "19 kg",
+    "100 tons",
+    "3, 500 tonnes",
+    "4, 858 barrels",
+    "300 kilograms",
+    "120 kilos",
+    "35 tons",
+    "600 tons"
+   ]
+  ]
+ },
+ "syn#01094|47-59|24-37": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment",
+    "delivery",
+    "consignment"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "measurement unit",
+    "unit of measurement",
+    "unit of measure"
+   ]
+  ]
+ },
+ "syn#00404|0-21|51-70": {
+  "head": [
+   "training_entity",
+   [
+    "Apple",
+    "Northfield Manufacturing",
+    "AMD-powered",
+    "Manufacturers",
+    "Unilever",
+    "Boeing",
+    "Del Monte\u2019s",
+    "Verikon Industries"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "World Health Organisation's",
+    "The United Nations International Civil Aviation Organization",
+    "Schylling Associates",
+    "Fleet Command's Navy Information Agency",
+    "State Oil Marketing Organization",
+    "National Port Authority",
+    "Finnish Environment Institute",
+    "Macquarie Bank"
+   ]
+  ]
+ },
+ "syn#01239|31-45|49-56": {
+  "head": [
+   "ontology_labels",
+   [
+    "storage facility",
+    "depot",
+    "storage",
+    "warehouse"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Bruges",
+    "Verviers",
+    "Ypres",
+    "Binche",
+    "Stavelot",
+    "Harelbeke",
+    "Damme",
+    "Li\u00e8ge"
+   ]
+  ]
+ },
+ "syn#00859|4-15|26-44": {
+  "head": [
+   "ontology_labels",
+   [
+    "freight",
+    "cargo",
+    "shipment",
+    "delivery"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "hazard",
+    "risk",
+    "threat",
+    "exposure"
+   ]
+  ]
+ },
+ "syn#01037|27-48|4-23": {
+  "head": [
+   "ontology_labels",
+   [
+    "product",
+    "item",
+    "article",
+    "goods",
+    "commodity"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "shipment",
+    "consignment",
+    "cargo",
+    "freight",
+    "delivery"
+   ]
+  ]
+ },
+ "syn#00440|4-16|27-44": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment",
+    "delivery",
+    "consignment"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "hazard",
+    "exposure",
+    "risk",
+    "threat"
+   ]
+  ]
+ },
+ "syn#01608|4-12|51-70": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment",
+    "consignment"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "natural person"
+   ]
+  ]
+ },
+ "syn#00543|4-12|47-61": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment",
+    "consignment"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "Minister Junichiro Koizumi",
+    "Dr. Tristan Smith",
+    "Secretary Annan",
+    "Captain Rob Dolan",
+    "CEO",
+    "Capt. Williams",
+    "Mr. Moronuki",
+    "Dr Marta Lindqvist"
+   ]
+  ]
+ },
+ "syn#01111|49-66|24-39": {
+  "head": [
+   "ontology_labels",
+   [
+    "consignment",
+    "delivery",
+    "cargo",
+    "shipment",
+    "freight"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "measurement unit",
+    "unit of measure",
+    "unit of measurement"
+   ]
+  ]
+ },
+ "syn#01744|23-34|49-62": {
+  "head": [
+   "ontology_labels",
+   [
+    "hazard",
+    "risk",
+    "exposure",
+    "threat"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "labour strike",
+    "strike",
+    "strike action",
+    "industrial action"
+   ]
+  ]
+ },
+ "syn#01220|0-18|32-56": {
+  "head": [
+   "training_entity",
+   [
+    "Capt Komar",
+    "Captain Nadia Farouk",
+    "Lord Mayor",
+    "Minister Gordon Brown",
+    "President Gloria Arroyo",
+    "Prof. Wangari Maathai",
+    "Minister Avigdor Lieberman",
+    "Dr Alex Coutroubis"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "Bright Group",
+    "Japan Airlines",
+    "CGYM Group",
+    "ICAO",
+    "VR Service Limited",
+    "European Union",
+    "Federal Communications Commission",
+    "Microsoft Corp"
+   ]
+  ]
+ },
+ "syn#01781|31-55|59-72": {
+  "head": [
+   "ontology_labels",
+   [
+    "consignment",
+    "delivery",
+    "cargo",
+    "shipment",
+    "freight"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "500 rupee",
+    "US $45",
+    "49. 37 million yuan",
+    "$4. 2 million",
+    "US $21, 000",
+    "110 pounds",
+    "EUR 170, 000",
+    "US $300"
+   ]
+  ]
+ },
+ "syn#00076|4-20|46-58": {
+  "head": [
+   "ontology_labels",
+   [
+    "mishap",
+    "incident",
+    "accident"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "product assembly",
+    "component assembly",
+    "assembly"
+   ]
+  ]
+ },
+ "syn#00154|40-56|24-30": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "shipment",
+    "delivery",
+    "freight",
+    "consignment"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "measurement unit",
+    "unit of measurement"
+   ]
+  ]
+ },
+ "syn#01190|46-54|24-36": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment",
+    "consignment"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "unit of measurement",
+    "measurement unit"
+   ]
+  ]
+ },
+ "syn#00928|46-51|24-36": {
+  "head": [
+   "ontology_labels",
+   [
+    "delivery",
+    "consignment",
+    "freight",
+    "shipment"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "unit of measurement",
+    "unit of measure",
+    "measurement unit"
+   ]
+  ]
+ },
+ "syn#02206|4-13|43-61": {
+  "head": [
+   "ontology_labels",
+   [
+    "incident",
+    "mishap",
+    "accident"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "assembly",
+    "component assembly",
+    "product assembly"
+   ]
+  ]
+ },
+ "syn#00817|24-37|95-112": {
+  "head": [
+   "ontology_labels",
+   [
+    "cost",
+    "monetary value"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "INR",
+    "Brazilian reais",
+    "Indian rupees",
+    "Turkish lira",
+    "Rupees",
+    "US dollars",
+    "Euro",
+    "Japanese yen"
+   ]
+  ]
+ },
+ "syn#01515|41-49|24-31": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment",
+    "consignment"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "unit of measurement",
+    "measurement unit"
+   ]
+  ]
+ },
+ "syn#02123|25-37|41-56": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment",
+    "delivery",
+    "consignment"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "US $1000",
+    "30, 000 yuan",
+    "GBP41. 7 billion",
+    "12 cents",
+    "$1, 450 per tonne",
+    "US $174 million",
+    "US $39. 43",
+    "63 pence"
+   ]
+  ]
+ },
+ "syn#01801|0-17|33-38": {
+  "head": [
+   "training_entity",
+   [
+    "Sunhollow Foods",
+    "Kepler Optics",
+    "Brightforge Steelworks",
+    "Helix Components",
+    "Honda",
+    "Sanlu",
+    "Ford's",
+    "Northfield Manufacturing"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Ludhiana",
+    "Marseille",
+    "Munich",
+    "Melbourne",
+    "London",
+    "Birmingham",
+    "Karachi",
+    "Berlin"
+   ]
+  ]
+ },
+ "syn#02035|4-21|51-69": {
+  "head": [
+   "ontology_labels",
+   [
+    "incident",
+    "mishap",
+    "accident"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "assembly",
+    "component assembly",
+    "product assembly"
+   ]
+  ]
+ },
+ "syn#01239|4-9|31-45": {
+  "head": [
+   "ontology_labels",
+   [
+    "delivery",
+    "consignment",
+    "freight",
+    "shipment"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "storage facility",
+    "depot",
+    "storage",
+    "warehouse"
+   ]
+  ]
+ },
+ "syn#00848|31-44|48-57": {
+  "head": [
+   "ontology_labels",
+   [
+    "warehouse",
+    "storage",
+    "depot",
+    "storage facility"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Hamburg",
+    "Canberra",
+    "Bras\u00edlia",
+    "Damascus",
+    "Bangkok",
+    "Vilnius",
+    "Venice",
+    "Toronto"
+   ]
+  ]
+ },
+ "syn#00826|20-35|86-98": {
+  "head": [
+   "training_entity",
+   [
+    "US $1000",
+    "30, 000 yuan",
+    "GBP41. 7 billion",
+    "12 cents",
+    "$1, 450 per tonne",
+    "US $174 million",
+    "US $39. 43",
+    "63 pence"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Chinese silver coin",
+    "New Taiwan dollar",
+    "Hong Kong dollar",
+    "Korean yen",
+    "Chinese gold yuan"
+   ]
+  ]
+ },
+ "syn#00736|0-19|39-56": {
+  "head": [
+   "training_entity",
+   [
+    "Talos Machinery",
+    "Kepler Optics",
+    "Then-Intel",
+    "Pfizer",
+    "Sony",
+    "Dell",
+    "Verikon Industries",
+    "Sunhollow Foods"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Strait of Bonifacio",
+    "Strait of Messina",
+    "Menai Strait",
+    "Cabot Strait",
+    "Strait of Georgia",
+    "Vilkitsky Strait",
+    "Tsugaru Strait",
+    "Karimata Strait"
+   ]
+  ]
+ },
+ "syn#00690|0-15|70-101": {
+  "head": [
+   "training_entity",
+   [
+    "Foxconn",
+    "AMD",
+    "Helix Components",
+    "Orlin Precision Parts",
+    "Ferro Nordic Alloys",
+    "AMD-powered",
+    "BMW",
+    "Sunhollow Foods"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "40. 6413 \u00b0 N, 73. 7781 \u00b0 W",
+    "29 \u00b0 58'N, 32 \u00b0 33'E",
+    "- 33. 918, 18. 423",
+    "35. 6762 \u00b0 N, 139. 6503 \u00b0 E",
+    "position 47 \u00b0 33'N, 2 \u00b0 45'W",
+    "3. 298 \u00b0 N, 95. 779 \u00b0 E",
+    "1. 29 \u00b0 N, 103. 85 \u00b0 E",
+    "51. 9225 \u00b0 N, 4. 4792 \u00b0 E"
+   ]
+  ]
+ },
+ "syn#00525|4-16|27-44": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment",
+    "delivery",
+    "consignment"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "hazard",
+    "exposure",
+    "risk",
+    "threat"
+   ]
+  ]
+ },
+ "syn#01397|45-62|24-35": {
+  "head": [
+   "ontology_labels",
+   [
+    "consignment",
+    "delivery",
+    "cargo",
+    "shipment",
+    "freight"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "measurement unit",
+    "unit of measurement",
+    "unit of measure"
+   ]
+  ]
+ },
+ "syn#00472|4-13|39-55": {
+  "head": [
+   "ontology_labels",
+   [
+    "incident",
+    "mishap",
+    "accident"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "assembly",
+    "component assembly",
+    "product assembly"
+   ]
+  ]
+ },
+ "syn#00684|39-58|24-29": {
+  "head": [
+   "ontology_labels",
+   [
+    "shipment",
+    "consignment",
+    "cargo",
+    "freight",
+    "delivery"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "unit of measurement",
+    "unit of measure",
+    "measurement unit"
+   ]
+  ]
+ },
+ "syn#01396|45-62|66-73": {
+  "head": [
+   "ontology_labels",
+   [
+    "storage facility",
+    "warehouse",
+    "storage",
+    "depot"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "Davis Strait",
+    "United States",
+    "Ukraine's",
+    "Greece",
+    "Jebel Ali",
+    "Ireland",
+    "Hungary",
+    "Kenya"
+   ]
+  ]
+ },
+ "syn#01387|4-35|65-88": {
+  "head": [
+   "ontology_labels",
+   [
+    "manufacturer",
+    "production company",
+    "producer"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "International Atomic Energy Agency",
+    "Xavier University",
+    "The University",
+    "Department of Homeland Security",
+    "Etihad Airways",
+    "Kent State University",
+    "Zavvi Retail Limited",
+    "China Airlines"
+   ]
+  ]
+ },
+ "syn#01533|4-18|60-73": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "consignment",
+    "freight",
+    "delivery",
+    "shipment"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "Priya Nandakumar",
+    "Director",
+    "Ingrid Solberg",
+    "CEO",
+    "Dr. James Young-the",
+    "Captain Nadia Farouk",
+    "President Don Markland",
+    "President Trump"
+   ]
+  ]
+ },
+ "syn#01830|4-12|42-65": {
+  "head": [
+   "ontology_labels",
+   [
+    "manufacturer"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "German Bundestag"
+   ]
+  ]
+ },
+ "syn#01489|0-20|38-48": {
+  "head": [
+   "training_entity",
+   [
+    "User",
+    "Users"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "position",
+    "function",
+    "capacity",
+    "role"
+   ]
+  ]
+ },
+ "syn#00627|0-16|32-39": {
+  "head": [
+   "training_entity",
+   [
+    "AMD",
+    "Boeing",
+    "Honda",
+    "Auralis Battery Systems",
+    "Ford",
+    "Sony",
+    "Windmere Electronics",
+    "Aldercrest Motors"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "Greece-based",
+    "North America",
+    "Vancouver",
+    "Tokyo",
+    "South-East Asia",
+    "Hamburg",
+    "Horn of Africa's",
+    "New York"
+   ]
+  ]
+ },
+ "syn#00458|32-40|44-60": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment",
+    "consignment"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "US $64 million",
+    "1. 71 euro",
+    "US $3, 000",
+    "USD 4. 1 million",
+    "EUR 170, 000",
+    "GBP50 billion",
+    "EUR 300, 000",
+    "700 million euros"
+   ]
+  ]
+ },
+ "syn#01666|4-21|32-49": {
+  "head": [
+   "ontology_labels",
+   [
+    "consignment",
+    "delivery",
+    "cargo",
+    "shipment",
+    "freight"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "exposure",
+    "threat",
+    "risk",
+    "hazard"
+   ]
+  ]
+ },
+ "syn#01502|0-17|37-55": {
+  "head": [
+   "training_entity",
+   [
+    "Sunhollow Foods",
+    "Kepler Optics",
+    "Brightforge Steelworks",
+    "Helix Components",
+    "Honda",
+    "Sanlu",
+    "Ford's",
+    "Northfield Manufacturing"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Port of Emden",
+    "Port of Le Havre",
+    "Port of Burgas",
+    "Port international de Port-au-Prince",
+    "Port of Thessaloniki",
+    "Port of Mersin",
+    "Port of Varna",
+    "Dublin Port"
+   ]
+  ]
+ },
+ "syn#00982|4-9|20-37": {
+  "head": [
+   "ontology_labels",
+   [
+    "delivery",
+    "consignment",
+    "freight",
+    "shipment"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "hazard",
+    "exposure",
+    "risk",
+    "threat"
+   ]
+  ]
+ },
+ "syn#01230|4-16|64-80": {
+  "head": [
+   "ontology_labels",
+   [
+    "producer",
+    "production company"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "51. 9225 \u00b0 N, 4. 4792 \u00b0 E",
+    "coordinates 8 \u00b0 06'N, 98 \u00b0 18'E",
+    "20 \u00b0 S",
+    "1. 29 \u00b0 N, 103. 85 \u00b0 E",
+    "5 \u00b0 33'S, 39 \u00b0 17'E",
+    "35. 6762 \u00b0 N, 139. 6503 \u00b0 E",
+    "- 33. 918, 18. 423",
+    "60 \u00b0 S 78 \u00b0 E"
+   ]
+  ]
+ },
+ "syn#00601|4-17|39-52": {
+  "head": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "consignment",
+    "shipment",
+    "delivery"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "warehouse",
+    "storage",
+    "depot",
+    "storage facility"
+   ]
+  ]
+ },
+ "syn#01529|4-21|32-48": {
+  "head": [
+   "ontology_labels",
+   [
+    "consignment",
+    "delivery",
+    "cargo",
+    "shipment",
+    "freight"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "hazard",
+    "threat",
+    "exposure",
+    "risk"
+   ]
+  ]
+ },
+ "syn#00539|13-39|4-9": {
+  "head": [
+   "ontology_labels",
+   [
+    "article",
+    "item",
+    "commodity",
+    "goods",
+    "product"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "delivery",
+    "consignment",
+    "freight",
+    "shipment"
+   ]
+  ]
+ },
+ "syn#00761|4-22|33-46": {
+  "head": [
+   "ontology_labels",
+   [
+    "shipment",
+    "freight",
+    "delivery",
+    "cargo",
+    "consignment"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "threat",
+    "risk",
+    "hazard",
+    "exposure"
+   ]
+  ]
+ },
+ "syn#00134|24-38|89-92": {
+  "head": [
+   "ontology_labels",
+   [
+    "cost",
+    "monetary value"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Australian pound",
+    "Manx pound",
+    "Israeli lira",
+    "Bahamian pound",
+    "Lebanese pound",
+    "Newfoundland pound",
+    "Sudanese pound",
+    "Jamaican pound"
+   ]
+  ]
+ },
+ "syn#00347|20-28|4-16": {
+  "head": [
+   "ontology_labels",
+   [
+    "item",
+    "goods",
+    "commodity",
+    "product",
+    "article"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "cargo",
+    "freight",
+    "shipment",
+    "delivery",
+    "consignment"
+   ]
+  ]
+ },
+ "syn#01254|23-40|55-69": {
+  "head": [
+   "ontology_labels",
+   [
+    "hazard",
+    "exposure",
+    "risk",
+    "threat"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "strike action",
+    "strike",
+    "work stoppage",
+    "industrial action",
+    "labour strike"
+   ]
+  ]
+ },
+ "syn#00963|4-18|36-52": {
+  "head": [
+   "ontology_labels",
+   [
+    "system user",
+    "user"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "capacity",
+    "position",
+    "role",
+    "function"
+   ]
+  ]
+ },
+ "syn#00227|4-17|35-52": {
+  "head": [
+   "ontology_labels",
+   [
+    "system user",
+    "user"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "role",
+    "function",
+    "capacity",
+    "position"
+   ]
+  ]
+ },
+ "syn#00309|27-44|52-65": {
+  "head": [
+   "ontology_labels",
+   [
+    "consignment",
+    "delivery",
+    "cargo",
+    "shipment",
+    "freight"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "price",
+    "cost",
+    "monetary value",
+    "amount"
+   ]
+  ]
+ },
+ "syn#01289|0-23|74-98": {
+  "head": [
+   "training_entity",
+   [
+    "Unilever's",
+    "Then-Intel",
+    "AMD\u2019s",
+    "Del Monte",
+    "Del Monte\u2019s",
+    "Sunhollow Foods",
+    "Foxconn's",
+    "Producers"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "1. 29 \u00b0 N, 103. 85 \u00b0 E",
+    "60 \u00b0 S 78 \u00b0 E",
+    "25 \u00b0 16'N, 55 \u00b0 17'E",
+    "5 \u00b0 33'S, 39 \u00b0 17'E",
+    "coordinates 8 \u00b0 06'N, 98 \u00b0 18'E",
+    "40. 6413 \u00b0 N, 73. 7781 \u00b0 W",
+    "51. 9225 \u00b0 N, 4. 4792 \u00b0 E",
+    "- 33. 918, 18. 423"
+   ]
+  ]
+ },
+ "syn#00418|4-26|44-60": {
+  "head": [
+   "ontology_labels",
+   [
+    "user",
+    "system user"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "function",
+    "position",
+    "role",
+    "capacity"
+   ]
+  ]
+ },
+ "syn#02419|20-32|84-97": {
+  "head": [
+   "training_entity",
+   [
+    "$6. 75 million",
+    "GBP10 billion",
+    "A $1. 01",
+    "\u20ac 95 per container",
+    "17 cents",
+    "63 pence",
+    "US $174 million",
+    "110 pounds"
+   ]
+  ],
+  "tail": [
+   "wikidata",
+   [
+    "Danish Indian rupee"
+   ]
+  ]
+ },
+ "syn#00448|0-24|74-105": {
+  "head": [
+   "training_entity",
+   [
+    "Del Monte",
+    "Orlin Precision Parts",
+    "Apple",
+    "Intel",
+    "AMD-powered",
+    "Ford",
+    "Kepler Optics",
+    "Petravon Plastics"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "40. 6413 \u00b0 N, 73. 7781 \u00b0 W",
+    "29 \u00b0 58'N, 32 \u00b0 33'E",
+    "- 33. 918, 18. 423",
+    "35. 6762 \u00b0 N, 139. 6503 \u00b0 E",
+    "position 47 \u00b0 33'N, 2 \u00b0 45'W",
+    "3. 298 \u00b0 N, 95. 779 \u00b0 E",
+    "1. 29 \u00b0 N, 103. 85 \u00b0 E",
+    "51. 9225 \u00b0 N, 4. 4792 \u00b0 E"
+   ]
+  ]
+ },
+ "syn#00259|0-21|51-73": {
+  "head": [
+   "training_entity",
+   [
+    "Talos Machinery",
+    "Pfizer",
+    "Unilever's",
+    "Sony",
+    "Ford",
+    "AMD",
+    "AMD-powered",
+    "Dell"
+   ]
+  ],
+  "tail": [
+   "training_entity",
+   [
+    "NYSE Group",
+    "Aggregate Industries",
+    "Soviet Union",
+    "Iranian Chess Federation",
+    "ATSC Ltd",
+    "Office of Gas and Electricity Markets",
+    "Zavvi Group Limited",
+    "UN Security Council"
+   ]
+  ]
+ },
+ "syn#01469|4-15|33-49": {
+  "head": [
+   "ontology_labels",
+   [
+    "system user",
+    "user"
+   ]
+  ],
+  "tail": [
+   "ontology_labels",
+   [
+    "function",
+    "position",
+    "role",
+    "capacity"
+   ]
+  ]
+ }
+}

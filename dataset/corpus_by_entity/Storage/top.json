@@ -1,0 +1,336 @@
+[
+  {
+    "file": "74457_kwik_e_mart_promotion_drawing_thousands_of_visitors.txt",
+    "title": "Kwik-E-Mart promotion drawing thousands of visitors",
+    "url": "https://en.wikinews.org/wiki/Kwik-E-Mart_promotion_drawing_thousands_of_visitors",
+    "published": "2024-12-18T13:37:19Z",
+    "entity_mentions": 18,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 18
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 2802
+  },
+  {
+    "file": "27713_major_explosions_at_uk_oil_depot.txt",
+    "title": "Major explosions at UK oil depot",
+    "url": "https://en.wikinews.org/wiki/Major_explosions_at_UK_oil_depot",
+    "published": "2024-12-18T13:54:54Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Storage": 3,
+      "Depot": 8,
+      "Storage Facility": 1
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 6365
+  },
+  {
+    "file": "68864_smoke_from_massive_warehouse_fire_in_buffalo_new_york_usa_ca.txt",
+    "title": "Smoke from massive warehouse fire in Buffalo, New York USA can be seen 40 miles away",
+    "url": "https://en.wikinews.org/wiki/Smoke_from_massive_warehouse_fire_in_Buffalo,_New_York_USA_can_be_seen_40_miles_away",
+    "published": "2024-12-19T02:59:05Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Warehouse": 12
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3501
+  },
+  {
+    "file": "56078_apple_launches_itunes_in_new_zealand.txt",
+    "title": "Apple launches iTunes in New Zealand",
+    "url": "https://en.wikinews.org/wiki/Apple_launches_iTunes_in_New_Zealand",
+    "published": "2024-12-18T03:25:18Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 12
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2568
+  },
+  {
+    "file": "107249_buffalo_new_york_warehouse_fire_injures_12_firefighters.txt",
+    "title": "Buffalo, New York warehouse fire injures 12 firefighters",
+    "url": "https://en.wikinews.org/wiki/Buffalo,_New_York_warehouse_fire_injures_12_firefighters",
+    "published": "2024-12-18T10:17:50Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Storage": 1,
+      "Warehouse": 10
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 5890
+  },
+  {
+    "file": "130072_dublin_travel_agents_occupy_offices_against_closure.txt",
+    "title": "Dublin travel agents occupy offices against closure",
+    "url": "https://en.wikinews.org/wiki/Dublin_travel_agents_occupy_offices_against_closure",
+    "published": "2024-12-18T11:19:38Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 10
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 7559
+  },
+  {
+    "file": "9128_wal_mart_closes_down_unionized_store.txt",
+    "title": "Wal-Mart closes down unionized store",
+    "url": "https://en.wikinews.org/wiki/Wal-Mart_closes_down_unionized_store",
+    "published": "2024-12-19T05:08:13Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 10
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1938
+  },
+  {
+    "file": "122713_two_women_in_north_carolina_arrested_for_allegedly_using_fam.txt",
+    "title": "Two women in North Carolina arrested for allegedly using Family Dollar variety store as marijuana ring",
+    "url": "https://en.wikinews.org/wiki/Two_women_in_North_Carolina_arrested_for_allegedly_using_Family_Dollar_variety_store_as_marijuana_ring",
+    "published": "2024-12-19T04:07:06Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 10
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1425
+  },
+  {
+    "file": "397347_brazzaville_picks_up_the_pieces_after_ammo_depot_explosion.txt",
+    "title": "Brazzaville picks up the pieces after ammo depot explosion",
+    "url": "https://en.wikinews.org/wiki/Brazzaville_picks_up_the_pieces_after_ammo_depot_explosion",
+    "published": "2024-12-18T10:08:06Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Storage": 1,
+      "Depot": 8
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 6416
+  },
+  {
+    "file": "655361_australian_manns_mitre_10_hardware_store_closes_after_rent_d.txt",
+    "title": "Australian Manns Mitre 10 hardware store closes after rent dispute",
+    "url": "https://en.wikinews.org/wiki/Australian_Manns_Mitre_10_hardware_store_closes_after_rent_dispute",
+    "published": "2024-12-18T09:37:05Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 9
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 3047
+  },
+  {
+    "file": "5567_selgros_cash_and_carry_to_open_two_new_stores_in_transylvani.txt",
+    "title": "Selgros Cash and Carry to open two new stores in Transylvania",
+    "url": "https://en.wikinews.org/wiki/Selgros_Cash_and_Carry_to_open_two_new_stores_in_Transylvania",
+    "published": "2024-12-19T02:47:23Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 9
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 886
+  },
+  {
+    "file": "2890848_stores_in_australia_lower_toilet_paper_limits_per_transactio.txt",
+    "title": "Stores in Australia lower toilet paper limits per transaction",
+    "url": "https://en.wikinews.org/wiki/Stores_in_Australia_lower_toilet_paper_limits_per_transaction",
+    "published": "2024-12-19T03:19:27Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 8
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 3487
+  },
+  {
+    "file": "2898878_british_supermarket_chain_tesco_to_sell_its_polish_branch_to.txt",
+    "title": "British supermarket chain Tesco to sell its Polish branch to Salling Group A/S",
+    "url": "https://en.wikinews.org/wiki/British_supermarket_chain_Tesco_to_sell_its_Polish_branch_to_Salling_Group_A/S",
+    "published": "2024-12-18T10:15:21Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 8
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 3444
+  },
+  {
+    "file": "118591_four_uk_retailers_call_in_administrators_during_the_week_of_.txt",
+    "title": "Four UK retailers call in administrators during the week of Christmas",
+    "url": "https://en.wikinews.org/wiki/Four_UK_retailers_call_in_administrators_during_the_week_of_Christmas",
+    "published": "2024-12-18T12:10:30Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 8
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 3246
+  },
+  {
+    "file": "86947_hmv_canada_to_finally_sell_ipods_to_avoid_fate_of_sams_music.txt",
+    "title": "HMV Canada to finally sell iPods, to avoid fate of Sam's, Music World",
+    "url": "https://en.wikinews.org/wiki/HMV_Canada_to_finally_sell_iPods,_to_avoid_fate_of_Sam%27s,_Music_World",
+    "published": "2024-12-18T12:38:22Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 8
+    },
+    "distinct_entities_in_article": 2,
+    "char_count": 1838
+  },
+  {
+    "file": "203156_as_increase_in_digital_music_sales_slows_record_labels_look_.txt",
+    "title": "As increase in digital music sales slows, record labels look to new ways to make money",
+    "url": "https://en.wikinews.org/wiki/As_increase_in_digital_music_sales_slows,_record_labels_look_to_new_ways_to_make_money",
+    "published": "2024-12-18T03:29:19Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 7
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 7072
+  },
+  {
+    "file": "757989_stornoway_scotland_shop_wee_w_announces_imminent_closure.txt",
+    "title": "Stornoway, Scotland shop Wee W announces imminent closure",
+    "url": "https://en.wikinews.org/wiki/Stornoway,_Scotland_shop_Wee_W_announces_imminent_closure",
+    "published": "2024-12-19T03:19:39Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 7
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1847
+  },
+  {
+    "file": "140024_apple_announces_two_billionth_download_from_app_store.txt",
+    "title": "Apple announces two billionth download from App Store",
+    "url": "https://en.wikinews.org/wiki/Apple_announces_two_billionth_download_from_App_Store",
+    "published": "2024-12-18T03:25:05Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 7
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1672
+  },
+  {
+    "file": "323134_walmart_recalls_infant_formula_after_baby_death.txt",
+    "title": "Walmart recalls infant formula after baby death",
+    "url": "https://en.wikinews.org/wiki/Walmart_recalls_infant_formula_after_baby_death",
+    "published": "2024-12-19T05:08:41Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Storage": 3,
+      "Store": 3
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 3293
+  },
+  {
+    "file": "118067_wikinews_shorts_december_11_2008.txt",
+    "title": "Wikinews Shorts: December 11, 2008",
+    "url": "https://en.wikinews.org/wiki/Wikinews_Shorts:_December_11,_2008",
+    "published": "2024-12-21T05:58:41Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Depot": 2,
+      "Store": 4
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 1715
+  },
+  {
+    "file": "947_kmart_to_buy_sears_for_us11_billion.txt",
+    "title": "Kmart to buy Sears for US$11 billion",
+    "url": "https://en.wikinews.org/wiki/Kmart_to_buy_Sears_for_US$11_billion",
+    "published": "2024-12-18T13:35:45Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Depot": 1,
+      "Store": 5
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1457
+  },
+  {
+    "file": "46539_ordinance_in_chicago_requiring_big_box_stores_to_pay_higher_.txt",
+    "title": "Ordinance in Chicago requiring \"big box\" stores to pay higher wages passes",
+    "url": "https://en.wikinews.org/wiki/Ordinance_in_Chicago_requiring_%22big_box%22_stores_to_pay_higher_wages_passes",
+    "published": "2008-01-26T18:46:31Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Depot": 1,
+      "Store": 5
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1164
+  },
+  {
+    "file": "81831_sams_club_recalls_beef_patties_nationwide_following_reported.txt",
+    "title": "Sam's Club recalls beef patties nationwide following reported illnesses",
+    "url": "https://en.wikinews.org/wiki/Sam%27s_Club_recalls_beef_patties_nationwide_following_reported_illnesses",
+    "published": "2008-10-05T11:26:49Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Store": 5,
+      "Warehouse": 1
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 1286
+  },
+  {
+    "file": "83662_interview_with_reggie_bibbs_on_his_life_with_neurofibromatos.txt",
+    "title": "Interview with Reggie Bibbs on his life with neurofibromatosis",
+    "url": "https://en.wikinews.org/wiki/Interview_with_Reggie_Bibbs_on_his_life_with_neurofibromatosis",
+    "published": "2024-12-18T13:07:06Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Store": 6
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 18098
+  },
+  {
+    "file": "7128_google_doubles_gmail_storage_adds_text_formatting.txt",
+    "title": "Google doubles Gmail storage, adds text formatting",
+    "url": "https://en.wikinews.org/wiki/Google_doubles_Gmail_storage,_adds_text_formatting",
+    "published": "2024-12-18T12:30:01Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Storage": 6
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 1516
+  }
+]

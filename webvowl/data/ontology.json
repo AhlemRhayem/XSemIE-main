@@ -1,0 +1,1175 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 1.1.0), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en", "undefined" ],
+    "baseIris" : [ "https://saref.etsi.org/core", "http://www.w3.org/1999/02/22-rdf-syntax-ns", "https://w3id.org/oto", "https://3id.org/sco", "http://purl.obolibrary.org/obo", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2003/01/geo/wgs84_pos", "https://3id.org", "http://www.w3.org/ns/prov", "http://www.w3.org/2001/XMLSchema", "http://www.geonames.org/ontology" ],
+    "prefixList" : {
+      "owl" : "http://www.w3.org/2002/07/owl#",
+      "oto" : "https://w3id.org/oto/",
+      "dcterms" : "http://purl.org/dc/terms/",
+      "xsd" : "http://www.w3.org/2001/XMLSchema#",
+      "geoname" : "http://www.geonames.org/ontology#",
+      "obo" : "http://purl.obolibrary.org/obo/",
+      "sco" : "https://3id.org/sco/",
+      "prov" : "http://www.w3.org/ns/prov#",
+      "rdfs" : "http://www.w3.org/2000/01/rdf-schema#",
+      "rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "" : "https://3id.org/sco/",
+      "dc" : "http://purl.org/dc/elements/1.1/",
+      "oeg" : "http://www.w3.org/2003/01/geo/wgs84_pos#",
+      "xml" : "http://www.w3.org/XML/1998/namespace"
+    },
+    "iri" : "https://w3id.org/sco/",
+    "description" : {
+      "undefined" : "The Supply Chain Ontology is an ontology that describes the supply chain domain, focusing on the transfer of products from storage locations to customers."
+    },
+    "other" : {
+      "license" : [ {
+        "identifier" : "license",
+        "language" : "undefined",
+        "value" : "http://creativecommons.org/publicdomain/zero/1.0/",
+        "type" : "iri"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "0",
+    "type" : "owl:Class"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "11",
+    "type" : "owl:Class"
+  }, {
+    "id" : "17",
+    "type" : "owl:Class"
+  }, {
+    "id" : "5",
+    "type" : "owl:Class"
+  }, {
+    "id" : "24",
+    "type" : "owl:Class"
+  }, {
+    "id" : "32",
+    "type" : "owl:Class"
+  }, {
+    "id" : "26",
+    "type" : "owl:Class"
+  }, {
+    "id" : "25",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "3",
+    "type" : "owl:Class"
+  }, {
+    "id" : "34",
+    "type" : "owl:Class"
+  }, {
+    "id" : "31",
+    "type" : "owl:Class"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "51",
+    "type" : "owl:Class"
+  }, {
+    "id" : "16",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "56",
+    "type" : "owl:Class"
+  }, {
+    "id" : "18",
+    "type" : "owl:Class"
+  }, {
+    "id" : "44",
+    "type" : "owl:Class"
+  }, {
+    "id" : "48",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "owl:Class"
+  }, {
+    "id" : "72",
+    "type" : "owl:Class"
+  }, {
+    "id" : "54",
+    "type" : "owl:Class"
+  }, {
+    "id" : "28",
+    "type" : "owl:Class"
+  }, {
+    "id" : "77",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "owl:Class"
+  }, {
+    "id" : "21",
+    "type" : "owl:Class"
+  }, {
+    "id" : "39",
+    "type" : "owl:Class"
+  }, {
+    "id" : "60",
+    "type" : "owl:Class"
+  }, {
+    "id" : "37",
+    "type" : "owl:Class"
+  }, {
+    "id" : "6",
+    "type" : "owl:Class"
+  }, {
+    "id" : "42",
+    "type" : "owl:Class"
+  }, {
+    "id" : "46",
+    "type" : "owl:Class"
+  }, {
+    "id" : "38",
+    "type" : "owl:Class"
+  }, {
+    "id" : "41",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
+    "type" : "owl:Class"
+  }, {
+    "id" : "50",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "62",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "https://3id.org/sco/UnitOfMeasure",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A standardized reference quantity used to express and measure physical or other measurable properties of goods, products, materials, and activities within a supply chain."
+    },
+    "label" : {
+      "IRI-based" : "UnitOfMeasure",
+      "en" : "UnitOfMeasure"
+    },
+    "attributes" : [ "external" ],
+    "id" : "0",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://3id.org/Manufacturing",
+    "baseIri" : "https://3id.org",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A process of transforming raw materials, components, or semi-finished products into finished or intermediate products through production operations."
+    },
+    "label" : {
+      "IRI-based" : "Manufacturing",
+      "en" : "Manufacturing"
+    },
+    "attributes" : [ "external" ],
+    "id" : "2",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "https://w3id.org/oto/OTO_00020211",
+    "baseIri" : "https://w3id.org/oto",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "Means of transport are transport facilities used to transport participants in a journey."
+    },
+    "label" : {
+      "IRI-based" : "OTO_00020211",
+      "undefined" : "Means of Transport"
+    },
+    "subClasses" : [ "8" ],
+    "attributes" : [ "external" ],
+    "id" : "7"
+  }, {
+    "iri" : "https://w3id.org/oto/OTO_00020218",
+    "baseIri" : "https://w3id.org/oto",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A ship is a water vehicle designed for travel across the surface of a body of water."
+    },
+    "annotations" : {
+      "alternativeLabel" : [ {
+        "identifier" : "alternativeLabel",
+        "language" : "undefined",
+        "value" : "Vessel",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "OTO_00020218",
+      "undefined" : "Ship"
+    },
+    "attributes" : [ "external" ],
+    "id" : "11",
+    "superClasses" : [ "12" ]
+  }, {
+    "iri" : "https://3id.org/sco/Attack",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "An intentional hostile action directed against people, assets, infrastructure, or systems that causes or may cause damage, loss, or disruption."
+    },
+    "label" : {
+      "IRI-based" : "Attack",
+      "undefined" : "Attack"
+    },
+    "attributes" : [ "external" ],
+    "id" : "17",
+    "superClasses" : [ "18" ]
+  }, {
+    "iri" : "http://www.w3.org/ns/prov#Person",
+    "baseIri" : "http://www.w3.org/ns/prov",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "Person agents are people."
+    },
+    "label" : {
+      "IRI-based" : "Person",
+      "en" : "Person"
+    },
+    "subClasses" : [ "23" ],
+    "attributes" : [ "external" ],
+    "id" : "5"
+  }, {
+    "iri" : "http://www.w3.org/ns/prov#Role",
+    "baseIri" : "http://www.w3.org/ns/prov",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A function or position that a person or organization holds in relation to another entity in the supply chain, such as supplier or consumer."
+    },
+    "label" : {
+      "IRI-based" : "Role",
+      "en" : "Role"
+    },
+    "subClasses" : [ "25", "26" ],
+    "attributes" : [ "external" ],
+    "id" : "24"
+  }, {
+    "iri" : "https://3id.org/sco/Policy",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A set of principles, rules, or guidelines established by an organization or regulatory authority to govern and guide activities, decisions, and practices within a supply chain."
+    },
+    "label" : {
+      "IRI-based" : "Policy",
+      "en" : "Policy"
+    },
+    "attributes" : [ "external" ],
+    "id" : "32"
+  }, {
+    "iri" : "https://3id.org/sco/Supplier",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A person or organization that provides goods, products, materials, or services to another person or organization within a supply chain."
+    },
+    "label" : {
+      "IRI-based" : "Supplier",
+      "en" : "Supplier"
+    },
+    "attributes" : [ "external" ],
+    "id" : "26",
+    "superClasses" : [ "24" ]
+  }, {
+    "iri" : "https://3id.org/sco/Customer",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A person or organization that receives or purchases goods, products, materials, or services from a supplier within a supply chain."
+    },
+    "label" : {
+      "IRI-based" : "Customer",
+      "en" : "Customer"
+    },
+    "attributes" : [ "external" ],
+    "id" : "25",
+    "superClasses" : [ "24" ]
+  }, {
+    "iri" : "https://3id.org/sco/Event",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "Something that happens at a given place and time and that is\nrelevant to the supply chain, whether planned or unplanned"
+    },
+    "label" : {
+      "IRI-based" : "Event",
+      "undefined" : "Event"
+    },
+    "subClasses" : [ "18" ],
+    "attributes" : [ "external" ],
+    "id" : "15"
+  }, {
+    "iri" : "https://3id.org/sco/Process",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A temporally extended activity involving one or more participants and performed to achieve a particular objective within a supply chain."
+    },
+    "label" : {
+      "IRI-based" : "Process",
+      "en" : "Process"
+    },
+    "subClasses" : [ "2", "38", "39" ],
+    "attributes" : [ "external" ],
+    "id" : "3",
+    "superClasses" : [ "16" ]
+  }, {
+    "iri" : "https://3id.org/sco/Product",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A tangible good or item produced, manufactured, assembled, or processed by an organization and supplied, distributed, or exchanged with other organizations or customers within a supply chain."
+    },
+    "label" : {
+      "IRI-based" : "Product",
+      "en" : "Product"
+    },
+    "attributes" : [ "external" ],
+    "id" : "34"
+  }, {
+    "iri" : "https://3id.org/sco/Risk",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A good or item resulting from production or manufacturing activities that is supplied, distributed, or exchanged between organizations or customers within a supply chain."
+    },
+    "label" : {
+      "IRI-based" : "Risk",
+      "en" : "Risk"
+    },
+    "attributes" : [ "external" ],
+    "id" : "31"
+  }, {
+    "iri" : "https://w3id.org/oto/OTO_00020088",
+    "baseIri" : "https://w3id.org/oto",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A water vehicle is a vehicle that travels on or in water."
+    },
+    "label" : {
+      "IRI-based" : "OTO_00020088",
+      "undefined" : "Water Vehicle"
+    },
+    "subClasses" : [ "11" ],
+    "attributes" : [ "external" ],
+    "id" : "12",
+    "superClasses" : [ "8" ]
+  }, {
+    "iri" : "https://3id.org/sco/NaturalDisaster",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A destructive event caused by natural processes that results in significant damage, loss, or disruption to people, infrastructure, assets, or economic activities."
+    },
+    "label" : {
+      "IRI-based" : "NaturalDisaster",
+      "undefined" : "Natural Disaster"
+    },
+    "attributes" : [ "external" ],
+    "id" : "51",
+    "superClasses" : [ "18" ]
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/BFO_0000015",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "represents an activity or occurrence that unfolds over time and involves one or more participants."
+    },
+    "label" : {
+      "IRI-based" : "BFO_0000015",
+      "en" : "Process"
+    },
+    "subClasses" : [ "3" ],
+    "attributes" : [ "external" ],
+    "id" : "16"
+  }, {
+    "iri" : "https://3id.org/sco/User",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A person who interacts with or participates in supply chain activities, processes, or information systems, either independently or on behalf of an organization."
+    },
+    "label" : {
+      "IRI-based" : "User",
+      "en" : "User"
+    },
+    "attributes" : [ "external" ],
+    "id" : "23",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://3id.org/sco/Strike",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A collective action in which workers temporarily stop or restrict their work to express demands or protest against employment-related conditions, potentially disrupting operational activities."
+    },
+    "label" : {
+      "IRI-based" : "Strike",
+      "undefined" : "Strike"
+    },
+    "attributes" : [ "external" ],
+    "id" : "56",
+    "superClasses" : [ "18" ]
+  }, {
+    "iri" : "https://3id.org/sco/DisruptionEvent",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "An event that interrupts, delays, restricts, or otherwise negatively affects the normal operation or flow of activities, resources, or processes within a supply chain."
+    },
+    "label" : {
+      "IRI-based" : "DisruptionEvent",
+      "undefined" : "Disruption Event"
+    },
+    "subClasses" : [ "60", "17", "51", "50", "56" ],
+    "attributes" : [ "external" ],
+    "id" : "18",
+    "superClasses" : [ "15" ]
+  }, {
+    "iri" : "https://3id.org/sco/ManufacturerCompany",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "An organization that engages in the production or manufacturing of goods by transforming raw materials, components, or other resources into finished or intermediate products."
+    },
+    "label" : {
+      "IRI-based" : "ManufacturerCompany",
+      "en" : "Manufacturer Company"
+    },
+    "attributes" : [ "external" ],
+    "id" : "44",
+    "superClasses" : [ "21" ]
+  }, {
+    "iri" : "http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450060",
+    "baseIri" : "http://www.w3.org/2003/01/geo/wgs84_pos",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "An organization that provides transportation services for the movement of goods or passengers between geographical locations using one or more modes of transport."
+    },
+    "label" : {
+      "IRI-based" : "MED_00450060",
+      "en" : "ShippingCompany"
+    },
+    "attributes" : [ "external" ],
+    "id" : "48",
+    "superClasses" : [ "21" ]
+  }, {
+    "iri" : "http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450062",
+    "baseIri" : "http://www.w3.org/2003/01/geo/wgs84_pos",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A consignment of goods or products designated to be transported from a supplier, manufacturer, or distributor to a specified destination within a supply chain."
+    },
+    "label" : {
+      "IRI-based" : "MED_00450062",
+      "en" : "Shipment"
+    },
+    "attributes" : [ "external" ],
+    "id" : "10"
+  }, {
+    "iri" : "http://www.w3.org/2003/01/geo/wgs84_pos#Point",
+    "baseIri" : "http://www.w3.org/2003/01/geo/wgs84_pos",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A geographic point representing a specific location on or near the Earth's surface, typically described by latitude, longitude, and optionally altitude coordinates using the WGS84 reference system."
+    },
+    "label" : {
+      "IRI-based" : "Point",
+      "en" : "Point"
+    },
+    "attributes" : [ "external" ],
+    "id" : "72"
+  }, {
+    "iri" : "https://3id.org/sco/Continent",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A large, continuous geographical landmass that constitutes one of the major divisions of the Earth's land area."
+    },
+    "label" : {
+      "IRI-based" : "Continent",
+      "undefined" : "Continent"
+    },
+    "attributes" : [ "external" ],
+    "id" : "54",
+    "superClasses" : [ "29" ]
+  }, {
+    "instances" : 0,
+    "union" : [ "5", "37", "6", "15" ],
+    "attributes" : [ "anonymous", "union" ],
+    "id" : "28"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/BFO_0000008",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "An occurrent part of time that can be associated with the duration or temporal extent of activities, events, and processes within a supply chain."
+    },
+    "label" : {
+      "IRI-based" : "BFO_0000008",
+      "en" : "TemporalRegion"
+    },
+    "attributes" : [ "external" ],
+    "id" : "77"
+  }, {
+    "iri" : "http://www.geonames.org/ontology#Feature",
+    "baseIri" : "http://www.geonames.org/ontology",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A geographical entity or phenomenon that occupies or is associated with a specific geographic location or area and can be identified and described by its geographical characteristics"
+    },
+    "label" : {
+      "IRI-based" : "Feature",
+      "en" : "Feature"
+    },
+    "subClasses" : [ "54", "46" ],
+    "attributes" : [ "external" ],
+    "id" : "29"
+  }, {
+    "iri" : "https://3id.org/sco/Organization",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "An organization is a social or legal institution such as a company, society, etc."
+    },
+    "label" : {
+      "IRI-based" : "Organization",
+      "en" : "Organization"
+    },
+    "subClasses" : [ "44", "48" ],
+    "attributes" : [ "external" ],
+    "id" : "21",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "https://3id.org/Assembly",
+    "baseIri" : "https://3id.org",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A process of combining two or more components or parts to produce a complete product or a more complex assembly within a supply chain."
+    },
+    "label" : {
+      "IRI-based" : "Assembly",
+      "en" : "Assembly"
+    },
+    "attributes" : [ "external" ],
+    "id" : "39",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "https://3id.org/sco/GeoPoliticalEvent",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "An event arising from political, diplomatic, territorial, or international relations that affects or may affect the stability, security, or operation of economic activities and supply chains."
+    },
+    "label" : {
+      "IRI-based" : "GeoPoliticalEvent",
+      "undefined" : "Geo Political Event"
+    },
+    "attributes" : [ "external" ],
+    "id" : "60",
+    "superClasses" : [ "18" ]
+  }, {
+    "iri" : "https://3id.org/sco/Storage",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A process or activity of keeping goods, products, or materials in a designated location within a supply chain for a period of time before their subsequent use, processing, distribution, or delivery"
+    },
+    "label" : {
+      "IRI-based" : "Storage",
+      "undefined" : "Storage"
+    },
+    "attributes" : [ "external" ],
+    "id" : "37"
+  }, {
+    "iri" : "http://www.w3.org/ns/prov#Organization",
+    "baseIri" : "http://www.w3.org/ns/prov",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "An organization is a social or legal institution such as a company, society, etc."
+    },
+    "label" : {
+      "IRI-based" : "Organization",
+      "en" : "Organization"
+    },
+    "subClasses" : [ "21" ],
+    "attributes" : [ "external" ],
+    "id" : "6"
+  }, {
+    "iri" : "https://3id.org/sco/Currency",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "en" : "Currency is a monetary unit used as a standard medium of exchange to express the value of goods, services, and financial transactions."
+    },
+    "annotations" : {
+      "exampleOfUsage" : [ {
+        "identifier" : "exampleOfUsage",
+        "language" : "undefined",
+        "value" : "Euro (EUR) – used in Germany and other Eurozone countries.\n\nUS Dollar (USD) – used in the United States.\n\nBritish Pound (GBP) – used in the United Kingdom.\n\nJapanese Yen (JPY) – used in Japan.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Currency",
+      "undefined" : "Currency"
+    },
+    "attributes" : [ "external" ],
+    "id" : "42"
+  }, {
+    "iri" : "https://3id.org/sco/Country",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A geographical and political entity that occupies a defined territory, has established boundaries, and is generally recognized as an independent or sovereign state."
+    },
+    "label" : {
+      "IRI-based" : "Country",
+      "undefined" : "Country"
+    },
+    "attributes" : [ "external" ],
+    "id" : "46",
+    "superClasses" : [ "29" ]
+  }, {
+    "iri" : "https://3id.org/Distribution",
+    "baseIri" : "https://3id.org",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A process of storing, handling, and transporting products from manufacturers or suppliers to customers or other destinations within a supply chain."
+    },
+    "label" : {
+      "IRI-based" : "Distribution",
+      "en" : "Distribution"
+    },
+    "attributes" : [ "external" ],
+    "id" : "38",
+    "superClasses" : [ "3" ]
+  }, {
+    "iri" : "https://3id.org/sco/Price",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A monetary value assigned to a product, good, material, or service exchanged within a supply chain, representing the amount a buyer is required to pay to a supplier."
+    },
+    "label" : {
+      "IRI-based" : "Price",
+      "undefined" : "Price"
+    },
+    "attributes" : [ "external" ],
+    "id" : "41"
+  }, {
+    "iri" : "https://w3id.org/oto/OTO_00020063",
+    "baseIri" : "https://w3id.org/oto",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A vehicle is a means of transport which is built to transport participants in a journey."
+    },
+    "label" : {
+      "IRI-based" : "OTO_00020063",
+      "undefined" : "Vehicle"
+    },
+    "subClasses" : [ "12" ],
+    "attributes" : [ "external" ],
+    "id" : "8",
+    "superClasses" : [ "7" ]
+  }, {
+    "iri" : "https://3id.org/sco/Accident",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "An unplanned event resulting in damage, injury, loss, or disruption to people, assets, infrastructure, or operational activities."
+    },
+    "label" : {
+      "IRI-based" : "Accident",
+      "undefined" : "Accident"
+    },
+    "attributes" : [ "external" ],
+    "id" : "50",
+    "superClasses" : [ "18" ]
+  }, {
+    "iri" : "https://saref.etsi.org/core/UnitofMeasure",
+    "baseIri" : "https://saref.etsi.org/core",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "A unit of measure is a standard used to express a physical quantity."
+    },
+    "label" : {
+      "IRI-based" : "UnitofMeasure",
+      "en" : "Unit Of Measure"
+    },
+    "subClasses" : [ "0" ],
+    "attributes" : [ "external" ],
+    "id" : "1"
+  }, {
+    "iri" : "https://3id.org/sco/ShipmentQuantity",
+    "baseIri" : "https://3id.org/sco",
+    "instances" : 0,
+    "description" : {
+      "undefined" : "The amount or number of goods or products included in a shipment, expressed in an appropriate unit of measurement"
+    },
+    "label" : {
+      "IRI-based" : "ShipmentQuantity",
+      "en" : "ShipmentQuantity"
+    },
+    "attributes" : [ "external" ],
+    "id" : "62"
+  } ],
+  "property" : [ {
+    "id" : "4",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "9",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "13",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "14",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "19",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "20",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "22",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "27",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "30",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "33",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "35",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "36",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "40",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "43",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "45",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "47",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "49",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "52",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "53",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "55",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "57",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "58",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "59",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "61",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "63",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "64",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "65",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "66",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "67",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "68",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "69",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "70",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "71",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "73",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "74",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "75",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "76",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "78",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "79",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "80",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "81",
+    "type" : "owl:objectProperty"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "https://3id.org/sco/belongsTo",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "belongsTo"
+    },
+    "domain" : "5",
+    "attributes" : [ "external", "object" ],
+    "id" : "4"
+  }, {
+    "iri" : "https://saref.etsi.org/core/isMeasuredIn",
+    "baseIri" : "https://saref.etsi.org/core",
+    "range" : "1",
+    "label" : {
+      "IRI-based" : "isMeasuredIn",
+      "undefined" : "isMeasuredIn"
+    },
+    "domain" : "10",
+    "attributes" : [ "external", "object" ],
+    "id" : "9"
+  }, {
+    "iri" : "https://3id.org/sco/suppliedBy",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "suppliedBy"
+    },
+    "domain" : "10",
+    "attributes" : [ "external", "object" ],
+    "id" : "13"
+  }, {
+    "iri" : "https://3id.org/sco/effect",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "16",
+    "label" : {
+      "IRI-based" : "effect",
+      "undefined" : "effect"
+    },
+    "domain" : "15",
+    "attributes" : [ "external", "object" ],
+    "id" : "14"
+  }, {
+    "range" : "8",
+    "domain" : "12",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "19"
+  }, {
+    "range" : "6",
+    "domain" : "21",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "20"
+  }, {
+    "range" : "1",
+    "domain" : "0",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "22"
+  }, {
+    "iri" : "http://www.w3.org/2003/01/geo/wgs84_pos#location",
+    "baseIri" : "http://www.w3.org/2003/01/geo/wgs84_pos",
+    "range" : "29",
+    "description" : {
+      "undefined" : "A process or activity of keeping goods, products, or materials in a designated location within a supply chain for a period of time before their subsequent use, processing, distribution, or delivery"
+    },
+    "label" : {
+      "IRI-based" : "location",
+      "en" : "Storage"
+    },
+    "domain" : "28",
+    "attributes" : [ "external", "object" ],
+    "id" : "27"
+  }, {
+    "iri" : "https://3id.org/sco/hasRisk",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "31",
+    "label" : {
+      "IRI-based" : "hasRisk"
+    },
+    "domain" : "10",
+    "attributes" : [ "external", "object" ],
+    "id" : "30"
+  }, {
+    "iri" : "https://3id.org/sco/inShipment",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "10",
+    "label" : {
+      "IRI-based" : "inShipment",
+      "undefined" : "inShipment"
+    },
+    "domain" : "34",
+    "attributes" : [ "external", "object" ],
+    "id" : "33"
+  }, {
+    "iri" : "https://3id.org/sco/hasAgreementWith",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "hasAgreementWith",
+      "undefined" : "hasAgreementWith"
+    },
+    "domain" : "6",
+    "attributes" : [ "external", "object" ],
+    "id" : "35"
+  }, {
+    "iri" : "https://3id.org/sco/storedIn",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "37",
+    "label" : {
+      "IRI-based" : "storedIn"
+    },
+    "domain" : "10",
+    "attributes" : [ "external", "object" ],
+    "id" : "36"
+  }, {
+    "iri" : "https://3id.org/sco/inCurrency",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "42",
+    "label" : {
+      "IRI-based" : "inCurrency"
+    },
+    "domain" : "41",
+    "attributes" : [ "external", "object" ],
+    "id" : "40"
+  }, {
+    "range" : "21",
+    "domain" : "44",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "43"
+  }, {
+    "range" : "29",
+    "domain" : "46",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "45"
+  }, {
+    "range" : "21",
+    "domain" : "48",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "47"
+  }, {
+    "range" : "18",
+    "domain" : "50",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "49"
+  }, {
+    "range" : "18",
+    "domain" : "51",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "52"
+  }, {
+    "range" : "29",
+    "domain" : "54",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "53"
+  }, {
+    "range" : "18",
+    "domain" : "56",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "55"
+  }, {
+    "range" : "16",
+    "domain" : "3",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "57"
+  }, {
+    "range" : "18",
+    "domain" : "17",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "58"
+  }, {
+    "range" : "18",
+    "domain" : "60",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "59"
+  }, {
+    "iri" : "https://3id.org/sco/hasQuantityinShipment",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "62",
+    "label" : {
+      "IRI-based" : "hasQuantityinShipment",
+      "undefined" : "hasQuantityinShipment"
+    },
+    "domain" : "34",
+    "attributes" : [ "external", "object" ],
+    "id" : "61"
+  }, {
+    "range" : "5",
+    "domain" : "23",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "63"
+  }, {
+    "range" : "24",
+    "domain" : "25",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "64"
+  }, {
+    "range" : "24",
+    "domain" : "26",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "65"
+  }, {
+    "iri" : "https://3id.org/sco/hasRole",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "24",
+    "label" : {
+      "IRI-based" : "hasRole",
+      "undefined" : "hasRole"
+    },
+    "domain" : "5",
+    "attributes" : [ "external", "object" ],
+    "id" : "66"
+  }, {
+    "range" : "15",
+    "domain" : "18",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "67"
+  }, {
+    "range" : "3",
+    "domain" : "2",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "68"
+  }, {
+    "range" : "3",
+    "domain" : "38",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "69"
+  }, {
+    "range" : "3",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "70"
+  }, {
+    "range" : "12",
+    "domain" : "11",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "71"
+  }, {
+    "iri" : "https://3id.org/sco/hasGeographicalLocation",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "72",
+    "label" : {
+      "IRI-based" : "hasGeographicalLocation"
+    },
+    "domain" : "29",
+    "attributes" : [ "external", "object" ],
+    "id" : "73"
+  }, {
+    "iri" : "https://3id.org/sco/hasBuyerPrice",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "41",
+    "label" : {
+      "IRI-based" : "hasBuyerPrice"
+    },
+    "domain" : "10",
+    "attributes" : [ "external", "object" ],
+    "id" : "74"
+  }, {
+    "range" : "7",
+    "domain" : "8",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "75"
+  }, {
+    "iri" : "https://3id.org/sco/hasSellingPrice",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "41",
+    "label" : {
+      "IRI-based" : "hasSellingPrice"
+    },
+    "domain" : "10",
+    "attributes" : [ "external", "object" ],
+    "id" : "76"
+  }, {
+    "iri" : "https://3id.org/sco/responsibleOf",
+    "inverse" : "13",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "10",
+    "label" : {
+      "IRI-based" : "responsibleOf",
+      "undefined" : "responsibleOf"
+    },
+    "domain" : "5",
+    "attributes" : [ "external", "object" ],
+    "id" : "78"
+  }, {
+    "iri" : "https://3id.org/sco/locatedIn",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "72",
+    "label" : {
+      "IRI-based" : "locatedIn",
+      "undefined" : "locatedIn"
+    },
+    "domain" : "6",
+    "attributes" : [ "external", "object" ],
+    "id" : "79"
+  }, {
+    "iri" : "https://3id.org/sco/inTransportation",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "7",
+    "label" : {
+      "IRI-based" : "inTransportation"
+    },
+    "domain" : "10",
+    "attributes" : [ "external", "object" ],
+    "id" : "80"
+  }, {
+    "iri" : "https://3id.org/sco/causedBy",
+    "baseIri" : "https://3id.org/sco",
+    "range" : "15",
+    "label" : {
+      "IRI-based" : "causedBy"
+    },
+    "domain" : "31",
+    "attributes" : [ "external", "object" ],
+    "id" : "81"
+  } ]
+}

@@ -1,0 +1,4 @@
+comparison,n,mean,ci_low,ci_high,roles
+type sensitivity vs all other classes,200,0.14513354851760582,0.11097383448753977,0.182706127893471,"{'head': 100, 'tail': 100}"
+type sensitivity vs admissible other classes only,99,0.030880694896331815,-0.0010118898868509386,0.06758725264215525,"{'head': 50, 'tail': 49}"
+type sensitivity vs forbidden other classes only,180,0.163963341234683,0.12691429808186097,0.20324056970781657,"{'head': 90, 'tail': 90}"

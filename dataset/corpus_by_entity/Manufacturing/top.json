@@ -1,0 +1,333 @@
+[
+  {
+    "file": "59097_sunshine_queen_in_the_spotlight_as_79th_annual_academy_award.txt",
+    "title": "\"Sunshine\", \"Queen\" in the spotlight as 79th Annual Academy Award nominations announced",
+    "url": "https://en.wikinews.org/wiki/%22Sunshine%22,_%22Queen%22_in_the_spotlight_as_79th_Annual_Academy_Award_nominations_announced",
+    "published": "2024-12-18T02:27:39Z",
+    "entity_mentions": 31,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 31
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 9939
+  },
+  {
+    "file": "48395_iran_inaugurates_heavy_water_production_plant.txt",
+    "title": "Iran inaugurates heavy-water production plant",
+    "url": "https://en.wikinews.org/wiki/Iran_inaugurates_heavy-water_production_plant",
+    "published": "2013-08-28T22:12:38Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 9
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 4125
+  },
+  {
+    "file": "82141_obesity_and_the_fat_acceptance_movement_kira_nerusskaya_spea.txt",
+    "title": "Obesity and the Fat Acceptance Movement: Kira Nerusskaya speaks",
+    "url": "https://en.wikinews.org/wiki/Obesity_and_the_Fat_Acceptance_Movement:_Kira_Nerusskaya_speaks",
+    "published": "2024-12-18T15:38:45Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 8
+    },
+    "distinct_entities_in_article": 15,
+    "char_count": 31352
+  },
+  {
+    "file": "10694_mothers_teachers_concerned_about_leukemia_deaths_at_californ.txt",
+    "title": "Mothers, teachers concerned about leukemia deaths at California elementary school",
+    "url": "https://en.wikinews.org/wiki/Mothers,_teachers_concerned_about_leukemia_deaths_at_California_elementary_school",
+    "published": "2024-12-18T14:58:02Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Manufacturing": 8
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 11760
+  },
+  {
+    "file": "109844_wikinews_interviews_eric_saussine_director_of_the_james_bond.txt",
+    "title": "Wikinews interviews Eric Saussine, director of the James Bond fan film Shamelady",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Eric_Saussine,_director_of_the_James_Bond_fan_film_Shamelady",
+    "published": "2024-12-19T05:24:23Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 8
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 7018
+  },
+  {
+    "file": "183053_kke_interview_with_the_greek_communist_party.txt",
+    "title": "KKE: Interview with the Greek Communist Party",
+    "url": "https://en.wikinews.org/wiki/KKE:_Interview_with_the_Greek_Communist_Party",
+    "published": "2024-12-18T13:31:53Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Manufacturing": 1,
+      "Production": 6
+    },
+    "distinct_entities_in_article": 16,
+    "char_count": 19227
+  },
+  {
+    "file": "41270_interview_with_ton_roosendaal_about_elephants_dream_and_free.txt",
+    "title": "Interview with Ton Roosendaal about Elephants Dream and free content movies",
+    "url": "https://en.wikinews.org/wiki/Interview_with_Ton_Roosendaal_about_Elephants_Dream_and_free_content_movies",
+    "published": "2021-08-17T13:06:18Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 6
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 10190
+  },
+  {
+    "file": "60503_cars_big_winner_as_34th_annual_annie_awards_handed_out.txt",
+    "title": "Cars big winner as 34th Annual Annie Awards handed out",
+    "url": "https://en.wikinews.org/wiki/Cars_big_winner_as_34th_Annual_Annie_Awards_handed_out",
+    "published": "2024-12-18T10:35:53Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 6
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 5456
+  },
+  {
+    "file": "917714_cleo_and_dolly_merger_leaves_senior_australian_cleo_editor_s.txt",
+    "title": "Cleo and Dolly merger leaves senior Australian Cleo editor Sharri Markson out of work",
+    "url": "https://en.wikinews.org/wiki/Cleo_and_Dolly_merger_leaves_senior_Australian_Cleo_editor_Sharri_Markson_out_of_work",
+    "published": "2026-04-14T11:08:26Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 6
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3390
+  },
+  {
+    "file": "5117_un_reports_afghan_opium_production_is_up_again.txt",
+    "title": "U.N. reports Afghan opium production is up again",
+    "url": "https://en.wikinews.org/wiki/U.N._reports_Afghan_opium_production_is_up_again",
+    "published": "2024-12-19T04:08:08Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 6
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1726
+  },
+  {
+    "file": "118354_opec_cuts_production_by_22_million_barrels_a_day.txt",
+    "title": "OPEC cuts production by 2.2 million barrels a day",
+    "url": "https://en.wikinews.org/wiki/OPEC_cuts_production_by_2.2_million_barrels_a_day",
+    "published": "2024-12-18T15:36:37Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 6
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 2147
+  },
+  {
+    "file": "263509_employees_killed_in_foxconn_manufacturing_factory.txt",
+    "title": "Employees killed in Foxconn manufacturing factory",
+    "url": "https://en.wikinews.org/wiki/Employees_killed_in_Foxconn_manufacturing_factory",
+    "published": "2024-12-18T11:29:19Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Manufacturing": 1,
+      "Production": 4
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 2228
+  },
+  {
+    "file": "253632_australia_to_lose_2_billion_due_to_japanese_disasters.txt",
+    "title": "Australia to lose $2 billion due to Japanese disasters",
+    "url": "https://en.wikinews.org/wiki/Australia_to_lose_$2_billion_due_to_Japanese_disasters",
+    "published": "2024-12-18T09:33:45Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Manufacturing": 4,
+      "Production": 1
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 1665
+  },
+  {
+    "file": "2970096_eu_agrees_43_billion_chips_act_to_boost_semiconductor_produc.txt",
+    "title": "EU agrees €43 billion Chips Act to boost semiconductor production",
+    "url": "https://en.wikinews.org/wiki/EU_agrees_%E2%82%AC43_billion_Chips_Act_to_boost_semiconductor_production",
+    "published": "2024-12-18T11:21:31Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Manufacturing": 1,
+      "Production": 4
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 1764
+  },
+  {
+    "file": "144091_blown_for_good_author_discusses_life_inside_international_he.txt",
+    "title": "Blown for Good author discusses life inside international headquarters of Scientology",
+    "url": "https://en.wikinews.org/wiki/Blown_for_Good_author_discusses_life_inside_international_headquarters_of_Scientology",
+    "published": "2024-12-18T09:59:15Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 5
+    },
+    "distinct_entities_in_article": 17,
+    "char_count": 26008
+  },
+  {
+    "file": "2942332_uk_clarifies_foreign_domestic_response_to_cost_of_living_cri.txt",
+    "title": "UK clarifies foreign, domestic response to cost of living crisis",
+    "url": "https://en.wikinews.org/wiki/UK_clarifies_foreign,_domestic_response_to_cost_of_living_crisis",
+    "published": "2024-12-19T04:25:13Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 5
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 10681
+  },
+  {
+    "file": "22555_oil_price_jumps_as_rita_heads_to_refineries.txt",
+    "title": "Oil price jumps as Rita heads to refineries",
+    "url": "https://en.wikinews.org/wiki/Oil_price_jumps_as_Rita_heads_to_refineries",
+    "published": "2024-12-18T15:40:39Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 5
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3754
+  },
+  {
+    "file": "60222_annie_awards_for_animation_sunday_wikinews_will_be_there.txt",
+    "title": "Annie Awards for animation Sunday; Wikinews will be there",
+    "url": "https://en.wikinews.org/wiki/Annie_Awards_for_animation_Sunday;_Wikinews_will_be_there",
+    "published": "2024-12-18T03:23:02Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 5
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2947
+  },
+  {
+    "file": "104459_wikinews_interviews_flame_about_special_effects_at_new_zeala.txt",
+    "title": "Wikinews interviews Flame about special effects at New Zealand's Rock2Wgtn festival",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Flame_about_special_effects_at_New_Zealand%27s_Rock2Wgtn_festival",
+    "published": "2024-12-19T05:24:27Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 5
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 9003
+  },
+  {
+    "file": "120053_dairy_cattle_with_names_produce_more_milk_according_to_new_s.txt",
+    "title": "Dairy cattle with names produce more milk, according to new study",
+    "url": "https://en.wikinews.org/wiki/Dairy_cattle_with_names_produce_more_milk,_according_to_new_study",
+    "published": "2024-12-18T11:06:10Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 5
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 7416
+  },
+  {
+    "file": "75370_bratz_picture_filmed_at_high_school_in_rough_area_of_los_ang.txt",
+    "title": "Bratz picture filmed at high school in rough area of Los Angeles, while in session",
+    "url": "https://en.wikinews.org/wiki/Bratz_picture_filmed_at_high_school_in_rough_area_of_Los_Angeles,_while_in_session",
+    "published": "2024-12-18T10:05:52Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 5
+    },
+    "distinct_entities_in_article": 2,
+    "char_count": 4461
+  },
+  {
+    "file": "119672_death_sentences_in_2008_chinese_tainted_milk_scandal.txt",
+    "title": "Death sentences in 2008 Chinese tainted milk scandal",
+    "url": "https://en.wikinews.org/wiki/Death_sentences_in_2008_Chinese_tainted_milk_scandal",
+    "published": "2024-12-18T11:09:38Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Manufacturing": 1,
+      "Production": 3
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 15939
+  },
+  {
+    "file": "87259_us_presidential_candidate_duncan_hunter_speaks_to_wikinews.txt",
+    "title": "US presidential candidate Duncan Hunter speaks to Wikinews",
+    "url": "https://en.wikinews.org/wiki/US_presidential_candidate_Duncan_Hunter_speaks_to_Wikinews",
+    "published": "2024-12-19T04:48:36Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Manufacturing": 1,
+      "Production": 3
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 27250
+  },
+  {
+    "file": "121009_eurovision_73_winner_anne_marie_david_discusses_her_four_dec.txt",
+    "title": "Eurovision '73 winner Anne Marie David discusses her four-decade career and the Contest, past and present",
+    "url": "https://en.wikinews.org/wiki/Eurovision_%2773_winner_Anne_Marie_David_discusses_her_four-decade_career_and_the_Contest,_past_and_present",
+    "published": "2024-12-18T11:35:34Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 4
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 24313
+  },
+  {
+    "file": "102844_wikinews_interviews_organiser_of_new_zealands_rock2wgtn_fest.txt",
+    "title": "Wikinews interviews organiser of New Zealand's Rock2Wgtn festival Phil Sprey",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_organiser_of_New_Zealand%27s_Rock2Wgtn_festival_Phil_Sprey",
+    "published": "2024-12-19T05:28:47Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Production": 4
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 7636
+  }
+]

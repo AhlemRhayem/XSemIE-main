@@ -1,0 +1,355 @@
+[
+  {
+    "file": "2926746_technological_university_dublin_senior_lecturer_dr_lorcan_si.txt",
+    "title": "Technological University Dublin senior lecturer Dr Lorcan Sirr speaks to Wikinews on housing market in Ireland",
+    "url": "https://en.wikinews.org/wiki/Technological_University_Dublin_senior_lecturer_Dr_Lorcan_Sirr_speaks_to_Wikinews_on_housing_market_in_Ireland",
+    "published": "2026-04-15T22:58:08Z",
+    "entity_mentions": 20,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Price": 17,
+      "Amount": 1,
+      "Cost": 2
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 33508
+  },
+  {
+    "file": "18867_canadian_gasoline_tops_1_a_litre_politicians_consider_option.txt",
+    "title": "Canadian gasoline tops $1 a litre, politicians consider options",
+    "url": "https://en.wikinews.org/wiki/Canadian_gasoline_tops_$1_a_litre,_politicians_consider_options",
+    "published": "2024-12-17T16:02:37Z",
+    "entity_mentions": 17,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Price": 15,
+      "Cost": 2
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 2956
+  },
+  {
+    "file": "2955091_irish_energy_supplier_bord_gais_hikes_rates_for_gas_electric.txt",
+    "title": "Irish energy supplier Bord Gáis hikes rates for gas, electricity",
+    "url": "https://en.wikinews.org/wiki/Irish_energy_supplier_Bord_G%C3%A1is_hikes_rates_for_gas,_electricity",
+    "published": "2024-12-18T13:15:18Z",
+    "entity_mentions": 16,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Price": 10,
+      "Cost": 6
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 5050
+  },
+  {
+    "file": "329340_wikinews_holds_reform_party_usa_presidential_candidates_foru.txt",
+    "title": "Wikinews holds Reform Party USA presidential candidates forum",
+    "url": "https://en.wikinews.org/wiki/Wikinews_holds_Reform_Party_USA_presidential_candidates_forum",
+    "published": "2024-12-19T05:21:40Z",
+    "entity_mentions": 15,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Price": 3,
+      "Cost": 12
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 25201
+  },
+  {
+    "file": "21332_colleges_offering_admission_to_displaced_new_orleans_student.txt",
+    "title": "Colleges offering admission to displaced New Orleans students/OH-WY",
+    "url": "https://en.wikinews.org/wiki/Colleges_offering_admission_to_displaced_New_Orleans_students/OH-WY",
+    "published": "2021-04-28T07:39:46Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Amount": 1,
+      "Cost": 13
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 100410
+  },
+  {
+    "file": "229669_uk_royal_mail_announces_record_5p_increase_in_stamp_prices.txt",
+    "title": "UK Royal Mail announces record 5p increase in stamp prices",
+    "url": "https://en.wikinews.org/wiki/UK_Royal_Mail_announces_record_5p_increase_in_stamp_prices",
+    "published": "2024-12-19T04:18:54Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Price": 13,
+      "Cost": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2426
+  },
+  {
+    "file": "22555_oil_price_jumps_as_rita_heads_to_refineries.txt",
+    "title": "Oil price jumps as Rita heads to refineries",
+    "url": "https://en.wikinews.org/wiki/Oil_price_jumps_as_Rita_heads_to_refineries",
+    "published": "2024-12-18T15:40:39Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Price": 14
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3754
+  },
+  {
+    "file": "2942332_uk_clarifies_foreign_domestic_response_to_cost_of_living_cri.txt",
+    "title": "UK clarifies foreign, domestic response to cost of living crisis",
+    "url": "https://en.wikinews.org/wiki/UK_clarifies_foreign,_domestic_response_to_cost_of_living_crisis",
+    "published": "2024-12-19T04:25:13Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Price": 5,
+      "Amount": 1,
+      "Cost": 7
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 10681
+  },
+  {
+    "file": "256282_poverty_rises_as_food_prices_increase.txt",
+    "title": "Poverty rises as food prices increase",
+    "url": "https://en.wikinews.org/wiki/Poverty_rises_as_food_prices_increase",
+    "published": "2024-12-18T16:11:11Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Price": 7,
+      "Amount": 1,
+      "Cost": 5
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 2895
+  },
+  {
+    "file": "139522_uk_energy_companies_announce_that_prices_for_bills_could_inc.txt",
+    "title": "UK energy companies announce that prices for bills could increase",
+    "url": "https://en.wikinews.org/wiki/UK_energy_companies_announce_that_prices_for_bills_could_increase",
+    "published": "2024-12-19T04:25:53Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Price": 10,
+      "Cost": 3
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 2561
+  },
+  {
+    "file": "65393_new_zealands_telecommunications_ranks_low_in_oecd.txt",
+    "title": "New Zealand's telecommunications ranks low in OECD",
+    "url": "https://en.wikinews.org/wiki/New_Zealand%27s_telecommunications_ranks_low_in_OECD",
+    "published": "2013-10-10T14:34:21Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Price": 1,
+      "Amount": 3,
+      "Cost": 8
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1981
+  },
+  {
+    "file": "115227_oil_prices_drop_as_inventories_grow.txt",
+    "title": "Oil prices drop as inventories grow",
+    "url": "https://en.wikinews.org/wiki/Oil_prices_drop_as_inventories_grow",
+    "published": "2024-12-18T15:40:45Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Price": 11,
+      "Amount": 1
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1710
+  },
+  {
+    "file": "9077_pay_by_plastic_pumps_up_gas_prices_in_us.txt",
+    "title": "Pay-by-Plastic pumps up gas prices in U.S.",
+    "url": "https://en.wikinews.org/wiki/Pay-by-Plastic_pumps_up_gas_prices_in_U.S.",
+    "published": "2024-12-18T15:58:06Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Price": 8,
+      "Amount": 1,
+      "Cost": 2
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2321
+  },
+  {
+    "file": "440930_wikinews_interviews_john_wolfe_democratic_party_presidential.txt",
+    "title": "Wikinews interviews John Wolfe, Democratic Party presidential challenger to Barack Obama",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_John_Wolfe,_Democratic_Party_presidential_challenger_to_Barack_Obama",
+    "published": "2024-12-19T05:25:20Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Price": 3,
+      "Cost": 8
+    },
+    "distinct_entities_in_article": 16,
+    "char_count": 36521
+  },
+  {
+    "file": "106499_oil_price_reaches_new_high.txt",
+    "title": "Oil price reaches new high",
+    "url": "https://en.wikinews.org/wiki/Oil_price_reaches_new_high",
+    "published": "2024-12-18T15:40:41Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Price": 9,
+      "Cost": 2
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1216
+  },
+  {
+    "file": "2919446_wikinews_interviews_democratic_candidate_for_the_texas_6th_c.txt",
+    "title": "Wikinews interviews Democratic candidate for the Texas 6th congressional district special election Daryl Eddings, Sr's campaign manager",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Democratic_candidate_for_the_Texas_6th_congressional_district_special_election_Daryl_Eddings,_Sr%27s_campaign_manager",
+    "published": "2024-12-19T05:23:54Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Price": 2,
+      "Amount": 1,
+      "Cost": 7
+    },
+    "distinct_entities_in_article": 17,
+    "char_count": 70475
+  },
+  {
+    "file": "271058_british_gas_to_increase_electricity_gas_prices.txt",
+    "title": "British Gas to increase electricity, gas prices",
+    "url": "https://en.wikinews.org/wiki/British_Gas_to_increase_electricity,_gas_prices",
+    "published": "2024-12-18T10:10:22Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Price": 8,
+      "Amount": 1,
+      "Cost": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2234
+  },
+  {
+    "file": "21331_colleges_offering_admission_to_displaced_new_orleans_student.txt",
+    "title": "Colleges offering admission to displaced New Orleans students/LA-ND",
+    "url": "https://en.wikinews.org/wiki/Colleges_offering_admission_to_displaced_New_Orleans_students/LA-ND",
+    "published": "2021-04-28T07:40:45Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Amount": 2,
+      "Cost": 8
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 95393
+  },
+  {
+    "file": "2923763_each_makes_the_other_more_difficult_to_recover_from_universi.txt",
+    "title": "'Each makes the other more difficult to recover from': University of Sussex professor L. Alan Winters speaks to Wikinews on trade, COVID-19, Brexit",
+    "url": "https://en.wikinews.org/wiki/%27Each_makes_the_other_more_difficult_to_recover_from%27:_University_of_Sussex_professor_L._Alan_Winters_speaks_to_Wikinews_on_trade,_COVID-19,_Brexit",
+    "published": "2026-04-15T23:29:17Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Amount": 6,
+      "Cost": 4
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 30730
+  },
+  {
+    "file": "26146_us_producer_price_index_shows_inflation_at_bay.txt",
+    "title": "U.S. Producer Price Index shows inflation at bay",
+    "url": "https://en.wikinews.org/wiki/U.S._Producer_Price_Index_shows_inflation_at_bay",
+    "published": "2024-12-19T04:10:14Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Price": 9,
+      "Cost": 1
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1033
+  },
+  {
+    "file": "271300_chinas_consumer_prices_rise_to_a_three_year_high_in_june_as_.txt",
+    "title": "China's consumer prices rise to a three-year high in June as food prices soar 14.4 percent",
+    "url": "https://en.wikinews.org/wiki/China%27s_consumer_prices_rise_to_a_three-year_high_in_June_as_food_prices_soar_14.4_percent",
+    "published": "2024-12-18T10:44:01Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Price": 9,
+      "Cost": 1
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 2902
+  },
+  {
+    "file": "21328_colleges_offering_admission_to_displaced_new_orleans_student.txt",
+    "title": "Colleges offering admission to displaced New Orleans students/AL-KY",
+    "url": "https://en.wikinews.org/wiki/Colleges_offering_admission_to_displaced_New_Orleans_students/AL-KY",
+    "published": "2007-11-27T00:33:23Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Cost": 10
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 97361
+  },
+  {
+    "file": "2938926_australian_authorities_probe_rapid_antigen_test_price_gougin.txt",
+    "title": "Australian authorities probe rapid antigen test price gouging",
+    "url": "https://en.wikinews.org/wiki/Australian_authorities_probe_rapid_antigen_test_price_gouging",
+    "published": "2024-12-18T09:39:23Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Price": 10
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2744
+  },
+  {
+    "file": "8076_aarp_claims_us_prescription_drug_prices_continue_to_rise.txt",
+    "title": "AARP claims US prescription drug prices continue to rise",
+    "url": "https://en.wikinews.org/wiki/AARP_claims_US_prescription_drug_prices_continue_to_rise",
+    "published": "2024-12-18T03:03:27Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Price": 10
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1642
+  },
+  {
+    "file": "61520_sirius_ceo_visits_congress.txt",
+    "title": "Sirius CEO visits congress",
+    "url": "https://en.wikinews.org/wiki/Sirius_CEO_visits_congress",
+    "published": "2024-12-19T02:55:36Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Price": 5,
+      "Cost": 4
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 9002
+  }
+]

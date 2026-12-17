@@ -1,0 +1,332 @@
+[
+  {
+    "file": "45168_day_of_attacks_continue_in_israel_and_lebanon.txt",
+    "title": "Day of attacks continue in Israel and Lebanon",
+    "url": "https://en.wikinews.org/wiki/Day_of_attacks_continue_in_Israel_and_Lebanon",
+    "published": "2019-11-08T04:29:23Z",
+    "entity_mentions": 15,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 15
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 8693
+  },
+  {
+    "file": "369409_syrian_citizen_journalists_risk_death_targeted_city_of_homs_.txt",
+    "title": "Syrian citizen journalists risk death, targeted; city of Homs facing starvation",
+    "url": "https://en.wikinews.org/wiki/Syrian_citizen_journalists_risk_death,_targeted;_city_of_Homs_facing_starvation",
+    "published": "2024-12-19T03:31:31Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Attack": 11,
+      "Assault": 2
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 15785
+  },
+  {
+    "file": "150789_at_least_twelve_die_in_mogadishu_attacks.txt",
+    "title": "At least twelve die in Mogadishu attacks",
+    "url": "https://en.wikinews.org/wiki/At_least_twelve_die_in_Mogadishu_attacks",
+    "published": "2024-12-18T09:30:26Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 12
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 5706
+  },
+  {
+    "file": "45218_hezbollah_israel_war_continues_for_a_third_day.txt",
+    "title": "Hezbollah-Israel war continues for a third day",
+    "url": "https://en.wikinews.org/wiki/Hezbollah-Israel_war_continues_for_a_third_day",
+    "published": "2013-09-16T15:18:28Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 12
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 7087
+  },
+  {
+    "file": "102512_un_military_attacks_on_darfur_violated_international_law.txt",
+    "title": "UN: Military attacks on Darfur violated international law",
+    "url": "https://en.wikinews.org/wiki/UN:_Military_attacks_on_Darfur_violated_international_law",
+    "published": "2024-12-19T04:33:37Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 11
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 4612
+  },
+  {
+    "file": "122141_real_ira_claims_responsibility_for_gun_attack.txt",
+    "title": "Real IRA claims responsibility for gun attack",
+    "url": "https://en.wikinews.org/wiki/Real_IRA_claims_responsibility_for_gun_attack",
+    "published": "2024-12-18T16:23:33Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 11
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2332
+  },
+  {
+    "file": "555902_on_the_campaign_trail_october_2012.txt",
+    "title": "On the campaign trail, October 2012",
+    "url": "https://en.wikinews.org/wiki/On_the_campaign_trail,_October_2012",
+    "published": "2024-12-18T15:43:25Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 10
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 14938
+  },
+  {
+    "file": "13860_coordinated_terrorist_attack_hits_london.txt",
+    "title": "Coordinated terrorist attack hits London",
+    "url": "https://en.wikinews.org/wiki/Coordinated_terrorist_attack_hits_London",
+    "published": "2024-12-17T16:04:28Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 10
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 11804
+  },
+  {
+    "file": "97912_711chanorg_administrator_calls_for_an_end_to_attacks_on_scie.txt",
+    "title": "711chan.org administrator calls for an end to attacks on Scientology",
+    "url": "https://en.wikinews.org/wiki/711chan.org_administrator_calls_for_an_end_to_attacks_on_Scientology",
+    "published": "2024-12-18T03:01:54Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 10
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 5017
+  },
+  {
+    "file": "2925714_ransomware_attack_hits_over_200_us_companies_forces_swedish_.txt",
+    "title": "Ransomware attack hits over 200 US companies, forces Swedish grocery chain to close",
+    "url": "https://en.wikinews.org/wiki/Ransomware_attack_hits_over_200_US_companies,_forces_Swedish_grocery_chain_to_close",
+    "published": "2024-12-18T16:22:37Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 10
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2395
+  },
+  {
+    "file": "231269_serious_terror_threat_in_mumbai_police_hunt_four_suspected_m.txt",
+    "title": "'Serious' terror threat in Mumbai; police hunt four suspected militants",
+    "url": "https://en.wikinews.org/wiki/%27Serious%27_terror_threat_in_Mumbai;_police_hunt_four_suspected_militants",
+    "published": "2024-12-18T02:31:25Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 10
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2312
+  },
+  {
+    "file": "187659_at_least_65_dead_after_train_derailment_in_west_bengal_india.txt",
+    "title": "At least 65 dead after train derailment in West Bengal, India",
+    "url": "https://en.wikinews.org/wiki/At_least_65_dead_after_train_derailment_in_West_Bengal,_India",
+    "published": "2024-12-18T08:30:18Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Attack": 6,
+      "Sabotage": 3
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3978
+  },
+  {
+    "file": "27839_sydney_racial_violence_continues.txt",
+    "title": "Sydney racial violence continues",
+    "url": "https://en.wikinews.org/wiki/Sydney_racial_violence_continues",
+    "published": "2024-12-19T03:30:49Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Attack": 5,
+      "Assault": 4
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 5243
+  },
+  {
+    "file": "25541_armed_gunmen_attack_cruise_ship_off_somali_coast.txt",
+    "title": "Armed gunmen attack cruise ship off Somali coast",
+    "url": "https://en.wikinews.org/wiki/Armed_gunmen_attack_cruise_ship_off_Somali_coast",
+    "published": "2024-12-18T03:28:02Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 9
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 2482
+  },
+  {
+    "file": "2808210_google_performs_first_successful_collision_attack_on_sha_1_s.txt",
+    "title": "Google performs first successful collision attack on SHA-1 security algorithm",
+    "url": "https://en.wikinews.org/wiki/Google_performs_first_successful_collision_attack_on_SHA-1_security_algorithm",
+    "published": "2024-12-18T12:30:31Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 9
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 3713
+  },
+  {
+    "file": "2878635_oil_facilities_in_saudi_arabia_hit_by_drone_attacks.txt",
+    "title": "Oil facilities in Saudi Arabia hit by drone attacks",
+    "url": "https://en.wikinews.org/wiki/Oil_facilities_in_Saudi_Arabia_hit_by_drone_attacks",
+    "published": "2024-12-18T15:40:29Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 9
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2046
+  },
+  {
+    "file": "30055_tamil_tigers_blamed_for_attack_on_sri_lankan_navy.txt",
+    "title": "Tamil Tigers blamed for attack on Sri Lankan Navy",
+    "url": "https://en.wikinews.org/wiki/Tamil_Tigers_blamed_for_attack_on_Sri_Lankan_Navy",
+    "published": "2024-12-19T03:34:45Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 9
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1932
+  },
+  {
+    "file": "147025_us_uk_embassies_in_yemen_close_due_to_al_qaeda_threat.txt",
+    "title": "US, UK embassies in Yemen close due to al-Qaeda threat",
+    "url": "https://en.wikinews.org/wiki/US,_UK_embassies_in_Yemen_close_due_to_al-Qaeda_threat",
+    "published": "2024-12-19T04:52:21Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Attack": 7,
+      "Assault": 1
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 5139
+  },
+  {
+    "file": "739653_white_house_releases_benghazi_emails.txt",
+    "title": "White House releases Benghazi emails",
+    "url": "https://en.wikinews.org/wiki/White_House_releases_Benghazi_emails",
+    "published": "2024-12-19T05:12:59Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Attack": 6,
+      "Assault": 2
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 2196
+  },
+  {
+    "file": "259551_osama_bin_laden_killed_in_us_operation_in_pakistan_white_hou.txt",
+    "title": "Osama bin Laden killed in U.S. operation in Pakistan, White House says",
+    "url": "https://en.wikinews.org/wiki/Osama_bin_Laden_killed_in_U.S._operation_in_Pakistan,_White_House_says",
+    "published": "2024-12-18T15:48:26Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 8
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 9711
+  },
+  {
+    "file": "63922_israeli_website_reports_speculation_over_us_attack_on_iran_i.txt",
+    "title": "Israeli website reports speculation over U.S. attack on Iran in April",
+    "url": "https://en.wikinews.org/wiki/Israeli_website_reports_speculation_over_U.S._attack_on_Iran_in_April",
+    "published": "2020-09-05T01:33:36Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 8
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 4900
+  },
+  {
+    "file": "69548_pirate_attacks_bring_un_aid_to_somalia_to_a_halt.txt",
+    "title": "Pirate attacks bring UN aid to Somalia to a halt",
+    "url": "https://en.wikinews.org/wiki/Pirate_attacks_bring_UN_aid_to_Somalia_to_a_halt",
+    "published": "2024-12-18T16:02:42Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 8
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 3220
+  },
+  {
+    "file": "73076_four_killed_as_missile_strikes_aircraft_carrying_ivory_coast.txt",
+    "title": "Four killed as missile strikes aircraft carrying Ivory Coast PM Guillaume Soro",
+    "url": "https://en.wikinews.org/wiki/Four_killed_as_missile_strikes_aircraft_carrying_Ivory_Coast_PM_Guillaume_Soro",
+    "published": "2024-12-18T12:11:30Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 8
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3618
+  },
+  {
+    "file": "39539_us_web_host_target_of_denial_of_service_attack.txt",
+    "title": "U.S. Web host target of denial-of-service attack",
+    "url": "https://en.wikinews.org/wiki/U.S._Web_host_target_of_denial-of-service_attack",
+    "published": "2013-08-19T22:41:48Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 8
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2496
+  },
+  {
+    "file": "260427_al_qaeda_says_bin_laden_death_will_not_be_wasted_pentagon_re.txt",
+    "title": "Al-Qaeda says bin Laden death will 'not be wasted'; Pentagon releases videos of terrorist leader in compound",
+    "url": "https://en.wikinews.org/wiki/Al-Qaeda_says_bin_Laden_death_will_%27not_be_wasted%27;_Pentagon_releases_videos_of_terrorist_leader_in_compound",
+    "published": "2024-12-18T03:13:38Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Attack": 8
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 6697
+  }
+]

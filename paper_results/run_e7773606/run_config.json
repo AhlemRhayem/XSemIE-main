@@ -1,0 +1,19 @@
+{
+ "re": "re_deberta-v3-base",
+ "ner": "ner_roberta-base",
+ "constraints": "True",
+ "n": "100",
+ "seed": "13",
+ "lime": "2000",
+ "shap": "1024",
+ "bg": "5",
+ "alpha": "0.5",
+ "top_k": "5",
+ "draws": "5",
+ "plaus": "50",
+ "stab": "100",
+ "wd_first": "True",
+ "pool_k": "8",
+ "ba_same": "True",
+ "val_replaced": "True"
+}

@@ -1,0 +1,327 @@
+[
+  {
+    "file": "276846_china_sends_its_first_aircraft_carrier_to_sea.txt",
+    "title": "China sends its first aircraft carrier to sea",
+    "url": "https://en.wikinews.org/wiki/China_sends_its_first_aircraft_carrier_to_sea",
+    "published": "2024-12-18T10:43:15Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 8
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1581
+  },
+  {
+    "file": "87805_indonesias_transport_minister_tells_airlines_not_to_buy_euro.txt",
+    "title": "Indonesia's transport minister tells airlines not to buy European aircraft due to EU ban",
+    "url": "https://en.wikinews.org/wiki/Indonesia%27s_transport_minister_tells_airlines_not_to_buy_European_aircraft_due_to_EU_ban",
+    "published": "2024-12-18T13:02:42Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 6
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2987
+  },
+  {
+    "file": "150262_2009_was_worst_year_for_airlines_says_international_air_tran.txt",
+    "title": "2009 was worst year for airlines, says International Air Transport Association",
+    "url": "https://en.wikinews.org/wiki/2009_was_worst_year_for_airlines,_says_International_Air_Transport_Association",
+    "published": "2024-12-18T02:54:41Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 5
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3303
+  },
+  {
+    "file": "115344_indian_aviation_sector_hit_by_financial_trouble_domestic_tra.txt",
+    "title": "Indian aviation sector hit by financial trouble; domestic traffic at five-year low",
+    "url": "https://en.wikinews.org/wiki/Indian_aviation_sector_hit_by_financial_trouble;_domestic_traffic_at_five-year_low",
+    "published": "2024-12-18T13:01:02Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 5
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3178
+  },
+  {
+    "file": "128507_four_indonesian_airlines_allowed_back_into_europe_zambia_kaz.txt",
+    "title": "Four Indonesian airlines allowed back into Europe; Zambia, Kazakhstan banned",
+    "url": "https://en.wikinews.org/wiki/Four_Indonesian_airlines_allowed_back_into_Europe;_Zambia,_Kazakhstan_banned",
+    "published": "2024-12-18T12:10:11Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 5
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2775
+  },
+  {
+    "file": "17682_ceremony_takes_place_for_decommissioned_royal_navy_flagship.txt",
+    "title": "Ceremony takes place for decommissioned Royal Navy flagship",
+    "url": "https://en.wikinews.org/wiki/Ceremony_takes_place_for_decommissioned_Royal_Navy_flagship",
+    "published": "2024-12-17T16:03:03Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 5
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1873
+  },
+  {
+    "file": "104173_indonesia_angered_as_nations_airlines_all_remain_banned_in_e.txt",
+    "title": "Indonesia angered as nation's airlines all remain banned in EU airspace",
+    "url": "https://en.wikinews.org/wiki/Indonesia_angered_as_nation%27s_airlines_all_remain_banned_in_EU_airspace",
+    "published": "2024-12-18T13:02:20Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 5
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 2149
+  },
+  {
+    "file": "102365_indonesia_grounds_adam_air_may_be_permanently_shut_down_in_t.txt",
+    "title": "Indonesia grounds Adam Air; may be permanently shut down in three months",
+    "url": "https://en.wikinews.org/wiki/Indonesia_grounds_Adam_Air;_may_be_permanently_shut_down_in_three_months",
+    "published": "2024-12-18T13:02:26Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 4
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 4288
+  },
+  {
+    "file": "88840_2007_was_particularly_good_year_for_aviation_safety.txt",
+    "title": "2007 was particularly good year for aviation safety",
+    "url": "https://en.wikinews.org/wiki/2007_was_particularly_good_year_for_aviation_safety",
+    "published": "2024-12-18T02:51:37Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 4
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 4682
+  },
+  {
+    "file": "87838_cathal_ryan_early_board_member_and_son_of_co_founder_of_iris.txt",
+    "title": "Cathal Ryan, early board member and son of co-founder of Irish flag carrier Ryanair, dies at 48",
+    "url": "https://en.wikinews.org/wiki/Cathal_Ryan,_early_board_member_and_son_of_co-founder_of_Irish_flag_carrier_Ryanair,_dies_at_48",
+    "published": "2024-12-18T10:36:27Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 4
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3673
+  },
+  {
+    "file": "2923234_austrian_airlines_cancels_moscow_bound_flight_after_russia_r.txt",
+    "title": "Austrian Airlines cancels Moscow-bound flight after Russia refuses a reroute outside Belarusian airspace",
+    "url": "https://en.wikinews.org/wiki/Austrian_Airlines_cancels_Moscow-bound_flight_after_Russia_refuses_a_reroute_outside_Belarusian_airspace",
+    "published": "2024-12-18T09:45:21Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 4
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3460
+  },
+  {
+    "file": "72695_no_survivors_in_cambodian_air_crash.txt",
+    "title": "No survivors in Cambodian air crash",
+    "url": "https://en.wikinews.org/wiki/No_survivors_in_Cambodian_air_crash",
+    "published": "2024-12-18T15:30:05Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 4
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 3822
+  },
+  {
+    "file": "109376_40th_ariane_5_rocket_launches_protostar_1_and_badr_6_satelli.txt",
+    "title": "40th Ariane 5 rocket launches ProtoStar-1 and Badr-6 satellites",
+    "url": "https://en.wikinews.org/wiki/40th_Ariane_5_rocket_launches_ProtoStar-1_and_Badr-6_satellites",
+    "published": "2024-12-18T02:58:26Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 4
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 3538
+  },
+  {
+    "file": "144082_british_airways_and_iberia_agree_to_merge.txt",
+    "title": "British Airways and Iberia agree to merge",
+    "url": "https://en.wikinews.org/wiki/British_Airways_and_Iberia_agree_to_merge",
+    "published": "2024-12-18T10:09:32Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 4
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 2057
+  },
+  {
+    "file": "54804_us_airways_makes_bid_on_delta.txt",
+    "title": "U.S. Airways makes bid on Delta",
+    "url": "https://en.wikinews.org/wiki/U.S._Airways_makes_bid_on_Delta",
+    "published": "2024-12-19T04:08:14Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 4
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1597
+  },
+  {
+    "file": "193591_us_airlines_eke_out_us12_million_profit_in_first_quarter.txt",
+    "title": "US airlines eke out US$12 million profit in first quarter",
+    "url": "https://en.wikinews.org/wiki/US_airlines_eke_out_US$12_million_profit_in_first_quarter",
+    "published": "2024-12-19T04:41:15Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 4
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 1643
+  },
+  {
+    "file": "250757_in_pictures_japan_earthquake_and_tsunami.txt",
+    "title": "In pictures: Japan earthquake and tsunami",
+    "url": "https://en.wikinews.org/wiki/In_pictures:_Japan_earthquake_and_tsunami",
+    "published": "2024-12-18T12:57:12Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 3
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 4437
+  },
+  {
+    "file": "31979_queenslands_biggest_oil_spill_in_35_years.txt",
+    "title": "Queensland's biggest oil spill in 35 years",
+    "url": "https://en.wikinews.org/wiki/Queensland%27s_biggest_oil_spill_in_35_years",
+    "published": "2024-12-18T16:20:38Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 3
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2472
+  },
+  {
+    "file": "251582_att_to_purchase_t_mobile_for_us39_billion.txt",
+    "title": "AT&T to purchase T-Mobile for US$39 billion",
+    "url": "https://en.wikinews.org/wiki/AT%26T_to_purchase_T-Mobile_for_US$39_billion",
+    "published": "2024-12-18T03:05:06Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 3
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2338
+  },
+  {
+    "file": "103750_olympic_torch_faces_protests_in_san_francisco.txt",
+    "title": "Olympic torch faces protests in San Francisco",
+    "url": "https://en.wikinews.org/wiki/Olympic_torch_faces_protests_in_San_Francisco",
+    "published": "2024-12-18T15:42:15Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 3
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 4042
+  },
+  {
+    "file": "85410_indonesian_air_industry_signs_safety_deal_ahead_of_eu_ban_re.txt",
+    "title": "Indonesian air industry signs safety deal ahead of EU ban review",
+    "url": "https://en.wikinews.org/wiki/Indonesian_air_industry_signs_safety_deal_ahead_of_EU_ban_review",
+    "published": "2024-12-18T13:02:46Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 3
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 3295
+  },
+  {
+    "file": "202606_federal_aviation_administration_proposes_us242m_fine_against.txt",
+    "title": "Federal Aviation Administration proposes US$24.2m fine against American Airlines",
+    "url": "https://en.wikinews.org/wiki/Federal_Aviation_Administration_proposes_US$24.2m_fine_against_American_Airlines",
+    "published": "2026-04-18T15:42:58Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 3
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2458
+  },
+  {
+    "file": "128829_toyota_employs_the_japanese_hybrid_solar_powered_vehicle_car.txt",
+    "title": "Toyota employs the Japanese hybrid solar powered vehicle carrier ship 'Auriga Leader'",
+    "url": "https://en.wikinews.org/wiki/Toyota_employs_the_Japanese_hybrid_solar_powered_vehicle_carrier_ship_%27Auriga_Leader%27",
+    "published": "2024-12-19T03:54:24Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 3
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1566
+  },
+  {
+    "file": "21314_us_carrier_delta_air_lines_cuts_jobs_sells_planes.txt",
+    "title": "US carrier Delta Air Lines cuts jobs, sells planes",
+    "url": "https://en.wikinews.org/wiki/US_carrier_Delta_Air_Lines_cuts_jobs,_sells_planes",
+    "published": "2024-12-17T16:29:51Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 3
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 896
+  },
+  {
+    "file": "101744_adam_air_may_be_shut_down_after_string_of_accidents.txt",
+    "title": "Adam Air may be shut down after string of accidents",
+    "url": "https://en.wikinews.org/wiki/Adam_Air_may_be_shut_down_after_string_of_accidents",
+    "published": "2024-12-18T03:07:22Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Carrier": 3
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1973
+  }
+]

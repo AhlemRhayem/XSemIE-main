@@ -1,0 +1,362 @@
+[
+  {
+    "file": "2893319_neuroscientists_tell_wikinews_about_empathy_and_harm_aversio.txt",
+    "title": "Neuroscientists tell Wikinews about empathy and harm aversion observed in lab rats",
+    "url": "https://en.wikinews.org/wiki/Neuroscientists_tell_Wikinews_about_empathy_and_harm_aversion_observed_in_lab_rats",
+    "published": "2024-12-18T15:14:32Z",
+    "entity_mentions": 36,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Process": 11,
+      "Activity": 25
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 44637
+  },
+  {
+    "file": "21332_colleges_offering_admission_to_displaced_new_orleans_student.txt",
+    "title": "Colleges offering admission to displaced New Orleans students/OH-WY",
+    "url": "https://en.wikinews.org/wiki/Colleges_offering_admission_to_displaced_New_Orleans_students/OH-WY",
+    "published": "2021-04-28T07:39:46Z",
+    "entity_mentions": 19,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Process": 15,
+      "Operation": 2,
+      "Procedure": 2
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 100410
+  },
+  {
+    "file": "2919446_wikinews_interviews_democratic_candidate_for_the_texas_6th_c.txt",
+    "title": "Wikinews interviews Democratic candidate for the Texas 6th congressional district special election Daryl Eddings, Sr's campaign manager",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Democratic_candidate_for_the_Texas_6th_congressional_district_special_election_Daryl_Eddings,_Sr%27s_campaign_manager",
+    "published": "2024-12-19T05:23:54Z",
+    "entity_mentions": 15,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Process": 6,
+      "Activity": 1,
+      "Operation": 8
+    },
+    "distinct_entities_in_article": 17,
+    "char_count": 70475
+  },
+  {
+    "file": "21328_colleges_offering_admission_to_displaced_new_orleans_student.txt",
+    "title": "Colleges offering admission to displaced New Orleans students/AL-KY",
+    "url": "https://en.wikinews.org/wiki/Colleges_offering_admission_to_displaced_New_Orleans_students/AL-KY",
+    "published": "2007-11-27T00:33:23Z",
+    "entity_mentions": 15,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Process": 13,
+      "Operation": 1,
+      "Procedure": 1
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 97361
+  },
+  {
+    "file": "21331_colleges_offering_admission_to_displaced_new_orleans_student.txt",
+    "title": "Colleges offering admission to displaced New Orleans students/LA-ND",
+    "url": "https://en.wikinews.org/wiki/Colleges_offering_admission_to_displaced_New_Orleans_students/LA-ND",
+    "published": "2021-04-28T07:40:45Z",
+    "entity_mentions": 15,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Process": 11,
+      "Operation": 2,
+      "Procedure": 2
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 95393
+  },
+  {
+    "file": "21304_colleges_offering_admission_to_displaced_new_orleans_graduat.txt",
+    "title": "Colleges offering admission to displaced New Orleans graduate students",
+    "url": "https://en.wikinews.org/wiki/Colleges_offering_admission_to_displaced_New_Orleans_graduate_students",
+    "published": "2024-12-17T16:04:00Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Process": 12,
+      "Procedure": 1
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 83127
+  },
+  {
+    "file": "1255035_wikinews_interviews_indiana_state_senator_mike_delph.txt",
+    "title": "Wikinews interviews Indiana State Senator Mike Delph",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Indiana_State_Senator_Mike_Delph",
+    "published": "2024-12-19T05:24:58Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Process": 13
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 66165
+  },
+  {
+    "file": "8075_united_states_arrests_10340_fugitives_in_first_of_kind_natio.txt",
+    "title": "United States arrests 10,340 fugitives in first-of-kind nationwide sweep",
+    "url": "https://en.wikinews.org/wiki/United_States_arrests_10,340_fugitives_in_first-of-kind_nationwide_sweep",
+    "published": "2024-12-19T04:57:04Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Activity": 1,
+      "Operation": 10
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3459
+  },
+  {
+    "file": "103804_wikinews_interviews_team_behind_the_2000th_featured_wikipedi.txt",
+    "title": "Wikinews interviews team behind the 2,000th featured Wikipedia article",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_team_behind_the_2,000th_featured_Wikipedia_article",
+    "published": "2024-12-19T05:29:05Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Process": 9,
+      "Activity": 1
+    },
+    "distinct_entities_in_article": 15,
+    "char_count": 44364
+  },
+  {
+    "file": "259551_osama_bin_laden_killed_in_us_operation_in_pakistan_white_hou.txt",
+    "title": "Osama bin Laden killed in U.S. operation in Pakistan, White House says",
+    "url": "https://en.wikinews.org/wiki/Osama_bin_Laden_killed_in_U.S._operation_in_Pakistan,_White_House_says",
+    "published": "2024-12-18T15:48:26Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Process": 1,
+      "Operation": 9
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 9711
+  },
+  {
+    "file": "118332_cleveland_ohio_clinic_performs_uss_first_face_transplant.txt",
+    "title": "Cleveland, Ohio clinic performs US's first face transplant",
+    "url": "https://en.wikinews.org/wiki/Cleveland,_Ohio_clinic_performs_US%27s_first_face_transplant",
+    "published": "2024-12-18T10:49:30Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Operation": 7,
+      "Procedure": 3
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 7200
+  },
+  {
+    "file": "3567_venezuela_colombia_crisis_continues.txt",
+    "title": "Venezuela-Colombia crisis continues",
+    "url": "https://en.wikinews.org/wiki/Venezuela-Colombia_crisis_continues",
+    "published": "2024-12-19T05:02:11Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Process": 8,
+      "Activity": 2
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 8949
+  },
+  {
+    "file": "204805_bp_report_into_gulf_of_mexico_disaster_lays_blame_on_other_c.txt",
+    "title": "BP report into Gulf of Mexico disaster lays blame on other contractors",
+    "url": "https://en.wikinews.org/wiki/BP_report_into_Gulf_of_Mexico_disaster_lays_blame_on_other_contractors",
+    "published": "2024-12-18T09:49:02Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Process": 2,
+      "Operation": 5,
+      "Procedure": 2
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 11049
+  },
+  {
+    "file": "21543_how_the_army_corps_of_engineers_closed_one_new_orleans_breac.txt",
+    "title": "How the Army Corps of Engineers closed one New Orleans breach",
+    "url": "https://en.wikinews.org/wiki/How_the_Army_Corps_of_Engineers_closed_one_New_Orleans_breach",
+    "published": "2024-12-17T16:10:38Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Process": 1,
+      "Activity": 1,
+      "Operation": 7
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 14027
+  },
+  {
+    "file": "2896533_neanderthals_knew_what_they_were_doing_archologist_dr_naomi_.txt",
+    "title": "Neanderthals 'knew what they were doing': Archæologist Dr Naomi Martisius discusses her findings about Neanderthals' behaviour with Wikinews",
+    "url": "https://en.wikinews.org/wiki/Neanderthals_%27knew_what_they_were_doing%27:_Arch%C3%A6ologist_Dr_Naomi_Martisius_discusses_her_findings_about_Neanderthals%27_behaviour_with_Wikinews",
+    "published": "2024-12-18T15:12:46Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Process": 2,
+      "Activity": 5,
+      "Procedure": 2
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 43307
+  },
+  {
+    "file": "24300_colombian_constitutional_court_passes_presidential_re_electi.txt",
+    "title": "Colombian Constitutional Court passes presidential re-election",
+    "url": "https://en.wikinews.org/wiki/Colombian_Constitutional_Court_passes_presidential_re-election",
+    "published": "2024-12-18T10:51:34Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Process": 4,
+      "Activity": 1,
+      "Procedure": 4
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 12645
+  },
+  {
+    "file": "52909_canadas_scarborough_east_ward_44_city_council_candidates_spe.txt",
+    "title": "Canada's Scarborough East (Ward 44) city council candidates speak",
+    "url": "https://en.wikinews.org/wiki/Canada%27s_Scarborough_East_(Ward_44)_city_council_candidates_speak",
+    "published": "2024-12-18T10:27:36Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Process": 6,
+      "Activity": 1,
+      "Operation": 2
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 15555
+  },
+  {
+    "file": "111988_canadian_military_exercise_nanook_2008_travels_through_uncha.txt",
+    "title": "Canadian military exercise NANOOK 2008 travels through uncharted waters",
+    "url": "https://en.wikinews.org/wiki/Canadian_military_exercise_NANOOK_2008_travels_through_uncharted_waters",
+    "published": "2024-12-18T10:32:14Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Process": 1,
+      "Activity": 1,
+      "Operation": 7
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 2176
+  },
+  {
+    "file": "53019_canadas_beacheseast_york_ward_32_city_council_candidates_spe.txt",
+    "title": "Canada's Beaches—East York (Ward 32) city council candidates speak",
+    "url": "https://en.wikinews.org/wiki/Canada%27s_Beaches%E2%80%94East_York_(Ward_32)_city_council_candidates_speak",
+    "published": "2024-12-18T10:27:04Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Process": 6,
+      "Activity": 3
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 19057
+  },
+  {
+    "file": "97944_anonymous_plans_to_protest_church_of_scientology_on_february.txt",
+    "title": "\"Anonymous\" plans to protest Church of Scientology on February 10",
+    "url": "https://en.wikinews.org/wiki/%22Anonymous%22_plans_to_protest_Church_of_Scientology_on_February_10",
+    "published": "2024-12-18T02:26:21Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Activity": 2,
+      "Operation": 7
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 5169
+  },
+  {
+    "file": "187500_bp_says_gulf_oil_spill_slowed_as_estimates_of_oil_spilled_in.txt",
+    "title": "BP says Gulf oil spill slowed as estimates of oil spilled increase",
+    "url": "https://en.wikinews.org/wiki/BP_says_Gulf_oil_spill_slowed_as_estimates_of_oil_spilled_increase",
+    "published": "2024-12-18T09:49:06Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Operation": 6,
+      "Procedure": 3
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2276
+  },
+  {
+    "file": "57105_iran_dismisses_united_nations_resolution_imposing_sanctions.txt",
+    "title": "Iran dismisses United Nations resolution imposing sanctions",
+    "url": "https://en.wikinews.org/wiki/Iran_dismisses_United_Nations_resolution_imposing_sanctions",
+    "published": "2024-12-18T13:09:00Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Activity": 9
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 3358
+  },
+  {
+    "file": "2907331_wikinews_interviews_2020_melbourne_lord_mayor_candidate_wayn.txt",
+    "title": "Wikinews interviews 2020 Melbourne Lord Mayor Candidate Wayne Tseng",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_2020_Melbourne_Lord_Mayor_Candidate_Wayne_Tseng",
+    "published": "2026-05-04T04:34:46Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Process": 6,
+      "Activity": 1,
+      "Operation": 1
+    },
+    "distinct_entities_in_article": 18,
+    "char_count": 47696
+  },
+  {
+    "file": "2923763_each_makes_the_other_more_difficult_to_recover_from_universi.txt",
+    "title": "'Each makes the other more difficult to recover from': University of Sussex professor L. Alan Winters speaks to Wikinews on trade, COVID-19, Brexit",
+    "url": "https://en.wikinews.org/wiki/%27Each_makes_the_other_more_difficult_to_recover_from%27:_University_of_Sussex_professor_L._Alan_Winters_speaks_to_Wikinews_on_trade,_COVID-19,_Brexit",
+    "published": "2026-04-15T23:29:17Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Process": 2,
+      "Activity": 1,
+      "Operation": 5
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 30730
+  },
+  {
+    "file": "147689_author_of_my_billion_year_contract_reflects_on_life_in_elite.txt",
+    "title": "Author of My Billion Year Contract reflects on life in elite Scientology group",
+    "url": "https://en.wikinews.org/wiki/Author_of_My_Billion_Year_Contract_reflects_on_life_in_elite_Scientology_group",
+    "published": "2024-12-18T09:45:53Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Process": 2,
+      "Operation": 6
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 21769
+  }
+]

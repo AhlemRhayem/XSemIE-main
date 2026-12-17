@@ -1,0 +1,327 @@
+[
+  {
+    "file": "21328_colleges_offering_admission_to_displaced_new_orleans_student.txt",
+    "title": "Colleges offering admission to displaced New Orleans students/AL-KY",
+    "url": "https://en.wikinews.org/wiki/Colleges_offering_admission_to_displaced_New_Orleans_students/AL-KY",
+    "published": "2007-11-27T00:33:23Z",
+    "entity_mentions": 2,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 2
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 97361
+  },
+  {
+    "file": "28645_indian_ocean_tsunami_one_year_after.txt",
+    "title": "Indian Ocean tsunami, one year after",
+    "url": "https://en.wikinews.org/wiki/Indian_Ocean_tsunami,_one_year_after",
+    "published": "2024-12-18T13:00:30Z",
+    "entity_mentions": 2,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 2
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 4792
+  },
+  {
+    "file": "143708_wikinews_shorts_november_7_2009.txt",
+    "title": "Wikinews Shorts: November 7, 2009",
+    "url": "https://en.wikinews.org/wiki/Wikinews_Shorts:_November_7,_2009",
+    "published": "2024-12-21T06:02:24Z",
+    "entity_mentions": 2,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 2
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 2076
+  },
+  {
+    "file": "80882_john_vanderslice_plays_new_york_city_wikinews_interview.txt",
+    "title": "John Vanderslice plays New York City: Wikinews interview",
+    "url": "https://en.wikinews.org/wiki/John_Vanderslice_plays_New_York_City:_Wikinews_interview",
+    "published": "2024-12-18T13:28:38Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 15,
+    "char_count": 25584
+  },
+  {
+    "file": "844279_wikinews_interviews_meteorological_experts_on_cyclone_phalin.txt",
+    "title": "Wikinews interviews meteorological experts on Cyclone Phalin",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_meteorological_experts_on_Cyclone_Phalin",
+    "published": "2024-12-19T05:28:39Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 16476
+  },
+  {
+    "file": "2932171_rosemary_cousin_greens_candidate_in_south_gippsland_australi.txt",
+    "title": "Rosemary Cousin, Greens candidate in South Gippsland, Australia, speaks to Wikinews about democracy, transport, forests and other local issues",
+    "url": "https://en.wikinews.org/wiki/Rosemary_Cousin,_Greens_candidate_in_South_Gippsland,_Australia,_speaks_to_Wikinews_about_democracy,_transport,_forests_and_other_local_issues",
+    "published": "2024-12-19T02:28:49Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 10785
+  },
+  {
+    "file": "8793_historic_summit_commemoration_by_asian_african_leaders_in_ba.txt",
+    "title": "Historic summit, commemoration by Asian-African leaders in Bandung",
+    "url": "https://en.wikinews.org/wiki/Historic_summit,_commemoration_by_Asian-African_leaders_in_Bandung",
+    "published": "2024-12-18T12:45:23Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 10539
+  },
+  {
+    "file": "99933_wikinews_interviews_john_taylor_bowles_national_socialist_or.txt",
+    "title": "Wikinews interviews John Taylor Bowles, National Socialist Order of America candidate for US President",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_John_Taylor_Bowles,_National_Socialist_Order_of_America_candidate_for_US_President",
+    "published": "2024-12-19T05:25:18Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 8113
+  },
+  {
+    "file": "207153_deepwater_horizon_oil_well_finally_dead_authorities_say.txt",
+    "title": "Deepwater Horizon oil well finally dead, authorities say",
+    "url": "https://en.wikinews.org/wiki/Deepwater_Horizon_oil_well_finally_dead,_authorities_say",
+    "published": "2024-12-18T11:10:40Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 4935
+  },
+  {
+    "file": "638969_three_cities_submit_bids_for_2020_summer_olympics.txt",
+    "title": "Three cities submit bids for 2020 Summer Olympics",
+    "url": "https://en.wikinews.org/wiki/Three_cities_submit_bids_for_2020_Summer_Olympics",
+    "published": "2024-12-19T03:47:30Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 8424
+  },
+  {
+    "file": "77828_horse_flu_damage_spreads.txt",
+    "title": "Horse flu damage spreads",
+    "url": "https://en.wikinews.org/wiki/Horse_flu_damage_spreads",
+    "published": "2024-12-18T12:47:30Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 3030
+  },
+  {
+    "file": "22658_controversy_over_effects_of_new_bankruptcy_law_on_victims_of.txt",
+    "title": "Controversy over effects of new bankruptcy law on victims of Katrina",
+    "url": "https://en.wikinews.org/wiki/Controversy_over_effects_of_new_bankruptcy_law_on_victims_of_Katrina",
+    "published": "2024-12-18T10:56:22Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 2848
+  },
+  {
+    "file": "2827100_puerto_rico_power_company_cancels_us300_million_whitefish_co.txt",
+    "title": "Puerto Rico power company cancels US$300 million Whitefish contract",
+    "url": "https://en.wikinews.org/wiki/Puerto_Rico_power_company_cancels_US$300_million_Whitefish_contract",
+    "published": "2024-12-18T16:18:23Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3993
+  },
+  {
+    "file": "108618_obama_offers_sympathies_to_fengshen_victims.txt",
+    "title": "Obama offers sympathies to Fengshen victims",
+    "url": "https://en.wikinews.org/wiki/Obama_offers_sympathies_to_Fengshen_victims",
+    "published": "2024-12-18T15:37:39Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3267
+  },
+  {
+    "file": "2816009_fatal_police_helicopter_crash_in_slovakia_due_to_technical_f.txt",
+    "title": "Fatal police helicopter crash in Slovakia due to technical failure: preliminary Interior Ministry finding",
+    "url": "https://en.wikinews.org/wiki/Fatal_police_helicopter_crash_in_Slovakia_due_to_technical_failure:_preliminary_Interior_Ministry_finding",
+    "published": "2024-12-18T11:45:56Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3071
+  },
+  {
+    "file": "124387_major_magnitude_63_earthquake_strikes_central_italy.txt",
+    "title": "Major magnitude 6.3 earthquake strikes central Italy",
+    "url": "https://en.wikinews.org/wiki/Major_magnitude_6.3_earthquake_strikes_central_Italy",
+    "published": "2026-04-19T00:06:51Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2849
+  },
+  {
+    "file": "60971_indonesia_to_plug_mud_volcano.txt",
+    "title": "Indonesia to plug mud volcano",
+    "url": "https://en.wikinews.org/wiki/Indonesia_to_plug_mud_volcano",
+    "published": "2024-12-18T13:02:36Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 1975
+  },
+  {
+    "file": "147615_details_emerge_in_haiti_earthquake_thousands_feared_dead.txt",
+    "title": "Details emerge in Haiti earthquake; thousands feared dead",
+    "url": "https://en.wikinews.org/wiki/Details_emerge_in_Haiti_earthquake;_thousands_feared_dead",
+    "published": "2024-12-18T11:12:56Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 8921
+  },
+  {
+    "file": "130511_wikinews_shorts_august_11_2009.txt",
+    "title": "Wikinews Shorts: August 11, 2009",
+    "url": "https://en.wikinews.org/wiki/Wikinews_Shorts:_August_11,_2009",
+    "published": "2024-12-21T05:58:09Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 4789
+  },
+  {
+    "file": "98292_chinas_winter_weather_threatens_food_supplies.txt",
+    "title": "China's winter weather threatens food supplies",
+    "url": "https://en.wikinews.org/wiki/China%27s_winter_weather_threatens_food_supplies",
+    "published": "2024-12-18T10:44:09Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2722
+  },
+  {
+    "file": "85401_cyclone_sidr_kills_hundreds_in_bangladesh.txt",
+    "title": "Cyclone Sidr kills hundreds in Bangladesh",
+    "url": "https://en.wikinews.org/wiki/Cyclone_Sidr_kills_hundreds_in_Bangladesh",
+    "published": "2024-12-18T11:04:42Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2627
+  },
+  {
+    "file": "140381_over_700_killed_after_earthquake_in_indonesia.txt",
+    "title": "Over 700 killed after earthquake in Indonesia",
+    "url": "https://en.wikinews.org/wiki/Over_700_killed_after_earthquake_in_Indonesia",
+    "published": "2024-12-18T15:50:03Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 3912
+  },
+  {
+    "file": "52599_friday_the_13_buffalo_new_york_snow_storm_in_pictures.txt",
+    "title": "\"Friday the 13\" Buffalo, New York snow storm in pictures",
+    "url": "https://en.wikinews.org/wiki/%22Friday_the_13%22_Buffalo,_New_York_snow_storm_in_pictures",
+    "published": "2024-12-18T02:26:55Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 3736
+  },
+  {
+    "file": "111629_merkel_georgia_will_join_nato.txt",
+    "title": "Merkel: Georgia will join NATO",
+    "url": "https://en.wikinews.org/wiki/Merkel:_Georgia_will_join_NATO",
+    "published": "2024-12-18T14:46:59Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 3147
+  },
+  {
+    "file": "240875_australia_announces_levy_bill_to_offset_cost_of_queensland_f.txt",
+    "title": "Australia announces levy bill to offset cost of Queensland floods",
+    "url": "https://en.wikinews.org/wiki/Australia_announces_levy_bill_to_offset_cost_of_Queensland_floods",
+    "published": "2024-12-18T09:32:34Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Natural Disaster": 1
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 2355
+  }
+]

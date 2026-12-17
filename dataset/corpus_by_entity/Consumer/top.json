@@ -1,0 +1,349 @@
+[
+  {
+    "file": "203779_four_british_energy_suppliers_face_investigation_into_claims.txt",
+    "title": "Four British energy suppliers face investigation into claims of misselling",
+    "url": "https://en.wikinews.org/wiki/Four_British_energy_suppliers_face_investigation_into_claims_of_misselling",
+    "published": "2024-12-18T12:10:07Z",
+    "entity_mentions": 21,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Consumer": 7,
+      "Customer": 14
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 6683
+  },
+  {
+    "file": "19467_broadband_users_kicked_off_service_for_constant_questioning.txt",
+    "title": "Broadband users kicked off service for constant questioning",
+    "url": "https://en.wikinews.org/wiki/Broadband_users_kicked_off_service_for_constant_questioning",
+    "published": "2024-12-17T16:01:40Z",
+    "entity_mentions": 16,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Customer": 16
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 4658
+  },
+  {
+    "file": "74801_sprint_nextel_customer_service_rep_harasses_client_sprint_ca.txt",
+    "title": "Sprint Nextel customer service rep. harasses client; Sprint cancels his account",
+    "url": "https://en.wikinews.org/wiki/Sprint_Nextel_customer_service_rep._harasses_client;_Sprint_cancels_his_account",
+    "published": "2024-12-19T03:09:56Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Customer": 13
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 6313
+  },
+  {
+    "file": "50757_complaint_made_against_internet_provider_ihug_upheld.txt",
+    "title": "Complaint made against internet provider iHug upheld",
+    "url": "https://en.wikinews.org/wiki/Complaint_made_against_internet_provider_iHug_upheld",
+    "published": "2013-09-16T19:59:09Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Consumer": 4,
+      "Customer": 7
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 4530
+  },
+  {
+    "file": "120600_dennys_super_bowl_free_grand_slam_breakfast_brings_2_million.txt",
+    "title": "Denny's Super Bowl free 'Grand Slam Breakfast' brings 2 million diners",
+    "url": "https://en.wikinews.org/wiki/Denny%27s_Super_Bowl_free_%27Grand_Slam_Breakfast%27_brings_2_million_diners",
+    "published": "2024-12-18T11:12:18Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Consumer": 3,
+      "Customer": 7
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 13698
+  },
+  {
+    "file": "2938619_gsk_rejects_three_unilever_bids_to_buy_consumer_healthcare_a.txt",
+    "title": "GSK rejects three Unilever bids to buy consumer healthcare arm, says unit was \"fundamentally undervalued\"",
+    "url": "https://en.wikinews.org/wiki/GSK_rejects_three_Unilever_bids_to_buy_consumer_healthcare_arm,_says_unit_was_%22fundamentally_undervalued%22",
+    "published": "2024-12-18T12:19:55Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Consumer": 9,
+      "Customer": 1
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 4337
+  },
+  {
+    "file": "61063_xm_and_sirius_announce_merger_deal.txt",
+    "title": "XM and Sirius announce merger deal",
+    "url": "https://en.wikinews.org/wiki/XM_and_Sirius_announce_merger_deal",
+    "published": "2008-12-19T21:22:01Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Consumer": 4,
+      "Customer": 4
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 4480
+  },
+  {
+    "file": "107379_us_isps_to_test_restricting_heavy_internet_users.txt",
+    "title": "U.S. ISPs to test restricting heavy Internet users",
+    "url": "https://en.wikinews.org/wiki/U.S._ISPs_to_test_restricting_heavy_Internet_users",
+    "published": "2024-12-19T04:09:35Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Consumer": 2,
+      "Customer": 6
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3503
+  },
+  {
+    "file": "16790_us_consumer_confidence_drops.txt",
+    "title": "U.S. consumer confidence drops",
+    "url": "https://en.wikinews.org/wiki/U.S._consumer_confidence_drops",
+    "published": "2024-12-17T16:28:10Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Consumer": 8
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1125
+  },
+  {
+    "file": "61520_sirius_ceo_visits_congress.txt",
+    "title": "Sirius CEO visits congress",
+    "url": "https://en.wikinews.org/wiki/Sirius_CEO_visits_congress",
+    "published": "2024-12-19T02:55:36Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Consumer": 6,
+      "Customer": 1
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 9002
+  },
+  {
+    "file": "180737_wikinews_investigates_advertisements_disguised_as_news_artic.txt",
+    "title": "Wikinews investigates: Advertisements disguised as news articles trick unknowing users out of money, credit card information",
+    "url": "https://en.wikinews.org/wiki/Wikinews_investigates:_Advertisements_disguised_as_news_articles_trick_unknowing_users_out_of_money,_credit_card_information",
+    "published": "2024-12-19T05:29:26Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Customer": 7
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 9113
+  },
+  {
+    "file": "2880569_scheduled_power_outages_in_northern_california_begin.txt",
+    "title": "Scheduled power outages in Northern California begin",
+    "url": "https://en.wikinews.org/wiki/Scheduled_power_outages_in_Northern_California_begin",
+    "published": "2024-12-19T02:39:39Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Customer": 7
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 1980
+  },
+  {
+    "file": "8709_nyse_to_merge_with_archipelago_nasdaq_to_buy_instinet.txt",
+    "title": "NYSE to merge with Archipelago; NASDAQ to buy Instinet",
+    "url": "https://en.wikinews.org/wiki/NYSE_to_merge_with_Archipelago;_NASDAQ_to_buy_Instinet",
+    "published": "2024-12-18T15:09:06Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 4,
+    "matched_labels": {
+      "Consumer": 1,
+      "Buyer": 1,
+      "Customer": 3,
+      "Recipient": 1
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 10191
+  },
+  {
+    "file": "2911067_red_hat_to_move_focus_away_from_centos_in_favour_of_stream_c.txt",
+    "title": "Red Hat to move focus away from CentOS in favour of Stream; CentOS team discuss implications with Wikinews",
+    "url": "https://en.wikinews.org/wiki/Red_Hat_to_move_focus_away_from_CentOS_in_favour_of_Stream;_CentOS_team_discuss_implications_with_Wikinews",
+    "published": "2024-12-18T16:25:06Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Consumer": 1,
+      "Customer": 4,
+      "End User": 1
+    },
+    "distinct_entities_in_article": 15,
+    "char_count": 33607
+  },
+  {
+    "file": "103883_ebay_australia_to_only_permit_payment_via_paypal.txt",
+    "title": "EBay Australia to only permit payment via PayPal",
+    "url": "https://en.wikinews.org/wiki/EBay_Australia_to_only_permit_payment_via_PayPal",
+    "published": "2024-12-18T11:20:48Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Consumer": 2,
+      "Buyer": 3,
+      "Customer": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 1799
+  },
+  {
+    "file": "2992274_industry_leaders_see_energy_supply_as_the_next_hurdle_for_ai.txt",
+    "title": "Industry leaders see energy supply as the next hurdle for AI",
+    "url": "https://en.wikinews.org/wiki/Industry_leaders_see_energy_supply_as_the_next_hurdle_for_AI",
+    "published": "2024-12-25T16:20:52Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Consumer": 2,
+      "Customer": 4
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 13154
+  },
+  {
+    "file": "13093_amd_files_antitrust_lawsuit_against_intel_in_us_federal_dist.txt",
+    "title": "AMD files antitrust lawsuit against Intel in US federal district court",
+    "url": "https://en.wikinews.org/wiki/AMD_files_antitrust_lawsuit_against_Intel_in_US_federal_district_court",
+    "published": "2024-12-17T15:51:41Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Consumer": 1,
+      "Customer": 5
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3953
+  },
+  {
+    "file": "15441_us_retailers_sue_worlds_largest_credit_card_issuer.txt",
+    "title": "U.S. retailers sue world’s largest credit card issuer",
+    "url": "https://en.wikinews.org/wiki/U.S._retailers_sue_world%E2%80%99s_largest_credit_card_issuer",
+    "published": "2024-12-17T16:28:36Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Consumer": 2,
+      "Customer": 4
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2967
+  },
+  {
+    "file": "19947_service_cutoff_extended_for_unresponsive_us_voip_users.txt",
+    "title": "Service cutoff extended for unresponsive U.S. VoIP users",
+    "url": "https://en.wikinews.org/wiki/Service_cutoff_extended_for_unresponsive_U.S._VoIP_users",
+    "published": "2024-12-17T16:22:59Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Consumer": 1,
+      "Customer": 5
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2606
+  },
+  {
+    "file": "45500_commerce_commission_fines_bnz_5_million.txt",
+    "title": "Commerce Commission fines BNZ $5 million",
+    "url": "https://en.wikinews.org/wiki/Commerce_Commission_fines_BNZ_$5_million",
+    "published": "2024-12-18T10:52:41Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Consumer": 2,
+      "Customer": 4
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1612
+  },
+  {
+    "file": "53810_consumers_institute_decline_in_new_zealand_internet_satisfac.txt",
+    "title": "Consumers' Institute: decline in New Zealand Internet satisfaction",
+    "url": "https://en.wikinews.org/wiki/Consumers%27_Institute:_decline_in_New_Zealand_Internet_satisfaction",
+    "published": "2024-12-18T10:55:23Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Consumer": 4,
+      "Customer": 2
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1837
+  },
+  {
+    "file": "114616_nobel_peace_prize_misused_says_norwegian_lawyer_and_activist.txt",
+    "title": "Nobel Peace Prize misused says Norwegian lawyer and activist",
+    "url": "https://en.wikinews.org/wiki/Nobel_Peace_Prize_misused_says_Norwegian_lawyer_and_activist",
+    "published": "2024-12-18T15:30:23Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Recipient": 6
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 4561
+  },
+  {
+    "file": "5681_us_senate_passes_new_bankruptcy_bill.txt",
+    "title": "US Senate passes new bankruptcy bill",
+    "url": "https://en.wikinews.org/wiki/US_Senate_passes_new_bankruptcy_bill",
+    "published": "2024-12-19T04:39:01Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Consumer": 6
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 5865
+  },
+  {
+    "file": "804158_bank_of_america_leads_consumer_financial_protection_bureau_c.txt",
+    "title": "Bank of America leads Consumer Financial Protection Bureau complaints about mortgages",
+    "url": "https://en.wikinews.org/wiki/Bank_of_America_leads_Consumer_Financial_Protection_Bureau_complaints_about_mortgages",
+    "published": "2024-12-18T09:51:02Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Consumer": 6
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 7919
+  },
+  {
+    "file": "109599_chaotic_first_day_for_iphone_3g.txt",
+    "title": "Chaotic first day for iPhone 3G",
+    "url": "https://en.wikinews.org/wiki/Chaotic_first_day_for_iPhone_3G",
+    "published": "2024-12-18T10:37:50Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Consumer": 1,
+      "Buyer": 1,
+      "Customer": 3
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1660
+  }
+]

@@ -1,0 +1,54 @@
+metric,comparison,mean diff,n,wilcoxon p,p (Bonferroni)
+"LIME comprehensiveness, mask removal (higher = better)",ontology − mask,-0.005885485633525155,100,0.05001194950921503,0.20004779803686012
+"LIME comprehensiveness, mask removal (higher = better)",ontology − random,0.00449563717780484,100,0.5837087289833833,1.0
+"LIME comprehensiveness, mask removal (higher = better)",random − mask,-0.010381122811329992,100,0.5660230667757187,1.0
+"LIME comprehensiveness, mask removal (higher = better)",ontology (modified LIME) − ontology,-0.003332855107708382,100,0.9742148737378238,1.0
+"LIME sufficiency, mask removal (lower = better)",ontology − mask,0.013324302535619155,100,0.004842907195646431,0.019371628782585724
+"LIME sufficiency, mask removal (lower = better)",ontology − random,-0.00953480640519592,100,0.3678570111816454,1.0
+"LIME sufficiency, mask removal (lower = better)",random − mask,0.022859108940815075,100,0.8053114330178212,1.0
+"LIME sufficiency, mask removal (lower = better)",ontology (modified LIME) − ontology,-0.007260138265253316,100,0.18509749378148532,0.7403899751259413
+"SHAP comprehensiveness, mask removal (higher = better)",ontology − mask,-0.006335496612265614,100,0.14846692704771797,0.4454007811431539
+"SHAP comprehensiveness, mask removal (higher = better)",ontology − random,0.008197446071912967,100,0.07697200063765083,0.2309160019129525
+"SHAP comprehensiveness, mask removal (higher = better)",random − mask,-0.014532942684178582,100,0.9167443809022839,1.0
+"SHAP sufficiency, mask removal (lower = better)",ontology − mask,0.009572547101373403,100,0.22510711192518285,0.6753213357755485
+"SHAP sufficiency, mask removal (lower = better)",ontology − random,-0.00942585885014796,100,0.7149466249823389,1.0
+"SHAP sufficiency, mask removal (lower = better)",random − mask,0.018998405951521368,100,0.34137577515667616,1.0
+"LIME comprehensiveness, own removal",ontology − mask,-0.01872182124018492,100,1.1678435854851459e-07,4.6713743419405837e-07
+"LIME comprehensiveness, own removal",ontology − random,0.01196088340957703,100,0.1833102218003395,0.733240887201358
+"LIME comprehensiveness, own removal",random − mask,-0.03068270464976195,100,3.9184456390337567e-05,0.00015673782556135027
+"LIME comprehensiveness, own removal",ontology (modified LIME) − ontology,-0.002781435147722274,100,0.6638833388186756,1.0
+"LIME sufficiency, own removal",ontology − mask,-0.02899978580574634,100,1.5182995963664133e-08,6.073198385465653e-08
+"LIME sufficiency, own removal",ontology − random,0.10875436253312319,100,3.754181106348498e-06,1.5016724425393992e-05
+"LIME sufficiency, own removal",random − mask,-0.1377541483388695,100,2.3982552911437016e-10,9.593021164574807e-10
+"LIME sufficiency, own removal",ontology (modified LIME) − ontology,-0.008367791822635811,100,0.01361425434341199,0.05445701737364796
+"SHAP comprehensiveness, own removal",ontology − mask,-0.020667872071384864,100,1.135278474287778e-06,3.4058354228633337e-06
+"SHAP comprehensiveness, own removal",ontology − random,0.017581168862051074,100,0.5916968660875195,1.0
+"SHAP comprehensiveness, own removal",random − mask,-0.03824904093343593,100,0.00038765090504787276,0.0011629527151436182
+"SHAP sufficiency, own removal",ontology − mask,-0.021833610011857213,100,4.659276289416659e-09,1.3977828868249977e-08
+"SHAP sufficiency, own removal",ontology − random,0.12547837720402052,100,2.5492136526345037e-07,7.647640957903511e-07
+"SHAP sufficiency, own removal",random − mask,-0.1473119872158777,100,3.9197457473169017e-13,1.1759237241950705e-12
+LIME stability across seeds (Spearman),ontology − mask,-0.024818267737002683,100,0.25580116067886594,1.0
+LIME stability across seeds (Spearman),ontology − random,0.0038970538329420666,100,0.6512741186404154,1.0
+LIME stability across seeds (Spearman),random − mask,-0.02871532156994474,100,0.13890420827395797,0.5556168330958319
+LIME stability across seeds (Spearman),ontology (modified LIME) − ontology,-0.009278784640552477,100,0.0060812148660426574,0.02432485946417063
+SHAP stability across seeds (Spearman),ontology − mask,-0.014087914487308166,100,0.5940748720051938,1.0
+SHAP stability across seeds (Spearman),ontology − random,-0.035328699134783086,100,0.09370203975460892,0.2811061192638268
+SHAP stability across seeds (Spearman),random − mask,0.02124078464747493,100,0.6976233342391592,1.0
+LIME fit R² (higher = surrogate fits better),ontology − mask,0.01296473383910208,100,0.0006642095377123377,0.0026568381508493507
+LIME fit R² (higher = surrogate fits better),ontology − random,-0.03468036549556888,100,0.00038765090504787276,0.001550603620191491
+LIME fit R² (higher = surrogate fits better),random − mask,0.047645099334670975,100,2.139905997985659e-05,8.559623991942637e-05
+LIME fit R² (higher = surrogate fits better),ontology (modified LIME) − ontology,-0.019848790602236623,100,2.4908484720189526e-09,9.96339388807581e-09
+LIME vs SHAP agreement (Spearman over units),ontology − mask,-0.014953079834421063,100,0.8111334154922347,1.0
+LIME vs SHAP agreement (Spearman over units),ontology − random,-0.018380090615940155,100,0.3986082906411804,1.0
+LIME vs SHAP agreement (Spearman over units),random − mask,0.0034270107815190885,100,0.9492815202196431,1.0
+LIME vs SHAP agreement (Spearman over units),ontology (modified LIME) − ontology,0.001808514840391542,100,0.6278246118266575,1.0
+LIME |attribution| share on head + tail,ontology − mask,-0.06202702086319877,100,8.472927436574743e-15,3.389170974629897e-14
+LIME |attribution| share on head + tail,ontology − random,-0.07891570717282938,100,2.3705353088572854e-12,9.482141235429142e-12
+LIME |attribution| share on head + tail,random − mask,0.01688868630963059,100,0.6824217651170663,1.0
+LIME |attribution| share on head + tail,ontology (modified LIME) − ontology,-0.008506808576812961,100,3.4764319317444347e-07,1.3905727726977739e-06
+SHAP |attribution| share on head + tail,ontology − mask,-0.06569171831717487,100,2.0464864212551457e-16,6.139459263765437e-16
+SHAP |attribution| share on head + tail,ontology − random,-0.08190712237872631,100,1.8147226311648296e-13,5.444167893494489e-13
+SHAP |attribution| share on head + tail,random − mask,0.016215404061551468,100,0.3568225790277777,1.0
+perturbed head/tail recognised with the intended class (higher = more natural inputs),ontology − mask,0.8295951606091851,100,3.8825158396732376e-18,1.1647547519019714e-17
+perturbed head/tail recognised with the intended class (higher = more natural inputs),ontology − random,0.7691304487414307,100,3.896120241954008e-18,1.1688360725862025e-17
+perturbed head/tail recognised with the intended class (higher = more natural inputs),random − mask,0.06046471186775431,100,3.7951624795570477e-17,1.1385487438671143e-16

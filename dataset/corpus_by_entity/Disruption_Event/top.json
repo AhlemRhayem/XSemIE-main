@@ -1,0 +1,328 @@
+[
+  {
+    "file": "2801013_signalling_issues_and_stalled_train_disrupt_service_on_singa.txt",
+    "title": "Signalling issues and stalled train disrupt service on Singapore's Mass Rapid Transit lines",
+    "url": "https://en.wikinews.org/wiki/Signalling_issues_and_stalled_train_disrupt_service_on_Singapore%27s_Mass_Rapid_Transit_lines",
+    "published": "2024-12-19T02:54:09Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 8
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 4028
+  },
+  {
+    "file": "174306_europes_airline_chaos_in_depth.txt",
+    "title": "Europe's airline chaos: in depth",
+    "url": "https://en.wikinews.org/wiki/Europe%27s_airline_chaos:_in_depth",
+    "published": "2024-12-18T11:33:39Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 5
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 7166
+  },
+  {
+    "file": "1318179_astronomers_spot_two_supermassive_black_holes_orbiting_each_.txt",
+    "title": "Astronomers spot two supermassive black holes orbiting each other",
+    "url": "https://en.wikinews.org/wiki/Astronomers_spot_two_supermassive_black_holes_orbiting_each_other",
+    "published": "2024-12-18T07:56:59Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Disruption Event": 1,
+      "Disruption": 3
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1563
+  },
+  {
+    "file": "280959_proms_performance_by_israel_philharmonic_orchestra_disrupted.txt",
+    "title": "Proms performance by Israel Philharmonic Orchestra disrupted",
+    "url": "https://en.wikinews.org/wiki/Proms_performance_by_Israel_Philharmonic_Orchestra_disrupted",
+    "published": "2024-12-18T16:16:04Z",
+    "entity_mentions": 4,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 4
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1113
+  },
+  {
+    "file": "2858439_police_warn_new_drone_owners_to_obey_law_after_disruption_at.txt",
+    "title": "Police warn new drone owners to obey law after disruption at UK's Gatwick Airport",
+    "url": "https://en.wikinews.org/wiki/Police_warn_new_drone_owners_to_obey_law_after_disruption_at_UK%27s_Gatwick_Airport",
+    "published": "2024-12-18T16:07:00Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 3
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 6335
+  },
+  {
+    "file": "7420_china_responds_to_us_plan_for_import_quotas.txt",
+    "title": "China responds to US plan for import quotas",
+    "url": "https://en.wikinews.org/wiki/China_responds_to_US_plan_for_import_quotas",
+    "published": "2024-12-18T10:43:07Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 3
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 2874
+  },
+  {
+    "file": "175018_half_of_europes_flights_could_take_off_monday_eu_says.txt",
+    "title": "Half of Europe's flights could take off Monday, EU says",
+    "url": "https://en.wikinews.org/wiki/Half_of_Europe%27s_flights_could_take_off_Monday,_EU_says",
+    "published": "2024-12-18T12:39:30Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 3
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 4925
+  },
+  {
+    "file": "697282_heavy_snow_causes_disruption_across_northwestern_europe.txt",
+    "title": "Heavy snow causes disruption across northwestern Europe",
+    "url": "https://en.wikinews.org/wiki/Heavy_snow_causes_disruption_across_northwestern_Europe",
+    "published": "2024-12-18T12:42:43Z",
+    "entity_mentions": 3,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 3
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 2156
+  },
+  {
+    "file": "230987_skype_apologises_after_service_goes_down_for_hours.txt",
+    "title": "Skype apologises after service goes down for hours",
+    "url": "https://en.wikinews.org/wiki/Skype_apologises_after_service_goes_down_for_hours",
+    "published": "2024-12-19T02:57:51Z",
+    "entity_mentions": 2,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 2
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2242
+  },
+  {
+    "file": "2990898_cargo_ship_collides_with_francis_scott_key_bridge_in_baltimo.txt",
+    "title": "Cargo ship collides with Francis Scott Key Bridge in Baltimore, Maryland",
+    "url": "https://en.wikinews.org/wiki/Cargo_ship_collides_with_Francis_Scott_Key_Bridge_in_Baltimore,_Maryland",
+    "published": "2024-12-18T10:35:45Z",
+    "entity_mentions": 2,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 2
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 1731
+  },
+  {
+    "file": "251789_gene_mutation_produces_autism_like_traits_in_mice.txt",
+    "title": "Gene mutation produces autism-like traits in mice",
+    "url": "https://en.wikinews.org/wiki/Gene_mutation_produces_autism-like_traits_in_mice",
+    "published": "2024-12-18T12:22:16Z",
+    "entity_mentions": 2,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 2
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2103
+  },
+  {
+    "file": "255683_passenger_dies_after_fire_in_toilet_on_train_in_bedfordshire.txt",
+    "title": "Passenger dies after fire in toilet on train in Bedfordshire, England; serious rail disruption",
+    "url": "https://en.wikinews.org/wiki/Passenger_dies_after_fire_in_toilet_on_train_in_Bedfordshire,_England;_serious_rail_disruption",
+    "published": "2024-12-18T15:57:14Z",
+    "entity_mentions": 2,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 2
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1139
+  },
+  {
+    "file": "31161_gas_leak_disrupts_london_railway_service.txt",
+    "title": "Gas leak disrupts London railway service",
+    "url": "https://en.wikinews.org/wiki/Gas_leak_disrupts_London_railway_service",
+    "published": "2024-12-18T12:21:13Z",
+    "entity_mentions": 2,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 2
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 997
+  },
+  {
+    "file": "261010_australian_airline_qantas_faces_engineers_strike.txt",
+    "title": "Australian airline Qantas faces engineers strike",
+    "url": "https://en.wikinews.org/wiki/Australian_airline_Qantas_faces_engineers_strike",
+    "published": "2024-12-18T09:39:05Z",
+    "entity_mentions": 2,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 2
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 1387
+  },
+  {
+    "file": "101247_scientology_protest_group_celebrates_founders_birthday_world.txt",
+    "title": "Scientology protest group celebrates founder's birthday worldwide",
+    "url": "https://en.wikinews.org/wiki/Scientology_protest_group_celebrates_founder%27s_birthday_worldwide",
+    "published": "2024-12-19T02:42:09Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 1
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 32120
+  },
+  {
+    "file": "1812774_wikinews_2014_an_original_reporting_year_in_review.txt",
+    "title": "Wikinews 2014: An 'Original reporting' year in review",
+    "url": "https://en.wikinews.org/wiki/Wikinews_2014:_An_%27Original_reporting%27_year_in_review",
+    "published": "2024-12-19T05:15:06Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 1
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 9837
+  },
+  {
+    "file": "2927091_wikinews_interviews_professor_gigi_foster_about_pandemic_con.txt",
+    "title": "Wikinews interviews Professor Gigi Foster about pandemic control in Australia",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Professor_Gigi_Foster_about_pandemic_control_in_Australia",
+    "published": "2024-12-19T05:26:17Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 1
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 14740
+  },
+  {
+    "file": "46932_police_in_britain_uncover_suspected_terrorist_plot.txt",
+    "title": "Police in Britain uncover suspected terrorist plot",
+    "url": "https://en.wikinews.org/wiki/Police_in_Britain_uncover_suspected_terrorist_plot",
+    "published": "2020-08-06T15:07:46Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 1
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 13148
+  },
+  {
+    "file": "2932171_rosemary_cousin_greens_candidate_in_south_gippsland_australi.txt",
+    "title": "Rosemary Cousin, Greens candidate in South Gippsland, Australia, speaks to Wikinews about democracy, transport, forests and other local issues",
+    "url": "https://en.wikinews.org/wiki/Rosemary_Cousin,_Greens_candidate_in_South_Gippsland,_Australia,_speaks_to_Wikinews_about_democracy,_transport,_forests_and_other_local_issues",
+    "published": "2024-12-19T02:28:49Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 1
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 10785
+  },
+  {
+    "file": "101799_jimmy_wales_accused_of_editing_wikipedia_for_donations.txt",
+    "title": "Jimmy Wales accused of editing Wikipedia for donations",
+    "url": "https://en.wikinews.org/wiki/Jimmy_Wales_accused_of_editing_Wikipedia_for_donations",
+    "published": "2024-12-18T13:27:38Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 1
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 4520
+  },
+  {
+    "file": "259551_osama_bin_laden_killed_in_us_operation_in_pakistan_white_hou.txt",
+    "title": "Osama bin Laden killed in U.S. operation in Pakistan, White House says",
+    "url": "https://en.wikinews.org/wiki/Osama_bin_Laden_killed_in_U.S._operation_in_Pakistan,_White_House_says",
+    "published": "2024-12-18T15:48:26Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 1
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 9711
+  },
+  {
+    "file": "114864_global_markets_plunge.txt",
+    "title": "Global markets plunge",
+    "url": "https://en.wikinews.org/wiki/Global_markets_plunge",
+    "published": "2024-12-18T12:28:46Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 1
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 8515
+  },
+  {
+    "file": "2967470_netherlands_set_to_further_restrict_semiconductor_technology.txt",
+    "title": "Netherlands set to further restrict semiconductor technology exports",
+    "url": "https://en.wikinews.org/wiki/Netherlands_set_to_further_restrict_semiconductor_technology_exports",
+    "published": "2024-12-18T15:14:18Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 1
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 4701
+  },
+  {
+    "file": "785316_cyanogenmod_open_source_smartphone_os_goes_commercial.txt",
+    "title": "CyanogenMod: Open-source smartphone OS goes commercial",
+    "url": "https://en.wikinews.org/wiki/CyanogenMod:_Open-source_smartphone_OS_goes_commercial",
+    "published": "2024-12-18T11:04:14Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 1
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 3777
+  },
+  {
+    "file": "26559_chinese_chemical_plant_explosion_threatens_water_supply_for_.txt",
+    "title": "Chinese chemical plant explosion threatens water supply for major city",
+    "url": "https://en.wikinews.org/wiki/Chinese_chemical_plant_explosion_threatens_water_supply_for_major_city",
+    "published": "2024-12-18T10:45:03Z",
+    "entity_mentions": 1,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Disruption": 1
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 3645
+  }
+]

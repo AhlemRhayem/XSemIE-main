@@ -1,0 +1,201 @@
+id,origin,role,class,mention,kind,source,checked,accepted,kept,rejected_not_entity,rejected_other_class,rejected_span,matches_saved
+2922321#s024|29-35|20-28,corpus,head,PERSON,driver,common,ontology_labels,5,1,1,0,4,0,True
+2922321#s024|29-35|20-28,corpus,tail,SHIPMENT,delivery,common,training_entity,11,1,1,0,10,0,True
+2803097#s009|132-140|114-122,corpus,head,PRODUCT,products,common,ontology_labels,5,4,4,1,0,0,True
+2803097#s009|132-140|114-122,corpus,tail,SHIPMENT,delivery,common,ontology_labels,4,4,4,0,0,0,True
+106691#s009|95-104|165-170,corpus,head,PRODUCT,batteries,common,ontology_labels,5,3,3,2,0,0,True
+106691#s009|95-104|165-170,corpus,tail,SHIPMENT,cargo,common,ontology_labels,4,4,4,0,0,0,True
+116886#s016|50-60|90-94,corpus,head,ORGANIZATION,GEOS Group,named,training_entity,13,8,8,3,2,0,True
+116886#s016|50-60|90-94,corpus,tail,ORGANIZATION,firm,common,ontology_labels,7,1,1,4,2,0,True
+45898#s023|46-54|28-37,corpus,head,PRODUCT,products,common,ontology_labels,5,4,4,1,0,0,True
+45898#s023|46-54|28-37,corpus,tail,SHIPMENT,shipments,common,ontology_labels,5,5,5,0,0,0,True
+31979#s001|112-121|27-36,corpus,head,ACCIDENT,oil spill,common,ontology_labels,4,3,3,1,0,0,True
+31979#s001|112-121|27-36,corpus,tail,FEATURE,Australia,named,training_entity,10,8,8,2,0,0,True
+115227#s002|0-9|21-29,corpus,head,PRODUCT,Crude oil,named,training_entity,6,3,3,3,0,0,True
+115227#s002|0-9|21-29,corpus,tail,SHIPMENT,delivery,common,ontology_labels,4,3,3,0,0,1,True
+68864#s001|10-19|79-87,corpus,head,STORAGE,warehouse,common,training_entity,20,8,8,10,0,2,True
+68864#s001|10-19|79-87,corpus,tail,FEATURE,New York,named,training_entity,9,8,8,1,0,0,True
+31979#s016|67-78|86-99,corpus,head,ACCIDENT,ran aground,common,ontology_labels,4,3,3,1,0,0,True
+31979#s016|67-78|86-99,corpus,tail,FEATURE,Torres Strait,named,wikidata,13,4,4,6,0,3,True
+116886#s016|24-32|50-60,corpus,head,PERSON,director,common,training_entity,21,8,8,11,1,1,True
+116886#s016|24-32|50-60,corpus,tail,ORGANIZATION,GEOS Group,named,training_entity,13,8,8,3,2,0,True
+116886#s016|24-32|90-94,corpus,head,PERSON,director,common,training_entity,21,8,8,11,1,1,True
+116886#s016|24-32|90-94,corpus,tail,ORGANIZATION,firm,common,ontology_labels,7,1,1,4,2,0,True
+638969#s011|186-201|137-163,corpus,head,PERSON,chief executive,common,ontology_labels,5,1,1,3,1,0,True
+638969#s011|186-201|137-163,corpus,tail,ORGANIZATION,Japanese Olympic Committee,named,wikidata,12,8,8,0,1,3,True
+31979#s016|16-25|86-99,corpus,head,ACCIDENT,oil spill,common,ontology_labels,4,3,3,1,0,0,True
+31979#s016|16-25|86-99,corpus,tail,FEATURE,Torres Strait,named,wikidata,13,4,4,6,0,3,True
+45218#s064|27-35|168-174,corpus,head,GEO_POLITICAL_EVENT,blockade,common,training_entity,15,8,8,2,4,1,True
+45218#s064|27-35|168-174,corpus,tail,FEATURE,Israel,named,training_entity,8,8,8,0,0,0,True
+52909#s009|318-329|265-279,corpus,head,PRODUCT,electronics,common,ontology_labels,5,3,3,2,0,0,True
+52909#s009|318-329|265-279,corpus,tail,SHIPMENT_QUANTITY,"140,000 tonnes",literal,training_entity,9,8,8,1,0,0,True
+106691#s009|95-104|67-74,corpus,head,PRODUCT,batteries,common,ontology_labels,5,3,3,2,0,0,True
+106691#s009|95-104|67-74,corpus,tail,SHIPMENT_QUANTITY,70 tons,literal,training_entity,9,8,8,1,0,0,True
+140881#s001|11-18|81-95,corpus,head,PERSON,workers,common,training_entity,17,8,8,8,1,0,True
+140881#s001|11-18|81-95,corpus,tail,FEATURE,United Kingdom,named,wikidata,22,7,7,14,0,1,True
+2955091#s012|25-33|76-83,corpus,head,PERSON,director,common,ontology_labels,5,1,1,3,1,0,True
+2955091#s012|25-33|76-83,corpus,tail,ORGANIZATION,company,common,ontology_labels,8,1,1,5,2,0,True
+638969#s011|224-232|137-163,corpus,head,PERSON,director,common,training_entity,19,8,8,9,1,1,True
+638969#s011|224-232|137-163,corpus,tail,ORGANIZATION,Japanese Olympic Committee,named,wikidata,12,8,8,0,1,3,True
+106691#s009|95-104|142-149,corpus,head,PRODUCT,batteries,common,ontology_labels,5,3,3,2,0,0,True
+106691#s009|95-104|142-149,corpus,tail,SHIPMENT_QUANTITY,76 tons,literal,training_entity,8,8,8,0,0,0,True
+52909#s008|85-92|93-107,corpus,head,PRODUCT,produce,common,ontology_labels,5,2,2,3,0,0,True
+52909#s008|85-92|93-107,corpus,tail,SHIPMENT_QUANTITY,"500,000 tonnes",literal,training_entity,8,8,8,0,0,0,True
+26146#s006|4-12|78-86,corpus,head,MANUFACTURER_COMPANY,Producer,named,training_entity,15,5,5,2,8,0,True
+26146#s006|4-12|78-86,corpus,tail,MANUFACTURER_COMPANY,producer,common,ontology_labels,3,1,1,0,2,0,True
+6174#s004|179-187|191-199,corpus,head,PERSON,director,common,training_entity,19,8,8,9,1,1,True
+6174#s004|179-187|191-199,corpus,tail,MANUFACTURER_COMPANY,Novartis,named,wikidata,12,2,2,6,3,1,True
+15438#s002|106-112|241-248,corpus,head,STORAGE,depots,common,ontology_labels,5,1,1,4,0,0,True
+15438#s002|106-112|241-248,corpus,tail,FEATURE,Ireland,named,wikidata,9,1,1,7,0,1,True
+6174#s004|191-199|142-147,corpus,head,MANUFACTURER_COMPANY,Novartis,named,wikidata,12,2,2,6,3,1,True
+6174#s004|191-199|142-147,corpus,tail,FEATURE,India,named,training_entity,8,8,8,0,0,0,True
+31979#s003|144-148|102-115,corpus,head,PRODUCT,coal,common,training_entity,15,8,8,1,6,0,True
+31979#s003|144-148|102-115,corpus,tail,SHIPMENT_QUANTITY,"25,000 litres",literal,training_entity,8,8,8,0,0,0,True
+syn#01012|24-32|4-20,synthetic,head,PRODUCT,textiles,common,ontology_labels,5,5,5,0,0,0,True
+syn#01012|24-32|4-20,synthetic,tail,SHIPMENT,partial shipment,common,ontology_labels,5,5,5,0,0,0,True
+syn#00812|4-22|33-49,synthetic,head,SHIPMENT,export consignment,common,ontology_labels,5,5,5,0,0,0,True
+syn#00812|4-22|33-49,synthetic,tail,RISK,risk of spoilage,common,ontology_labels,4,4,4,0,0,0,True
+syn#01881|23-35|43-57,synthetic,head,SHIPMENT,freight load,common,ontology_labels,5,5,5,0,0,0,True
+syn#01881|23-35|43-57,synthetic,tail,PRICE,contract price,common,ontology_labels,4,4,4,0,0,0,True
+syn#01331|0-20|50-77,synthetic,head,MANUFACTURER_COMPANY,Windmere Electronics,named,training_entity,8,8,8,0,0,0,True
+syn#01331|0-20|50-77,synthetic,tail,ORGANIZATION,state-owned trading company,common,ontology_labels,9,4,4,3,2,0,True
+syn#00750|27-44|59-74,synthetic,head,RISK,counterparty risk,common,ontology_labels,4,4,4,0,0,0,True
+syn#00750|27-44|59-74,synthetic,tail,STRIKE,drivers' strike,common,ontology_labels,5,5,5,0,0,0,True
+syn#00543|16-30|4-12,synthetic,head,PRODUCT,semiconductors,common,ontology_labels,5,5,5,0,0,0,True
+syn#00543|16-30|4-12,synthetic,tail,SHIPMENT,delivery,common,ontology_labels,4,4,4,0,0,0,True
+syn#01203|4-18|47-59,synthetic,head,SHIPMENT,container load,common,ontology_labels,5,5,5,0,0,0,True
+syn#01203|4-18|47-59,synthetic,tail,PERSON,Chen Wei-Lin,named,training_entity,8,8,8,0,0,0,True
+syn#00325|33-46|50-65,synthetic,head,SHIPMENT,bulk shipment,common,ontology_labels,5,5,5,0,0,0,True
+syn#00325|33-46|50-65,synthetic,tail,PRICE,SGD 2.8 million,literal,training_entity,8,8,8,0,0,0,True
+syn#01246|0-29|47-71,synthetic,head,PERSON,Logistics manager Daniel Osei,named,training_entity,8,8,8,0,0,0,True
+syn#01246|0-29|47-71,synthetic,tail,ORGANIZATION,Federal Transport Agency,named,training_entity,9,8,8,0,0,1,True
+syn#01254|4-12|23-40,synthetic,head,SHIPMENT,delivery,common,ontology_labels,4,4,4,0,0,0,True
+syn#01254|4-12|23-40,synthetic,tail,RISK,geopolitical risk,common,ontology_labels,4,4,4,0,0,0,True
+syn#01612|0-24|54-75,synthetic,head,MANUFACTURER_COMPANY,Calderon Pharmaceuticals,named,training_entity,9,8,8,1,0,0,True
+syn#01612|0-24|54-75,synthetic,tail,ORGANIZATION,Freight Workers Union,named,training_entity,8,8,8,0,0,0,True
+syn#01275|0-17|64-95,synthetic,head,MANUFACTURER_COMPANY,Aldercrest Motors,named,training_entity,9,8,8,0,1,0,True
+syn#01275|0-17|64-95,synthetic,tail,POINT,"latitude 3.14, longitude 101.69",literal,training_entity,8,8,8,0,0,0,True
+syn#00161|29-43|58-72,synthetic,head,RISK,demurrage risk,common,ontology_labels,4,4,4,0,0,0,True
+syn#00161|29-43|58-72,synthetic,tail,STRIKE,wildcat strike,common,ontology_labels,5,5,5,0,0,0,True
+syn#00214|20-28|84-98,synthetic,head,PRICE,"€720,000",literal,training_entity,8,8,8,0,0,0,True
+syn#00214|20-28|84-98,synthetic,tail,CURRENCY,local currency,common,ontology_labels,4,2,2,2,0,0,True
+syn#00565|16-20|4-12,synthetic,head,PRODUCT,urea,common,ontology_labels,5,5,5,0,0,0,True
+syn#00565|16-20|4-12,synthetic,tail,SHIPMENT,shipment,common,ontology_labels,4,4,4,0,0,0,True
+syn#01009|62-70|44-58,synthetic,head,PRODUCT,palm oil,common,ontology_labels,5,5,5,0,0,0,True
+syn#01009|62-70|44-58,synthetic,tail,SHIPMENT_QUANTITY,"95,000 barrels",literal,training_entity,8,8,8,0,0,0,True
+syn#01094|47-59|24-37,synthetic,head,SHIPMENT,freight load,common,ontology_labels,5,5,5,0,0,0,True
+syn#01094|47-59|24-37,synthetic,tail,UNIT_OF_MEASURE,gross tonnage,common,ontology_labels,3,3,3,0,0,0,True
+syn#00404|0-21|51-70,synthetic,head,MANUFACTURER_COMPANY,Quantis Semiconductor,named,training_entity,8,8,8,0,0,0,True
+syn#00404|0-21|51-70,synthetic,tail,ORGANIZATION,Chamber of Shipping,named,training_entity,9,8,8,0,1,0,True
+syn#01239|31-45|49-56,synthetic,head,STORAGE,container yard,common,ontology_labels,5,4,4,1,0,0,True
+syn#01239|31-45|49-56,synthetic,tail,FEATURE,Antwerp,named,wikidata,10,8,8,2,0,0,True
+syn#00859|4-15|26-44,synthetic,head,SHIPMENT,consignment,common,ontology_labels,4,4,4,0,0,0,True
+syn#00859|4-15|26-44,synthetic,tail,RISK,single-source risk,common,ontology_labels,4,4,4,0,0,0,True
+syn#01037|27-48|4-23,synthetic,head,PRODUCT,automotive components,common,ontology_labels,5,5,5,0,0,0,True
+syn#01037|27-48|4-23,synthetic,tail,SHIPMENT,inbound consignment,common,ontology_labels,5,5,5,0,0,0,True
+syn#00440|4-16|27-44,synthetic,head,SHIPMENT,freight load,common,ontology_labels,5,5,5,0,0,0,True
+syn#00440|4-16|27-44,synthetic,tail,RISK,geopolitical risk,common,ontology_labels,4,4,4,0,0,0,True
+syn#01608|4-12|51-70,synthetic,head,SHIPMENT,delivery,common,ontology_labels,4,4,4,0,0,0,True
+syn#01608|4-12|51-70,synthetic,tail,PERSON,freight coordinator,common,ontology_labels,5,1,1,3,1,0,True
+syn#00543|4-12|47-61,synthetic,head,SHIPMENT,delivery,common,ontology_labels,4,4,4,0,0,0,True
+syn#00543|4-12|47-61,synthetic,tail,PERSON,Marek Dolinski,named,training_entity,8,8,8,0,0,0,True
+syn#01111|49-66|24-39,synthetic,head,SHIPMENT,outbound shipment,common,ontology_labels,5,5,5,0,0,0,True
+syn#01111|49-66|24-39,synthetic,tail,UNIT_OF_MEASURE,barrels per day,common,ontology_labels,3,3,3,0,0,0,True
+syn#01744|23-34|49-62,synthetic,head,RISK,credit risk,common,ontology_labels,4,4,4,0,0,0,True
+syn#01744|23-34|49-62,synthetic,tail,STRIKE,work stoppage,common,ontology_labels,4,4,4,0,0,0,True
+syn#01220|0-18|32-56,synthetic,head,PERSON,Dr Marta Lindqvist,named,training_entity,9,8,8,1,0,0,True
+syn#01220|0-18|32-56,synthetic,tail,ORGANIZATION,Westgate Commodities Ltd,named,training_entity,9,8,8,0,0,1,True
+syn#01781|31-55|59-72,synthetic,head,SHIPMENT,refrigerated consignment,common,ontology_labels,5,5,5,0,0,0,True
+syn#01781|31-55|59-72,synthetic,tail,PRICE,$6.75 million,literal,training_entity,8,8,8,0,0,0,True
+syn#00076|4-20|46-58,synthetic,head,ACCIDENT,engine-room fire,common,ontology_labels,4,3,3,1,0,0,True
+syn#00076|4-20|46-58,synthetic,tail,ASSEMBLY,sub-assembly,common,ontology_labels,4,3,3,1,0,0,True
+syn#00154|40-56|24-30,synthetic,head,SHIPMENT,partial shipment,common,ontology_labels,5,5,5,0,0,0,True
+syn#00154|40-56|24-30,synthetic,tail,UNIT_OF_MEASURE,litres,common,ontology_labels,3,2,2,0,0,1,True
+syn#01190|46-54|24-36,synthetic,head,SHIPMENT,delivery,common,ontology_labels,4,4,4,0,0,0,True
+syn#01190|46-54|24-36,synthetic,tail,UNIT_OF_MEASURE,cubic metres,common,ontology_labels,3,2,2,0,0,1,True
+syn#00928|46-51|24-36,synthetic,head,SHIPMENT,cargo,common,ontology_labels,4,4,4,0,0,0,True
+syn#00928|46-51|24-36,synthetic,tail,UNIT_OF_MEASURE,cubic metres,common,ontology_labels,3,3,3,0,0,0,True
+syn#02206|4-13|43-61,synthetic,head,ACCIDENT,collision,common,ontology_labels,4,3,3,1,0,0,True
+syn#02206|4-13|43-61,synthetic,tail,ASSEMBLY,assembly operation,common,ontology_labels,4,3,3,1,0,0,True
+syn#00817|24-37|95-112,synthetic,head,PRICE,selling price,common,ontology_labels,4,2,2,2,0,0,True
+syn#00817|24-37|95-112,synthetic,tail,CURRENCY,Singapore dollars,named,training_entity,8,8,8,0,0,0,True
+syn#01515|41-49|24-31,synthetic,head,SHIPMENT,delivery,common,ontology_labels,4,4,4,0,0,0,True
+syn#01515|41-49|24-31,synthetic,tail,UNIT_OF_MEASURE,pallets,common,ontology_labels,3,2,2,0,0,1,True
+syn#02123|25-37|41-56,synthetic,head,SHIPMENT,freight load,common,ontology_labels,5,5,5,0,0,0,True
+syn#02123|25-37|41-56,synthetic,tail,PRICE,$12.40 per unit,literal,training_entity,8,8,8,0,0,0,True
+syn#01801|0-17|33-38,synthetic,head,MANUFACTURER_COMPANY,Petravon Plastics,named,training_entity,8,8,8,0,0,0,True
+syn#01801|0-17|33-38,synthetic,tail,FEATURE,Busan,named,wikidata,14,8,8,6,0,0,True
+syn#02035|4-21|51-69,synthetic,head,ACCIDENT,forklift accident,common,ontology_labels,4,3,3,1,0,0,True
+syn#02035|4-21|51-69,synthetic,tail,ASSEMBLY,assembly operation,common,ontology_labels,4,3,3,1,0,0,True
+syn#01239|4-9|31-45,synthetic,head,SHIPMENT,cargo,common,ontology_labels,4,4,4,0,0,0,True
+syn#01239|4-9|31-45,synthetic,tail,STORAGE,container yard,common,ontology_labels,5,4,4,1,0,0,True
+syn#00848|31-44|48-57,synthetic,head,STORAGE,customs depot,common,ontology_labels,5,4,4,1,0,0,True
+syn#00848|31-44|48-57,synthetic,tail,FEATURE,Rotterdam,named,wikidata,8,8,8,0,0,0,True
+syn#00826|20-35|86-98,synthetic,head,PRICE,$12.40 per unit,literal,training_entity,8,8,8,0,0,0,True
+syn#00826|20-35|86-98,synthetic,tail,CURRENCY,Chinese yuan,named,wikidata,8,5,5,1,0,2,True
+syn#00736|0-19|39-56,synthetic,head,MANUFACTURER_COMPANY,Ferro Nordic Alloys,named,training_entity,9,8,8,0,1,0,True
+syn#00736|0-19|39-56,synthetic,tail,FEATURE,Strait of Malacca,named,wikidata,9,8,8,0,0,1,True
+syn#00690|0-15|70-101,synthetic,head,MANUFACTURER_COMPANY,Talos Machinery,named,training_entity,8,8,8,0,0,0,True
+syn#00690|0-15|70-101,synthetic,tail,POINT,"latitude 3.14, longitude 101.69",literal,training_entity,8,8,8,0,0,0,True
+syn#00525|4-16|27-44,synthetic,head,SHIPMENT,freight load,common,ontology_labels,5,5,5,0,0,0,True
+syn#00525|4-16|27-44,synthetic,tail,RISK,geopolitical risk,common,ontology_labels,4,4,4,0,0,0,True
+syn#01397|45-62|24-35,synthetic,head,SHIPMENT,outbound shipment,common,ontology_labels,5,5,5,0,0,0,True
+syn#01397|45-62|24-35,synthetic,tail,UNIT_OF_MEASURE,metric tons,common,ontology_labels,3,3,3,0,0,0,True
+syn#00472|4-13|39-55,synthetic,head,ACCIDENT,collision,common,ontology_labels,4,3,3,1,0,0,True
+syn#00472|4-13|39-55,synthetic,tail,ASSEMBLY,vehicle assembly,common,ontology_labels,4,3,3,1,0,0,True
+syn#00684|39-58|24-29,synthetic,head,SHIPMENT,inbound consignment,common,ontology_labels,5,5,5,0,0,0,True
+syn#00684|39-58|24-29,synthetic,tail,UNIT_OF_MEASURE,bales,common,ontology_labels,3,3,3,0,0,0,True
+syn#01396|45-62|66-73,synthetic,head,STORAGE,storage tank farm,common,ontology_labels,5,4,4,1,0,0,True
+syn#01396|45-62|66-73,synthetic,tail,FEATURE,Morocco,named,training_entity,8,8,8,0,0,0,True
+syn#01387|4-35|65-88,synthetic,head,MANUFACTURER_COMPANY,original equipment manufacturer,common,ontology_labels,4,3,3,0,1,0,True
+syn#01387|4-35|65-88,synthetic,tail,ORGANIZATION,National Port Authority,named,training_entity,13,8,8,4,1,0,True
+syn#01533|4-18|60-73,synthetic,head,SHIPMENT,container load,common,ontology_labels,5,5,5,0,0,0,True
+syn#01533|4-18|60-73,synthetic,tail,PERSON,Elena Marquez,named,training_entity,8,8,8,0,0,0,True
+syn#01830|4-12|42-65,synthetic,head,MANUFACTURER_COMPANY,producer,common,ontology_labels,3,1,1,0,1,1,True
+syn#01830|4-12|42-65,synthetic,tail,ORGANIZATION,National Port Authority,named,wikidata,7,1,1,4,2,0,True
+syn#01489|0-20|38-48,synthetic,head,USER,Each registered user,named,training_entity,2,2,2,0,0,0,True
+syn#01489|0-20|38-48,synthetic,tail,ROLE,buyer role,common,ontology_labels,6,4,4,0,2,0,True
+syn#00627|0-16|32-39,synthetic,head,MANUFACTURER_COMPANY,Helix Components,named,training_entity,8,8,8,0,0,0,True
+syn#00627|0-16|32-39,synthetic,tail,FEATURE,Colombo,named,training_entity,8,8,8,0,0,0,True
+syn#00458|32-40|44-60,synthetic,head,SHIPMENT,delivery,common,ontology_labels,4,4,4,0,0,0,True
+syn#00458|32-40|44-60,synthetic,tail,PRICE,"$1,450 per tonne",literal,training_entity,8,8,8,0,0,0,True
+syn#01666|4-21|32-49,synthetic,head,SHIPMENT,outbound shipment,common,ontology_labels,5,5,5,0,0,0,True
+syn#01666|4-21|32-49,synthetic,tail,RISK,supply chain risk,common,ontology_labels,4,4,4,0,0,0,True
+syn#01502|0-17|37-55,synthetic,head,MANUFACTURER_COMPANY,Petravon Plastics,named,training_entity,8,8,8,0,0,0,True
+syn#01502|0-17|37-55,synthetic,tail,FEATURE,Port of Felixstowe,named,wikidata,9,8,8,0,0,1,True
+syn#00982|4-9|20-37,synthetic,head,SHIPMENT,cargo,common,ontology_labels,4,4,4,0,0,0,True
+syn#00982|4-9|20-37,synthetic,tail,RISK,geopolitical risk,common,ontology_labels,4,4,4,0,0,0,True
+syn#01230|4-16|64-80,synthetic,head,MANUFACTURER_COMPANY,manufacturer,common,ontology_labels,3,2,2,0,0,1,True
+syn#01230|4-16|64-80,synthetic,tail,POINT,"25°16'N, 55°17'E",literal,training_entity,8,8,8,0,0,0,True
+syn#00601|4-17|39-52,synthetic,head,SHIPMENT,bulk shipment,common,ontology_labels,5,5,5,0,0,0,True
+syn#00601|4-17|39-52,synthetic,tail,STORAGE,customs depot,common,ontology_labels,5,4,4,1,0,0,True
+syn#01529|4-21|32-48,synthetic,head,SHIPMENT,outbound shipment,common,ontology_labels,5,5,5,0,0,0,True
+syn#01529|4-21|32-48,synthetic,tail,RISK,operational risk,common,ontology_labels,4,4,4,0,0,0,True
+syn#00539|13-39|4-9,synthetic,head,PRODUCT,pharmaceutical ingredients,common,ontology_labels,5,5,5,0,0,0,True
+syn#00539|13-39|4-9,synthetic,tail,SHIPMENT,cargo,common,ontology_labels,4,4,4,0,0,0,True
+syn#00761|4-22|33-46,synthetic,head,SHIPMENT,export consignment,common,ontology_labels,5,5,5,0,0,0,True
+syn#00761|4-22|33-46,synthetic,tail,RISK,shortage risk,common,ontology_labels,4,4,4,0,0,0,True
+syn#00134|24-38|89-92,synthetic,head,PRICE,purchase price,common,ontology_labels,4,2,2,2,0,0,True
+syn#00134|24-38|89-92,synthetic,tail,CURRENCY,GBP,named,wikidata,15,8,8,0,0,7,True
+syn#00347|20-28|4-16,synthetic,head,PRODUCT,textiles,common,ontology_labels,5,5,5,0,0,0,True
+syn#00347|20-28|4-16,synthetic,tail,SHIPMENT,freight load,common,ontology_labels,5,5,5,0,0,0,True
+syn#01254|23-40|55-69,synthetic,head,RISK,geopolitical risk,common,ontology_labels,4,4,4,0,0,0,True
+syn#01254|23-40|55-69,synthetic,tail,STRIKE,general strike,common,ontology_labels,5,5,5,0,0,0,True
+syn#00963|4-18|36-52,synthetic,head,USER,account holder,common,ontology_labels,3,2,2,1,0,0,True
+syn#00963|4-18|36-52,synthetic,tail,ROLE,role of supplier,common,ontology_labels,6,4,4,0,2,0,True
+syn#00227|4-17|35-52,synthetic,head,USER,platform user,common,ontology_labels,4,2,2,1,1,0,True
+syn#00227|4-17|35-52,synthetic,tail,ROLE,role of consignee,common,ontology_labels,6,4,4,0,2,0,True
+syn#00309|27-44|52-65,synthetic,head,SHIPMENT,outbound shipment,common,ontology_labels,5,5,5,0,0,0,True
+syn#00309|27-44|52-65,synthetic,tail,PRICE,selling price,common,ontology_labels,4,4,4,0,0,0,True
+syn#01289|0-23|74-98,synthetic,head,MANUFACTURER_COMPANY,Auralis Battery Systems,named,training_entity,8,8,8,0,0,0,True
+syn#01289|0-23|74-98,synthetic,tail,POINT,"position 47°33'N, 2°45'W",literal,training_entity,8,8,8,0,0,0,True
+syn#00418|4-26|44-60,synthetic,head,USER,trading-account holder,common,ontology_labels,4,2,2,1,1,0,True
+syn#00418|4-26|44-60,synthetic,tail,ROLE,role of importer,common,ontology_labels,6,4,4,0,2,0,True
+syn#02419|20-32|84-97,synthetic,head,PRICE,$4.2 million,literal,training_entity,8,8,8,0,0,0,True
+syn#02419|20-32|84-97,synthetic,tail,CURRENCY,Indian rupees,named,wikidata,10,1,1,1,1,7,True
+syn#00448|0-24|74-105,synthetic,head,MANUFACTURER_COMPANY,Northfield Manufacturing,named,training_entity,8,8,8,0,0,0,True
+syn#00448|0-24|74-105,synthetic,tail,POINT,"latitude 3.14, longitude 101.69",literal,training_entity,8,8,8,0,0,0,True
+syn#00259|0-21|51-73,synthetic,head,MANUFACTURER_COMPANY,Orlin Precision Parts,named,training_entity,8,8,8,0,0,0,True
+syn#00259|0-21|51-73,synthetic,tail,ORGANIZATION,Regional Trade Council,named,training_entity,8,8,8,0,0,0,True
+syn#01469|4-15|33-49,synthetic,head,USER,portal user,common,ontology_labels,4,2,2,1,1,0,True
+syn#01469|4-15|33-49,synthetic,tail,ROLE,role of importer,common,ontology_labels,6,4,4,0,2,0,True

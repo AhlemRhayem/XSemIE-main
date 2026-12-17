@@ -1,0 +1,360 @@
+[
+  {
+    "file": "212316_author_amy_scobee_recounts_abuse_as_scientology_executive.txt",
+    "title": "Author Amy Scobee recounts abuse as Scientology executive",
+    "url": "https://en.wikinews.org/wiki/Author_Amy_Scobee_recounts_abuse_as_Scientology_executive",
+    "published": "2024-12-18T09:45:40Z",
+    "entity_mentions": 27,
+    "entity_distinct_labels": 4,
+    "matched_labels": {
+      "Role": 3,
+      "Capacity": 2,
+      "Function": 5,
+      "Position": 17
+    },
+    "distinct_entities_in_article": 16,
+    "char_count": 54319
+  },
+  {
+    "file": "99889_wikinews_interviews_australian_statistician_brian_pink.txt",
+    "title": "Wikinews interviews Australian Statistician Brian Pink",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Australian_Statistician_Brian_Pink",
+    "published": "2024-12-19T05:22:42Z",
+    "entity_mentions": 17,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Role": 15,
+      "Position": 2
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 18816
+  },
+  {
+    "file": "81149_interview_with_gay_marriage_movement_founder_evan_wolfson.txt",
+    "title": "Interview with gay marriage movement founder Evan Wolfson",
+    "url": "https://en.wikinews.org/wiki/Interview_with_gay_marriage_movement_founder_Evan_Wolfson",
+    "published": "2024-12-18T13:07:24Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Role": 11,
+      "Function": 2,
+      "Position": 1
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 28074
+  },
+  {
+    "file": "67846_taliban_resurgent_in_pakistan_on_enforcement_of_sharia_lawin.txt",
+    "title": "Taliban resurgent in Pakistan on enforcement of Sharia law/Interview archive",
+    "url": "https://en.wikinews.org/wiki/Taliban_resurgent_in_Pakistan_on_enforcement_of_Sharia_law/Interview_archive",
+    "published": "2011-08-31T00:38:14Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Role": 6,
+      "Position": 8
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 38282
+  },
+  {
+    "file": "1255035_wikinews_interviews_indiana_state_senator_mike_delph.txt",
+    "title": "Wikinews interviews Indiana State Senator Mike Delph",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Indiana_State_Senator_Mike_Delph",
+    "published": "2024-12-19T05:24:58Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Role": 1,
+      "Capacity": 1,
+      "Position": 9
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 66165
+  },
+  {
+    "file": "2911401_wikinews_2020_an_original_reporting_year_in_review.txt",
+    "title": "Wikinews 2020: An 'Original reporting' year in review",
+    "url": "https://en.wikinews.org/wiki/Wikinews_2020:_An_%27Original_reporting%27_year_in_review",
+    "published": "2026-05-04T04:36:38Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Role": 1,
+      "Position": 10
+    },
+    "distinct_entities_in_article": 20,
+    "char_count": 49265
+  },
+  {
+    "file": "785148_wikinews_interviews_specialists_on_china_iran_russia_support.txt",
+    "title": "Wikinews interviews specialists on China, Iran, Russia support for al-Assad",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_specialists_on_China,_Iran,_Russia_support_for_al-Assad",
+    "published": "2024-12-19T05:28:55Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Role": 5,
+      "Position": 6
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 23537
+  },
+  {
+    "file": "104101_eric_bogosian_on_writing_and_the_creative_urge.txt",
+    "title": "Eric Bogosian on writing and the creative urge",
+    "url": "https://en.wikinews.org/wiki/Eric_Bogosian_on_writing_and_the_creative_urge",
+    "published": "2024-12-18T11:31:58Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Role": 11
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 25488
+  },
+  {
+    "file": "2893319_neuroscientists_tell_wikinews_about_empathy_and_harm_aversio.txt",
+    "title": "Neuroscientists tell Wikinews about empathy and harm aversion observed in lab rats",
+    "url": "https://en.wikinews.org/wiki/Neuroscientists_tell_Wikinews_about_empathy_and_harm_aversion_observed_in_lab_rats",
+    "published": "2024-12-18T15:14:32Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Role": 6,
+      "Function": 3,
+      "Position": 1
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 44637
+  },
+  {
+    "file": "3017619_wikinews_interviews_australian_fusion_party_president_drew_w.txt",
+    "title": "Wikinews interviews Australian Fusion Party President Drew Wolfendale",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Australian_Fusion_Party_President_Drew_Wolfendale",
+    "published": "2026-01-04T15:25:31Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Role": 4,
+      "Capacity": 1,
+      "Position": 5
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 7772
+  },
+  {
+    "file": "785582_wikinews_interviews_specialists_on_china_iran_russia_support.txt",
+    "title": "Wikinews interviews specialists on China, Iran, Russia support for al-Assad/fr",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_specialists_on_China,_Iran,_Russia_support_for_al-Assad/fr",
+    "published": "2014-09-29T05:18:39Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Position": 9
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 24785
+  },
+  {
+    "file": "2907331_wikinews_interviews_2020_melbourne_lord_mayor_candidate_wayn.txt",
+    "title": "Wikinews interviews 2020 Melbourne Lord Mayor Candidate Wayne Tseng",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_2020_Melbourne_Lord_Mayor_Candidate_Wayne_Tseng",
+    "published": "2026-05-04T04:34:46Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 4,
+    "matched_labels": {
+      "Role": 4,
+      "Capacity": 1,
+      "Function": 1,
+      "Position": 1
+    },
+    "distinct_entities_in_article": 18,
+    "char_count": 47696
+  },
+  {
+    "file": "82308_sam_brownback_on_running_for_president_gay_rights_the_middle.txt",
+    "title": "Sam Brownback on running for President, gay rights, the Middle East and religion",
+    "url": "https://en.wikinews.org/wiki/Sam_Brownback_on_running_for_President,_gay_rights,_the_Middle_East_and_religion",
+    "published": "2024-12-19T02:36:40Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Role": 5,
+      "Capacity": 1,
+      "Position": 1
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 32464
+  },
+  {
+    "file": "329340_wikinews_holds_reform_party_usa_presidential_candidates_foru.txt",
+    "title": "Wikinews holds Reform Party USA presidential candidates forum",
+    "url": "https://en.wikinews.org/wiki/Wikinews_holds_Reform_Party_USA_presidential_candidates_forum",
+    "published": "2024-12-19T05:21:40Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Role": 4,
+      "Capacity": 1,
+      "Position": 2
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 25201
+  },
+  {
+    "file": "21304_colleges_offering_admission_to_displaced_new_orleans_graduat.txt",
+    "title": "Colleges offering admission to displaced New Orleans graduate students",
+    "url": "https://en.wikinews.org/wiki/Colleges_offering_admission_to_displaced_New_Orleans_graduate_students",
+    "published": "2024-12-17T16:04:00Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Capacity": 5,
+      "Position": 2
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 83127
+  },
+  {
+    "file": "80740_interview_with_us_republican_presidential_candidate_tom_tanc.txt",
+    "title": "Interview with U.S. Republican Presidential candidate Tom Tancredo",
+    "url": "https://en.wikinews.org/wiki/Interview_with_U.S._Republican_Presidential_candidate_Tom_Tancredo",
+    "published": "2024-12-18T13:07:12Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Role": 6,
+      "Position": 1
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 20176
+  },
+  {
+    "file": "2992274_industry_leaders_see_energy_supply_as_the_next_hurdle_for_ai.txt",
+    "title": "Industry leaders see energy supply as the next hurdle for AI",
+    "url": "https://en.wikinews.org/wiki/Industry_leaders_see_energy_supply_as_the_next_hurdle_for_AI",
+    "published": "2024-12-25T16:20:52Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Role": 1,
+      "Capacity": 6
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 13154
+  },
+  {
+    "file": "86589_victoria_wyndham_on_another_world_and_another_life.txt",
+    "title": "Victoria Wyndham on Another World and another life",
+    "url": "https://en.wikinews.org/wiki/Victoria_Wyndham_on_Another_World_and_another_life",
+    "published": "2024-12-19T05:03:18Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Role": 5,
+      "Function": 2
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 51375
+  },
+  {
+    "file": "83669_bdsm_as_business_interviews_with_dominatrixes.txt",
+    "title": "BDSM as business: Interviews with Dominatrixes",
+    "url": "https://en.wikinews.org/wiki/BDSM_as_business:_Interviews_with_Dominatrixes",
+    "published": "2024-12-18T09:48:47Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Role": 6,
+      "Position": 1
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 40302
+  },
+  {
+    "file": "2929534_south_gippsland_australia_local_council_candidate_sue_plowri.txt",
+    "title": "South Gippsland, Australia local council candidate Sue Plowright speaks with Wikinews about environment, education, and other local issues",
+    "url": "https://en.wikinews.org/wiki/South_Gippsland,_Australia_local_council_candidate_Sue_Plowright_speaks_with_Wikinews_about_environment,_education,_and_other_local_issues",
+    "published": "2024-12-19T03:04:00Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Role": 3,
+      "Position": 4
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 13663
+  },
+  {
+    "file": "41130_opensync_interview_syncing_on_the_free_desktop.txt",
+    "title": "OpenSync Interview - syncing on the free desktop",
+    "url": "https://en.wikinews.org/wiki/OpenSync_Interview_-_syncing_on_the_free_desktop",
+    "published": "2021-08-17T13:11:51Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Function": 7
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 16513
+  },
+  {
+    "file": "21332_colleges_offering_admission_to_displaced_new_orleans_student.txt",
+    "title": "Colleges offering admission to displaced New Orleans students/OH-WY",
+    "url": "https://en.wikinews.org/wiki/Colleges_offering_admission_to_displaced_New_Orleans_students/OH-WY",
+    "published": "2021-04-28T07:39:46Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Capacity": 4,
+      "Function": 1,
+      "Position": 1
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 100410
+  },
+  {
+    "file": "85041_vanity_fair_contributing_editor_craig_unger_on_the_bush_fami.txt",
+    "title": "Vanity Fair contributing editor Craig Unger on the Bush family feud, neoconservatives and the Christian right",
+    "url": "https://en.wikinews.org/wiki/Vanity_Fair_contributing_editor_Craig_Unger_on_the_Bush_family_feud,_neoconservatives_and_the_Christian_right",
+    "published": "2024-12-19T05:01:29Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Role": 2,
+      "Position": 4
+    },
+    "distinct_entities_in_article": 17,
+    "char_count": 37804
+  },
+  {
+    "file": "812392_wikinews_interviews_specialists_on_south_korea_military_para.txt",
+    "title": "Wikinews interviews specialists on South Korea military parade",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_specialists_on_South_Korea_military_parade",
+    "published": "2024-12-19T05:29:01Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Role": 3,
+      "Capacity": 3
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 15582
+  },
+  {
+    "file": "62989_taliban_resurgent_in_pakistan_on_enforcement_of_sharia_law.txt",
+    "title": "Taliban resurgent in Pakistan on enforcement of Sharia law",
+    "url": "https://en.wikinews.org/wiki/Taliban_resurgent_in_Pakistan_on_enforcement_of_Sharia_law",
+    "published": "2024-12-19T03:34:25Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Role": 3,
+      "Position": 3
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 19397
+  }
+]

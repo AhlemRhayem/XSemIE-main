@@ -1,0 +1,340 @@
+[
+  {
+    "file": "104622_teen_charged_with_seven_felonies_related_to_threats_made_on_.txt",
+    "title": "Teen charged with seven felonies related to threats made on Wikipedia, Wikinews interviews administrator who contacted police",
+    "url": "https://en.wikinews.org/wiki/Teen_charged_with_seven_felonies_related_to_threats_made_on_Wikipedia,_Wikinews_interviews_administrator_who_contacted_police",
+    "published": "2024-12-19T03:36:47Z",
+    "entity_mentions": 17,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Threat": 17
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 5836
+  },
+  {
+    "file": "104281_california_student_arrested_in_criminal_threats_made_on_wiki.txt",
+    "title": "California student arrested in criminal threats made on Wikipedia",
+    "url": "https://en.wikinews.org/wiki/California_student_arrested_in_criminal_threats_made_on_Wikipedia",
+    "published": "2024-12-18T10:24:30Z",
+    "entity_mentions": 16,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Threat": 16
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 4403
+  },
+  {
+    "file": "348054_davos_man_versus_camp_igloo_42nd_world_economic_forum_conven.txt",
+    "title": "'Davos man' versus 'Camp Igloo'; 42nd World Economic Forum convenes in Swiss alps",
+    "url": "https://en.wikinews.org/wiki/%27Davos_man%27_versus_%27Camp_Igloo%27;_42nd_World_Economic_Forum_convenes_in_Swiss_alps",
+    "published": "2025-09-24T23:37:27Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Risk": 14
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 9099
+  },
+  {
+    "file": "714605_interview_university_of_guams_ron_mcninch_on_north_koreas_nu.txt",
+    "title": "Interview: University of Guam's Ron McNinch on North Korea's nuclear threats",
+    "url": "https://en.wikinews.org/wiki/Interview:_University_of_Guam%27s_Ron_McNinch_on_North_Korea%27s_nuclear_threats",
+    "published": "2024-12-18T13:07:34Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Threat": 13
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3647
+  },
+  {
+    "file": "46932_police_in_britain_uncover_suspected_terrorist_plot.txt",
+    "title": "Police in Britain uncover suspected terrorist plot",
+    "url": "https://en.wikinews.org/wiki/Police_in_Britain_uncover_suspected_terrorist_plot",
+    "published": "2020-08-06T15:07:46Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Threat": 11
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 13148
+  },
+  {
+    "file": "716495_north_koreas_rising_tensions_wikinews_interviews_scott_snyde.txt",
+    "title": "North Korea's rising tensions: Wikinews interviews Scott Snyder and Dr Robert Kelly",
+    "url": "https://en.wikinews.org/wiki/North_Korea%27s_rising_tensions:_Wikinews_interviews_Scott_Snyder_and_Dr_Robert_Kelly",
+    "published": "2024-12-18T15:33:17Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Threat": 10
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 10073
+  },
+  {
+    "file": "61495_columbine_high_school_evacuated_following_bomb_scare.txt",
+    "title": "Columbine High School evacuated following bomb scare",
+    "url": "https://en.wikinews.org/wiki/Columbine_High_School_evacuated_following_bomb_scare",
+    "published": "2024-12-18T10:52:12Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Threat": 10
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 1974
+  },
+  {
+    "file": "98644_wikinews_interviews_mark_bunker_producer_of_anti_scientology.txt",
+    "title": "Wikinews interviews Mark Bunker, producer of anti-Scientology website 'XenuTV'",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Mark_Bunker,_producer_of_anti-Scientology_website_%27XenuTV%27",
+    "published": "2024-12-19T05:25:40Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Risk": 2,
+      "Exposure": 1,
+      "Threat": 6
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 24020
+  },
+  {
+    "file": "285922_fascinating_and_provocative_research_examines_genetic_elemen.txt",
+    "title": "'Fascinating' and 'provocative' research examines genetic elements of bipolar, schizophrenia",
+    "url": "https://en.wikinews.org/wiki/%27Fascinating%27_and_%27provocative%27_research_examines_genetic_elements_of_bipolar,_schizophrenia",
+    "published": "2024-12-18T02:29:44Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Risk": 9
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 12986
+  },
+  {
+    "file": "106651_authorities_contacted_after_school_death_threat_made_on_wiki.txt",
+    "title": "Authorities contacted after school death threat made on Wikipedia",
+    "url": "https://en.wikinews.org/wiki/Authorities_contacted_after_school_death_threat_made_on_Wikipedia",
+    "published": "2024-12-18T09:46:05Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Threat": 9
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 1405
+  },
+  {
+    "file": "150495_wikinews_discusses_h1n1_with_the_who.txt",
+    "title": "Wikinews discusses H1N1 with the WHO",
+    "url": "https://en.wikinews.org/wiki/Wikinews_discusses_H1N1_with_the_WHO",
+    "published": "2024-12-19T05:21:29Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Risk": 6,
+      "Exposure": 1,
+      "Threat": 1
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 12799
+  },
+  {
+    "file": "812392_wikinews_interviews_specialists_on_south_korea_military_para.txt",
+    "title": "Wikinews interviews specialists on South Korea military parade",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_specialists_on_South_Korea_military_parade",
+    "published": "2024-12-19T05:29:01Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Risk": 1,
+      "Threat": 7
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 15582
+  },
+  {
+    "file": "129225_uk_national_portrait_gallery_threatens_us_citizen_with_legal.txt",
+    "title": "U.K. National Portrait Gallery threatens U.S. citizen with legal action over Wikimedia images",
+    "url": "https://en.wikinews.org/wiki/U.K._National_Portrait_Gallery_threatens_U.S._citizen_with_legal_action_over_Wikimedia_images",
+    "published": "2024-12-19T04:08:00Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Threat": 8
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 28425
+  },
+  {
+    "file": "129388_french_workers_use_threats_in_compensation_demand.txt",
+    "title": "French workers use threats in compensation demand",
+    "url": "https://en.wikinews.org/wiki/French_workers_use_threats_in_compensation_demand",
+    "published": "2024-12-18T12:17:13Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Threat": 7
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 7917
+  },
+  {
+    "file": "147025_us_uk_embassies_in_yemen_close_due_to_al_qaeda_threat.txt",
+    "title": "US, UK embassies in Yemen close due to al-Qaeda threat",
+    "url": "https://en.wikinews.org/wiki/US,_UK_embassies_in_Yemen_close_due_to_al-Qaeda_threat",
+    "published": "2024-12-19T04:52:21Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Threat": 7
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 5139
+  },
+  {
+    "file": "108187_study_raises_health_concerns_about_shower_curtains.txt",
+    "title": "Study raises health concerns about shower curtains",
+    "url": "https://en.wikinews.org/wiki/Study_raises_health_concerns_about_shower_curtains",
+    "published": "2024-12-19T03:21:56Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Risk": 4,
+      "Exposure": 1,
+      "Hazard": 1
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 2502
+  },
+  {
+    "file": "118194_asbestos_scare_shuts_down_mail_delivery_in_christchurch_new_.txt",
+    "title": "Asbestos scare shuts down mail delivery in Christchurch, New Zealand",
+    "url": "https://en.wikinews.org/wiki/Asbestos_scare_shuts_down_mail_delivery_in_Christchurch,_New_Zealand",
+    "published": "2024-12-18T03:29:31Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Exposure": 5,
+      "Hazard": 1
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 2794
+  },
+  {
+    "file": "108161_residents_fear_environmental_hazard_on_site_of_partially_col.txt",
+    "title": "Residents fear environmental hazard on site of partially collapsed building in Buffalo, New York",
+    "url": "https://en.wikinews.org/wiki/Residents_fear_environmental_hazard_on_site_of_partially_collapsed_building_in_Buffalo,_New_York",
+    "published": "2024-12-19T02:22:49Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Risk": 2,
+      "Hazard": 4
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 6047
+  },
+  {
+    "file": "160772_threat_to_ships_in_malacca_strait_says_singapore_navy.txt",
+    "title": "Threat to ships in Malacca Strait, says Singapore Navy",
+    "url": "https://en.wikinews.org/wiki/Threat_to_ships_in_Malacca_Strait,_says_Singapore_Navy",
+    "published": "2024-12-19T03:46:46Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Risk": 2,
+      "Threat": 4
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 1542
+  },
+  {
+    "file": "2918278_european_medicines_agency_calls_astrazeneca_vaccine_safe_and.txt",
+    "title": "European Medicines Agency calls AstraZeneca vaccine \"safe and effective\"",
+    "url": "https://en.wikinews.org/wiki/European_Medicines_Agency_calls_AstraZeneca_vaccine_%22safe_and_effective%22",
+    "published": "2024-12-18T11:34:09Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Risk": 5,
+      "Threat": 1
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 2917
+  },
+  {
+    "file": "1925900_university_of_utah_study_finds_suicide_may_be_linked_to_air_.txt",
+    "title": "University of Utah study finds suicide may be linked to air pollution",
+    "url": "https://en.wikinews.org/wiki/University_of_Utah_study_finds_suicide_may_be_linked_to_air_pollution",
+    "published": "2024-12-19T04:59:10Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Risk": 2,
+      "Exposure": 4
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 1257
+  },
+  {
+    "file": "212316_author_amy_scobee_recounts_abuse_as_scientology_executive.txt",
+    "title": "Author Amy Scobee recounts abuse as Scientology executive",
+    "url": "https://en.wikinews.org/wiki/Author_Amy_Scobee_recounts_abuse_as_Scientology_executive",
+    "published": "2024-12-18T09:45:40Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Threat": 6
+    },
+    "distinct_entities_in_article": 16,
+    "char_count": 54319
+  },
+  {
+    "file": "80740_interview_with_us_republican_presidential_candidate_tom_tanc.txt",
+    "title": "Interview with U.S. Republican Presidential candidate Tom Tancredo",
+    "url": "https://en.wikinews.org/wiki/Interview_with_U.S._Republican_Presidential_candidate_Tom_Tancredo",
+    "published": "2024-12-18T13:07:12Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Threat": 6
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 20176
+  },
+  {
+    "file": "87259_us_presidential_candidate_duncan_hunter_speaks_to_wikinews.txt",
+    "title": "US presidential candidate Duncan Hunter speaks to Wikinews",
+    "url": "https://en.wikinews.org/wiki/US_presidential_candidate_Duncan_Hunter_speaks_to_Wikinews",
+    "published": "2024-12-19T04:48:36Z",
+    "entity_mentions": 6,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Threat": 6
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 27250
+  },
+  {
+    "file": "113891_mccain_and_obama_face_off_in_us_presidential_candidate_debat.txt",
+    "title": "McCain and Obama face off in U.S. presidential candidate debate",
+    "url": "https://en.wikinews.org/wiki/McCain_and_Obama_face_off_in_U.S._presidential_candidate_debate",
+    "published": "2024-12-18T14:45:06Z",
+    "entity_mentions": 5,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Risk": 1,
+      "Threat": 4
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 26122
+  }
+]

@@ -1,0 +1,374 @@
+[
+  {
+    "file": "2859762_wikinews_investigates_disappearance_of_indonesian_cargo_ship.txt",
+    "title": "Wikinews investigates disappearance of Indonesian cargo ship Namse Bangdzod",
+    "url": "https://en.wikinews.org/wiki/Wikinews_investigates_disappearance_of_Indonesian_cargo_ship_Namse_Bangdzod",
+    "published": "2024-12-19T05:29:22Z",
+    "entity_mentions": 26,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Ship": 17,
+      "Cargo Ship": 2,
+      "Vessel": 7
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 7155
+  },
+  {
+    "file": "143934_korean_navies_exchange_fire.txt",
+    "title": "Korean navies exchange fire",
+    "url": "https://en.wikinews.org/wiki/Korean_navies_exchange_fire",
+    "published": "2024-12-18T13:36:23Z",
+    "entity_mentions": 22,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Ship": 5,
+      "Boat": 9,
+      "Vessel": 8
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 3707
+  },
+  {
+    "file": "121198_chinese_cargo_ship_sinks_after_being_shot_by_russian_navy.txt",
+    "title": "Chinese cargo ship sinks after being shot by Russian navy",
+    "url": "https://en.wikinews.org/wiki/Chinese_cargo_ship_sinks_after_being_shot_by_Russian_navy",
+    "published": "2024-12-18T10:44:59Z",
+    "entity_mentions": 18,
+    "entity_distinct_labels": 4,
+    "matched_labels": {
+      "Ship": 10,
+      "Boat": 4,
+      "Cargo Ship": 3,
+      "Vessel": 1
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 2118
+  },
+  {
+    "file": "121073_two_nuclear_submarines_collide_in_the_atlantic_ocean.txt",
+    "title": "Two nuclear submarines collide in the Atlantic Ocean",
+    "url": "https://en.wikinews.org/wiki/Two_nuclear_submarines_collide_in_the_Atlantic_Ocean",
+    "published": "2024-12-19T04:05:34Z",
+    "entity_mentions": 18,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Ship": 2,
+      "Boat": 4,
+      "Vessel": 12
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 13408
+  },
+  {
+    "file": "32104_anti_whaling_sea_shepherd_crew_detained_in_south_africa.txt",
+    "title": "Anti-whaling Sea Shepherd crew detained in South Africa",
+    "url": "https://en.wikinews.org/wiki/Anti-whaling_Sea_Shepherd_crew_detained_in_South_Africa",
+    "published": "2024-12-18T03:24:17Z",
+    "entity_mentions": 18,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Ship": 13,
+      "Boat": 2,
+      "Vessel": 3
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 4953
+  },
+  {
+    "file": "140557_more_bodies_recovered_from_capsized_boat_in_kerala_india.txt",
+    "title": "More bodies recovered from capsized boat in Kerala, India",
+    "url": "https://en.wikinews.org/wiki/More_bodies_recovered_from_capsized_boat_in_Kerala,_India",
+    "published": "2024-12-18T14:56:21Z",
+    "entity_mentions": 18,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Boat": 16,
+      "Vessel": 2
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2424
+  },
+  {
+    "file": "106140_asbestos_controversy_aboard_scientology_ship_freewinds.txt",
+    "title": "Asbestos controversy aboard Scientology ship Freewinds",
+    "url": "https://en.wikinews.org/wiki/Asbestos_controversy_aboard_Scientology_ship_Freewinds",
+    "published": "2024-12-18T03:29:27Z",
+    "entity_mentions": 17,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Ship": 17
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 7084
+  },
+  {
+    "file": "271504_russian_tour_boat_sinks_killing_over_100.txt",
+    "title": "Russian tour boat sinks, killing over 100",
+    "url": "https://en.wikinews.org/wiki/Russian_tour_boat_sinks,_killing_over_100",
+    "published": "2024-12-19T02:34:23Z",
+    "entity_mentions": 16,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Ship": 4,
+      "Boat": 8,
+      "Vessel": 4
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 2287
+  },
+  {
+    "file": "36310_second_oil_disaster_in_estonia_within_two_months.txt",
+    "title": "Second oil disaster in Estonia within two months",
+    "url": "https://en.wikinews.org/wiki/Second_oil_disaster_in_Estonia_within_two_months",
+    "published": "2015-01-01T16:09:22Z",
+    "entity_mentions": 15,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Ship": 11,
+      "Vessel": 4
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 3424
+  },
+  {
+    "file": "220493_somali_piracy_kenyan_navy_kills_three_chinese_ship_hijacked_.txt",
+    "title": "Somali piracy: Kenyan navy kills three, Chinese ship hijacked, British couple freed",
+    "url": "https://en.wikinews.org/wiki/Somali_piracy:_Kenyan_navy_kills_three,_Chinese_ship_hijacked,_British_couple_freed",
+    "published": "2024-12-19T03:00:23Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 4,
+    "matched_labels": {
+      "Ship": 4,
+      "Boat": 2,
+      "Merchant Vessel": 1,
+      "Vessel": 7
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 3220
+  },
+  {
+    "file": "118386_philippine_shipwreck_kills_man_rescue_boat_also_rescued.txt",
+    "title": "Philippine shipwreck kills man; rescue boat also rescued",
+    "url": "https://en.wikinews.org/wiki/Philippine_shipwreck_kills_man;_rescue_boat_also_rescued",
+    "published": "2025-09-19T19:26:21Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 4,
+    "matched_labels": {
+      "Ship": 5,
+      "Boat": 4,
+      "Cargo Ship": 1,
+      "Vessel": 4
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 1350
+  },
+  {
+    "file": "123485_somali_pirates_seize_two_european_tankers_seychelles_yacht.txt",
+    "title": "Somali pirates seize two European tankers, Seychelles yacht",
+    "url": "https://en.wikinews.org/wiki/Somali_pirates_seize_two_European_tankers,_Seychelles_yacht",
+    "published": "2024-12-19T03:00:51Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Ship": 6,
+      "Boat": 4,
+      "Vessel": 4
+    },
+    "distinct_entities_in_article": 2,
+    "char_count": 2126
+  },
+  {
+    "file": "167198_south_korean_navy_ship_sinks_off_north_korean_coast.txt",
+    "title": "South Korean navy ship sinks off North Korean coast",
+    "url": "https://en.wikinews.org/wiki/South_Korean_navy_ship_sinks_off_North_Korean_coast",
+    "published": "2024-12-19T03:04:32Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Ship": 10,
+      "Vessel": 4
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2363
+  },
+  {
+    "file": "8453_australian_blitz_on_fish_poaching.txt",
+    "title": "Australian blitz on fish poaching",
+    "url": "https://en.wikinews.org/wiki/Australian_blitz_on_fish_poaching",
+    "published": "2024-12-18T09:39:30Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Boat": 9,
+      "Vessel": 5
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 3769
+  },
+  {
+    "file": "123239_japanese_ship_escapes_after_pirates_open_fire_in_somalia.txt",
+    "title": "Japanese ship escapes after pirates open fire in Somalia",
+    "url": "https://en.wikinews.org/wiki/Japanese_ship_escapes_after_pirates_open_fire_in_Somalia",
+    "published": "2024-12-18T13:25:42Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 4,
+    "matched_labels": {
+      "Ship": 7,
+      "Boat": 3,
+      "Cargo Ship": 2,
+      "Vessel": 1
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 1289
+  },
+  {
+    "file": "119210_mv_sirius_star_oil_tanker_released_by_pirates.txt",
+    "title": "MV Sirius Star oil tanker released by pirates",
+    "url": "https://en.wikinews.org/wiki/MV_Sirius_Star_oil_tanker_released_by_pirates",
+    "published": "2024-12-18T13:51:52Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 4,
+    "matched_labels": {
+      "Ship": 6,
+      "Boat": 2,
+      "Cargo Ship": 2,
+      "Vessel": 3
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 1769
+  },
+  {
+    "file": "31648_greenpeace_sea_shepherds_end_southern_ocean_whaling_protest.txt",
+    "title": "Greenpeace, Sea Shepherds end Southern Ocean whaling protest",
+    "url": "https://en.wikinews.org/wiki/Greenpeace,_Sea_Shepherds_end_Southern_Ocean_whaling_protest",
+    "published": "2024-12-18T12:34:26Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Ship": 8,
+      "Boat": 2,
+      "Vessel": 3
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 6784
+  },
+  {
+    "file": "116886_negotiations_for_hijacked_saudi_oil_tanker_begin.txt",
+    "title": "Negotiations for hijacked Saudi oil tanker begin",
+    "url": "https://en.wikinews.org/wiki/Negotiations_for_hijacked_Saudi_oil_tanker_begin",
+    "published": "2024-12-18T15:13:18Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Ship": 9,
+      "Cargo Ship": 1,
+      "Vessel": 3
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 3857
+  },
+  {
+    "file": "28661_greenpeace_activists_clash_with_japanese_whaling_fleet_in_so.txt",
+    "title": "Greenpeace activists clash with Japanese whaling fleet in Southern Ocean",
+    "url": "https://en.wikinews.org/wiki/Greenpeace_activists_clash_with_Japanese_whaling_fleet_in_Southern_Ocean",
+    "published": "2024-12-18T12:34:18Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Ship": 6,
+      "Boat": 4,
+      "Vessel": 3
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3920
+  },
+  {
+    "file": "78597_two_die_after_passenger_ship_and_cargo_ship_collide_near_hai.txt",
+    "title": "Two die after passenger ship and cargo ship collide near Haifa, Israel",
+    "url": "https://en.wikinews.org/wiki/Two_die_after_passenger_ship_and_cargo_ship_collide_near_Haifa,_Israel",
+    "published": "2024-12-19T04:04:12Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Ship": 5,
+      "Cargo Ship": 2,
+      "Vessel": 6
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 1798
+  },
+  {
+    "file": "144424_somali_pirates_attack_us_flagged_ship_vessel_evades_capture.txt",
+    "title": "Somali pirates attack US-flagged ship, vessel evades capture",
+    "url": "https://en.wikinews.org/wiki/Somali_pirates_attack_US-flagged_ship,_vessel_evades_capture",
+    "published": "2024-12-19T03:00:27Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Ship": 8,
+      "Vessel": 5
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 3294
+  },
+  {
+    "file": "65924_sealing_ships_trapped_in_ice_off_coast_of_newfoundland.txt",
+    "title": "Sealing ships trapped in ice off coast of Newfoundland",
+    "url": "https://en.wikinews.org/wiki/Sealing_ships_trapped_in_ice_off_coast_of_Newfoundland",
+    "published": "2020-09-09T19:30:54Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Ship": 12,
+      "Vessel": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 2618
+  },
+  {
+    "file": "117160_ship_sunk_by_indian_navy_was_a_fishing_boat_says_owner.txt",
+    "title": "Ship sunk by Indian navy was a fishing boat, says owner",
+    "url": "https://en.wikinews.org/wiki/Ship_sunk_by_Indian_navy_was_a_fishing_boat,_says_owner",
+    "published": "2024-12-19T02:53:10Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Ship": 5,
+      "Boat": 2,
+      "Vessel": 5
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 1485
+  },
+  {
+    "file": "369221_italians_facing_indian_fishermen_murder_charges.txt",
+    "title": "Italians facing Indian fishermen murder charges",
+    "url": "https://en.wikinews.org/wiki/Italians_facing_Indian_fishermen_murder_charges",
+    "published": "2024-12-18T13:21:24Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Ship": 7,
+      "Boat": 3,
+      "Vessel": 2
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2291
+  },
+  {
+    "file": "96290_japanese_detain_two_anti_whaling_activists_deny_abuse_claims.txt",
+    "title": "Japanese detain two anti-whaling activists, deny abuse claims",
+    "url": "https://en.wikinews.org/wiki/Japanese_detain_two_anti-whaling_activists,_deny_abuse_claims",
+    "published": "2024-12-18T13:25:12Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Ship": 5,
+      "Boat": 1,
+      "Vessel": 6
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 3993
+  }
+]

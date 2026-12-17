@@ -1,0 +1,759 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://w3id.org/sco/"
+     xml:base="https://w3id.org/sco/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:sco="https://3id.org/sco/"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:terms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://w3id.org/sco/">
+        <owl:versionIRI rdf:resource="https://w3id.org/sco/v1.0/sco.ttl"/>
+        <dc:description>The Supply Chain Ontology is an ontology that describes the supply chain domain, focusing on the transfer of products from storage locations to customers.</dc:description>
+        <terms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/contributor -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/contributor"/>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/description -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://www.w3.org/2000/01/rdf-schema#alternativeLabel -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#alternativeLabel"/>
+    
+
+
+    <!-- https://3id.org/sco/exampleOfUsage -->
+
+
+    <owl:AnnotationProperty rdf:about="https://3id.org/sco/exampleOfUsage"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.w3.org/2003/01/geo/wgs84_pos#location -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/2003/01/geo/wgs84_pos#location">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Organization"/>
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Person"/>
+        <rdfs:domain rdf:resource="https://3id.org/sco/Event"/>
+        <rdfs:domain rdf:resource="https://3id.org/sco/Storage"/>
+        <rdfs:range rdf:resource="http://www.geonames.org/ontology#Feature"/>
+        <dc:description>A process or activity of keeping goods, products, or materials in a designated location within a supply chain for a period of time before their subsequent use, processing, distribution, or delivery</dc:description>
+        <rdfs:label xml:lang="en">Storage</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/belongsTo -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/belongsTo">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Organization"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/causedBy -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/causedBy">
+        <rdfs:domain rdf:resource="https://3id.org/sco/Risk"/>
+        <rdfs:range rdf:resource="https://3id.org/sco/Event"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/effect -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/effect">
+        <rdfs:domain rdf:resource="https://3id.org/sco/Event"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
+        <rdfs:label>effect</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/hasAgreementWith -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/hasAgreementWith">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Organization"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Organization"/>
+        <rdfs:label>hasAgreementWith</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/hasBuyerPrice -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/hasBuyerPrice">
+        <rdfs:domain rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450062"/>
+        <rdfs:range rdf:resource="https://3id.org/sco/Price"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/hasGeographicalLocation -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/hasGeographicalLocation">
+        <rdfs:domain rdf:resource="http://www.geonames.org/ontology#Feature"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#Point"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/hasQuantityinShipment -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/hasQuantityinShipment">
+        <rdfs:domain rdf:resource="https://3id.org/sco/Product"/>
+        <rdfs:range rdf:resource="https://3id.org/sco/ShipmentQuantity"/>
+        <rdfs:label>hasQuantityinShipment</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/hasRisk -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/hasRisk">
+        <rdfs:domain rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450062"/>
+        <rdfs:range rdf:resource="https://3id.org/sco/Risk"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/hasRole -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/hasRole">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Role"/>
+        <rdfs:label>hasRole</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/hasSellingPrice -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/hasSellingPrice">
+        <rdfs:domain rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450062"/>
+        <rdfs:range rdf:resource="https://3id.org/sco/Price"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/inCurrency -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/inCurrency">
+        <rdfs:domain rdf:resource="https://3id.org/sco/Price"/>
+        <rdfs:range rdf:resource="https://3id.org/sco/Currency"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/inShipment -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/inShipment">
+        <rdfs:domain rdf:resource="https://3id.org/sco/Product"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450062"/>
+        <rdfs:label>inShipment</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/inTransportation -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/inTransportation">
+        <rdfs:domain rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450062"/>
+        <rdfs:range rdf:resource="https://w3id.org/oto/OTO_00020211"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/locatedIn -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/locatedIn">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Organization"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#Point"/>
+        <rdfs:label>locatedIn</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/responsibleOf -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/responsibleOf">
+        <owl:inverseOf rdf:resource="https://3id.org/sco/suppliedBy"/>
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450062"/>
+        <rdfs:label>responsibleOf</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/storedIn -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/storedIn">
+        <rdfs:domain rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450062"/>
+        <rdfs:range rdf:resource="https://3id.org/sco/Storage"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://3id.org/sco/suppliedBy -->
+
+
+    <owl:ObjectProperty rdf:about="https://3id.org/sco/suppliedBy">
+        <rdfs:domain rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450062"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://saref.etsi.org/core/isMeasuredIn -->
+
+
+    <owl:ObjectProperty rdf:about="https://saref.etsi.org/core/isMeasuredIn">
+        <rdfs:domain rdf:resource="http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450062"/>
+        <rdfs:range rdf:resource="https://saref.etsi.org/core/UnitofMeasure"/>
+        <rdfs:label>isMeasuredIn</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000008 -->
+
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000008">
+        <dc:description>An occurrent part of time that can be associated with the duration or temporal extent of activities, events, and processes within a supply chain.</dc:description>
+        <rdfs:label xml:lang="en">TemporalRegion</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000015 -->
+
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000015">
+        <dc:description>represents an activity or occurrence that unfolds over time and involves one or more participants.</dc:description>
+        <rdfs:label xml:lang="en">Process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.geonames.org/ontology#Feature -->
+
+
+    <owl:Class rdf:about="http://www.geonames.org/ontology#Feature">
+        <dc:description>A geographical entity or phenomenon that occupies or is associated with a specific geographic location or area and can be identified and described by its geographical characteristics</dc:description>
+        <rdfs:label xml:lang="en">Feature</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450060 -->
+
+
+    <owl:Class rdf:about="http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450060">
+        <rdfs:subClassOf rdf:resource="https://3id.org/sco/Organization"/>
+        <dc:description>An organization that provides transportation services for the movement of goods or passengers between geographical locations using one or more modes of transport.</dc:description>
+        <rdfs:label xml:lang="en">ShippingCompany</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450062 -->
+
+
+    <owl:Class rdf:about="http://www.w3.org/2003/01/geo/wgs84_pos#MED_00450062">
+        <dc:description>A consignment of goods or products designated to be transported from a supplier, manufacturer, or distributor to a specified destination within a supply chain.</dc:description>
+        <rdfs:label xml:lang="en">Shipment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/2003/01/geo/wgs84_pos#Point -->
+
+
+    <owl:Class rdf:about="http://www.w3.org/2003/01/geo/wgs84_pos#Point">
+        <dc:description>A geographic point representing a specific location on or near the Earth&apos;s surface, typically described by latitude, longitude, and optionally altitude coordinates using the WGS84 reference system.</dc:description>
+        <rdfs:label xml:lang="en">Point</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#Organization -->
+
+
+    <owl:Class rdf:about="http://www.w3.org/ns/prov#Organization">
+        <dc:description>An organization is a social or legal institution such as a company, society, etc.</dc:description>
+        <rdfs:label xml:lang="en">Organization</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#Person -->
+
+
+    <owl:Class rdf:about="http://www.w3.org/ns/prov#Person">
+        <dc:description>Person agents are people.</dc:description>
+        <rdfs:label xml:lang="en">Person</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#Role -->
+
+
+    <owl:Class rdf:about="http://www.w3.org/ns/prov#Role">
+        <dc:description>A function or position that a person or organization holds in relation to another entity in the supply chain, such as supplier or consumer.</dc:description>
+        <rdfs:label xml:lang="en">Role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/Assembly -->
+
+
+    <owl:Class rdf:about="https://3id.org/Assembly">
+        <rdfs:subClassOf rdf:resource="https://3id.org/sco/Process"/>
+        <dc:description>A process of combining two or more components or parts to produce a complete product or a more complex assembly within a supply chain.</dc:description>
+        <rdfs:label xml:lang="en">Assembly</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/Distribution -->
+
+
+    <owl:Class rdf:about="https://3id.org/Distribution">
+        <rdfs:subClassOf rdf:resource="https://3id.org/sco/Process"/>
+        <dc:description>A process of storing, handling, and transporting products from manufacturers or suppliers to customers or other destinations within a supply chain.</dc:description>
+        <rdfs:label xml:lang="en">Distribution</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/Manufacturing -->
+
+
+    <owl:Class rdf:about="https://3id.org/Manufacturing">
+        <rdfs:subClassOf rdf:resource="https://3id.org/sco/Process"/>
+        <dc:description>A process of transforming raw materials, components, or semi-finished products into finished or intermediate products through production operations.</dc:description>
+        <rdfs:label xml:lang="en">Manufacturing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Accident -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Accident">
+        <rdfs:subClassOf rdf:resource="https://3id.org/sco/DisruptionEvent"/>
+        <dc:description>An unplanned event resulting in damage, injury, loss, or disruption to people, assets, infrastructure, or operational activities.</dc:description>
+        <rdfs:label>Accident</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Attack -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Attack">
+        <rdfs:subClassOf rdf:resource="https://3id.org/sco/DisruptionEvent"/>
+        <dc:description>An intentional hostile action directed against people, assets, infrastructure, or systems that causes or may cause damage, loss, or disruption.</dc:description>
+        <rdfs:label>Attack</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Continent -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Continent">
+        <rdfs:subClassOf rdf:resource="http://www.geonames.org/ontology#Feature"/>
+        <dc:description>A large, continuous geographical landmass that constitutes one of the major divisions of the Earth&apos;s land area.</dc:description>
+        <rdfs:label>Continent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Country -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Country">
+        <rdfs:subClassOf rdf:resource="http://www.geonames.org/ontology#Feature"/>
+        <dc:description>A geographical and political entity that occupies a defined territory, has established boundaries, and is generally recognized as an independent or sovereign state.</dc:description>
+        <rdfs:label>Country</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Currency -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Currency">
+        <dc:description xml:lang="en">Currency is a monetary unit used as a standard medium of exchange to express the value of goods, services, and financial transactions.</dc:description>
+        <rdfs:label>Currency</rdfs:label>
+        <sco:exampleOfUsage>Euro (EUR) – used in Germany and other Eurozone countries.
+
+US Dollar (USD) – used in the United States.
+
+British Pound (GBP) – used in the United Kingdom.
+
+Japanese Yen (JPY) – used in Japan.</sco:exampleOfUsage>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Customer -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Customer">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Role"/>
+        <dc:description>A person or organization that receives or purchases goods, products, materials, or services from a supplier within a supply chain.</dc:description>
+        <rdfs:label xml:lang="en">Customer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/DisruptionEvent -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/DisruptionEvent">
+        <rdfs:subClassOf rdf:resource="https://3id.org/sco/Event"/>
+        <dc:description>An event that interrupts, delays, restricts, or otherwise negatively affects the normal operation or flow of activities, resources, or processes within a supply chain.</dc:description>
+        <rdfs:label>Disruption Event</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Event -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Event">
+        <dc:description>Something that happens at a given place and time and that is
+relevant to the supply chain, whether planned or unplanned</dc:description>
+        <rdfs:label>Event</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/GeoPoliticalEvent -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/GeoPoliticalEvent">
+        <rdfs:subClassOf rdf:resource="https://3id.org/sco/DisruptionEvent"/>
+        <dc:description>An event arising from political, diplomatic, territorial, or international relations that affects or may affect the stability, security, or operation of economic activities and supply chains.</dc:description>
+        <rdfs:label>Geo Political Event</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/ManufacturerCompany -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/ManufacturerCompany">
+        <rdfs:subClassOf rdf:resource="https://3id.org/sco/Organization"/>
+        <dc:description>An organization that engages in the production or manufacturing of goods by transforming raw materials, components, or other resources into finished or intermediate products.</dc:description>
+        <rdfs:label xml:lang="en">Manufacturer Company</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/NaturalDisaster -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/NaturalDisaster">
+        <rdfs:subClassOf rdf:resource="https://3id.org/sco/DisruptionEvent"/>
+        <dc:description>A destructive event caused by natural processes that results in significant damage, loss, or disruption to people, infrastructure, assets, or economic activities.</dc:description>
+        <rdfs:label>Natural Disaster</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Organization -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Organization">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Organization"/>
+        <dc:description>An organization is a social or legal institution such as a company, society, etc.</dc:description>
+        <rdfs:label xml:lang="en">Organization</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Policy -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Policy">
+        <dc:description>A set of principles, rules, or guidelines established by an organization or regulatory authority to govern and guide activities, decisions, and practices within a supply chain.</dc:description>
+        <rdfs:label xml:lang="en">Policy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Price -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Price">
+        <dc:description>A monetary value assigned to a product, good, material, or service exchanged within a supply chain, representing the amount a buyer is required to pay to a supplier.</dc:description>
+        <rdfs:label>Price</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Process -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Process">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
+        <dc:description>A temporally extended activity involving one or more participants and performed to achieve a particular objective within a supply chain.</dc:description>
+        <rdfs:label xml:lang="en">Process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Product -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Product">
+        <dc:description>A tangible good or item produced, manufactured, assembled, or processed by an organization and supplied, distributed, or exchanged with other organizations or customers within a supply chain.</dc:description>
+        <rdfs:label xml:lang="en">Product</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Risk -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Risk">
+        <dc:description>A good or item resulting from production or manufacturing activities that is supplied, distributed, or exchanged between organizations or customers within a supply chain.</dc:description>
+        <rdfs:label xml:lang="en">Risk</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/ShipmentQuantity -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/ShipmentQuantity">
+        <dc:description>The amount or number of goods or products included in a shipment, expressed in an appropriate unit of measurement</dc:description>
+        <rdfs:label xml:lang="en">ShipmentQuantity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Storage -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Storage">
+        <dc:description>A process or activity of keeping goods, products, or materials in a designated location within a supply chain for a period of time before their subsequent use, processing, distribution, or delivery</dc:description>
+        <rdfs:label>Storage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Strike -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Strike">
+        <rdfs:subClassOf rdf:resource="https://3id.org/sco/DisruptionEvent"/>
+        <dc:description>A collective action in which workers temporarily stop or restrict their work to express demands or protest against employment-related conditions, potentially disrupting operational activities.</dc:description>
+        <rdfs:label>Strike</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/Supplier -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/Supplier">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Role"/>
+        <dc:description>A person or organization that provides goods, products, materials, or services to another person or organization within a supply chain.</dc:description>
+        <rdfs:label xml:lang="en">Supplier</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/UnitOfMeasure -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/UnitOfMeasure">
+        <rdfs:subClassOf rdf:resource="https://saref.etsi.org/core/UnitofMeasure"/>
+        <dc:description>A standardized reference quantity used to express and measure physical or other measurable properties of goods, products, materials, and activities within a supply chain.</dc:description>
+        <rdfs:label xml:lang="en">UnitOfMeasure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://3id.org/sco/User -->
+
+
+    <owl:Class rdf:about="https://3id.org/sco/User">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Person"/>
+        <dc:description>A person who interacts with or participates in supply chain activities, processes, or information systems, either independently or on behalf of an organization.</dc:description>
+        <rdfs:label xml:lang="en">User</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://saref.etsi.org/core/UnitofMeasure -->
+
+
+    <owl:Class rdf:about="https://saref.etsi.org/core/UnitofMeasure">
+        <dc:description>A unit of measure is a standard used to express a physical quantity.</dc:description>
+        <rdfs:label xml:lang="en">Unit Of Measure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/oto/OTO_00020063 -->
+
+
+    <owl:Class rdf:about="https://w3id.org/oto/OTO_00020063">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/oto/OTO_00020211"/>
+        <dc:description>A vehicle is a means of transport which is built to transport participants in a journey.</dc:description>
+        <rdfs:label>Vehicle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/oto/OTO_00020088 -->
+
+
+    <owl:Class rdf:about="https://w3id.org/oto/OTO_00020088">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/oto/OTO_00020063"/>
+        <dc:description>A water vehicle is a vehicle that travels on or in water.</dc:description>
+        <rdfs:label>Water Vehicle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/oto/OTO_00020211 -->
+
+
+    <owl:Class rdf:about="https://w3id.org/oto/OTO_00020211">
+        <dc:description>Means of transport are transport facilities used to transport participants in a journey.</dc:description>
+        <rdfs:label>Means of Transport</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/oto/OTO_00020218 -->
+
+
+    <owl:Class rdf:about="https://w3id.org/oto/OTO_00020218">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/oto/OTO_00020088"/>
+        <dc:description>A ship is a water vehicle designed for travel across the surface of a body of water.</dc:description>
+        <rdfs:alternativeLabel>Vessel</rdfs:alternativeLabel>
+        <rdfs:label>Ship</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/MED_00450057 -->
+
+
+    <owl:NamedIndividual rdf:about="http://xmlns.com/foaf/0.1/MED_00450057">
+        <rdfs:label xml:lang="en">Supplier</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/MED_00450058 -->
+
+
+    <owl:NamedIndividual rdf:about="http://xmlns.com/foaf/0.1/MED_00450058">
+        <rdfs:label xml:lang="en">Consumer</rdfs:label>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/ -->
+
+

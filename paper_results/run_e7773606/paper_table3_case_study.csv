@@ -1,0 +1,7 @@
+Swap,Source,NER p,RE P,ρ,SHAP swapped,triplet
+MAERSK → CSX,training,.992→.991,.991→.986,.95,– (context),strike -LOCATION-> port of Hamburg (context)
+MAERSK → Pelagic Freight Services,training,.992→.995,.991→.965,–,– (context),strike -LOCATION-> port of Hamburg (context)
+port of Hamburg → Port of Algeciras,Wikidata,.947→.998,.991→.975,.99,+.32→+.30,strike -LOCATION-> port of Hamburg (tail)
+port of Hamburg → Port of Santander,Wikidata,.947→.998,.991→.975,1.00,+.32→+.30,strike -LOCATION-> port of Hamburg (tail)
+strike → strike action,ont. label,.775→.993,.991→.985,.99,.00→−.01,strike -LOCATION-> port of Hamburg (head)
+strike → labour strike,ont. label,.775→.994,.991→.978,1.00,.00→−.02,strike -LOCATION-> port of Hamburg (head)

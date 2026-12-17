@@ -1,0 +1,353 @@
+[
+  {
+    "file": "2923763_each_makes_the_other_more_difficult_to_recover_from_universi.txt",
+    "title": "'Each makes the other more difficult to recover from': University of Sussex professor L. Alan Winters speaks to Wikinews on trade, COVID-19, Brexit",
+    "url": "https://en.wikinews.org/wiki/%27Each_makes_the_other_more_difficult_to_recover_from%27:_University_of_Sussex_professor_L._Alan_Winters_speaks_to_Wikinews_on_trade,_COVID-19,_Brexit",
+    "published": "2026-04-15T23:29:17Z",
+    "entity_mentions": 30,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Policy": 19,
+      "Regulation": 5,
+      "Rule": 6
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 30730
+  },
+  {
+    "file": "2907331_wikinews_interviews_2020_melbourne_lord_mayor_candidate_wayn.txt",
+    "title": "Wikinews interviews 2020 Melbourne Lord Mayor Candidate Wayne Tseng",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_2020_Melbourne_Lord_Mayor_Candidate_Wayne_Tseng",
+    "published": "2026-05-04T04:34:46Z",
+    "entity_mentions": 28,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Policy": 24,
+      "Rule": 4
+    },
+    "distinct_entities_in_article": 18,
+    "char_count": 47696
+  },
+  {
+    "file": "85041_vanity_fair_contributing_editor_craig_unger_on_the_bush_fami.txt",
+    "title": "Vanity Fair contributing editor Craig Unger on the Bush family feud, neoconservatives and the Christian right",
+    "url": "https://en.wikinews.org/wiki/Vanity_Fair_contributing_editor_Craig_Unger_on_the_Bush_family_feud,_neoconservatives_and_the_Christian_right",
+    "published": "2024-12-19T05:01:29Z",
+    "entity_mentions": 22,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Policy": 22
+    },
+    "distinct_entities_in_article": 17,
+    "char_count": 37804
+  },
+  {
+    "file": "31711_interview_danny_obrien_of_the_electronic_frontier_foundation.txt",
+    "title": "Interview: Danny O'Brien of the Electronic Frontier Foundation",
+    "url": "https://en.wikinews.org/wiki/Interview:_Danny_O%27Brien_of_the_Electronic_Frontier_Foundation",
+    "published": "2024-12-18T13:07:28Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Policy": 7,
+      "Regulation": 2,
+      "Rule": 4
+    },
+    "distinct_entities_in_article": 17,
+    "char_count": 20020
+  },
+  {
+    "file": "320196_wikinews_interviews_former_salt_lake_city_mayor_and_2012_pre.txt",
+    "title": "Wikinews interviews former Salt Lake City mayor and 2012 presidential candidate Rocky Anderson",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_former_Salt_Lake_City_mayor_and_2012_presidential_candidate_Rocky_Anderson",
+    "published": "2024-12-19T05:28:30Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Policy": 8,
+      "Guideline": 1,
+      "Rule": 4
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 34051
+  },
+  {
+    "file": "2911401_wikinews_2020_an_original_reporting_year_in_review.txt",
+    "title": "Wikinews 2020: An 'Original reporting' year in review",
+    "url": "https://en.wikinews.org/wiki/Wikinews_2020:_An_%27Original_reporting%27_year_in_review",
+    "published": "2026-05-04T04:36:38Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Policy": 9,
+      "Guideline": 1,
+      "Rule": 2
+    },
+    "distinct_entities_in_article": 20,
+    "char_count": 49265
+  },
+  {
+    "file": "113891_mccain_and_obama_face_off_in_us_presidential_candidate_debat.txt",
+    "title": "McCain and Obama face off in U.S. presidential candidate debate",
+    "url": "https://en.wikinews.org/wiki/McCain_and_Obama_face_off_in_U.S._presidential_candidate_debate",
+    "published": "2024-12-18T14:45:06Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Policy": 11,
+      "Regulation": 1
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 26122
+  },
+  {
+    "file": "10772_france_votes_no_in_eu_referendum.txt",
+    "title": "France votes no in EU referendum",
+    "url": "https://en.wikinews.org/wiki/France_votes_no_in_EU_referendum",
+    "published": "2024-12-18T12:13:42Z",
+    "entity_mentions": 12,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Policy": 10,
+      "Rule": 2
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 15926
+  },
+  {
+    "file": "2977268_us_supreme_court_blocks_stay_on_federal_regulation_on_privat.txt",
+    "title": "US Supreme Court blocks stay on federal regulation on privately made firearms",
+    "url": "https://en.wikinews.org/wiki/US_Supreme_Court_blocks_stay_on_federal_regulation_on_privately_made_firearms",
+    "published": "2024-12-19T04:39:55Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Policy": 1,
+      "Regulation": 4,
+      "Rule": 6
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 2715
+  },
+  {
+    "file": "1265_department_of_defense_report_lambasts_communication_failure_.txt",
+    "title": "Department of Defense report lambasts communication failure in US War on Terror",
+    "url": "https://en.wikinews.org/wiki/Department_of_Defense_report_lambasts_communication_failure_in_US_War_on_Terror",
+    "published": "2024-12-18T11:12:28Z",
+    "entity_mentions": 11,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Policy": 9,
+      "Rule": 2
+    },
+    "distinct_entities_in_article": 2,
+    "char_count": 5460
+  },
+  {
+    "file": "253987_fda_issues_proposed_rules_requiring_calorie_content_on_menus.txt",
+    "title": "FDA issues proposed rules requiring calorie content on menus",
+    "url": "https://en.wikinews.org/wiki/FDA_issues_proposed_rules_requiring_calorie_content_on_menus",
+    "published": "2024-12-18T11:42:12Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Guideline": 2,
+      "Regulation": 1,
+      "Rule": 7
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2419
+  },
+  {
+    "file": "2992274_industry_leaders_see_energy_supply_as_the_next_hurdle_for_ai.txt",
+    "title": "Industry leaders see energy supply as the next hurdle for AI",
+    "url": "https://en.wikinews.org/wiki/Industry_leaders_see_energy_supply_as_the_next_hurdle_for_AI",
+    "published": "2024-12-25T16:20:52Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Policy": 8,
+      "Regulation": 2
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 13154
+  },
+  {
+    "file": "129225_uk_national_portrait_gallery_threatens_us_citizen_with_legal.txt",
+    "title": "U.K. National Portrait Gallery threatens U.S. citizen with legal action over Wikimedia images",
+    "url": "https://en.wikinews.org/wiki/U.K._National_Portrait_Gallery_threatens_U.S._citizen_with_legal_action_over_Wikimedia_images",
+    "published": "2024-12-19T04:08:00Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Policy": 10
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 28425
+  },
+  {
+    "file": "537635_on_the_campaign_trail_september_2012.txt",
+    "title": "On the campaign trail, September 2012",
+    "url": "https://en.wikinews.org/wiki/On_the_campaign_trail,_September_2012",
+    "published": "2024-12-18T15:43:27Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Policy": 10
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 18375
+  },
+  {
+    "file": "2947195_ballarat_candidates_debate_climate_at_election_forum.txt",
+    "title": "Ballarat candidates debate climate at election forum",
+    "url": "https://en.wikinews.org/wiki/Ballarat_candidates_debate_climate_at_election_forum",
+    "published": "2024-12-18T09:50:04Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Policy": 10
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 10273
+  },
+  {
+    "file": "2194527_petition_pressures_city_of_edinburgh_council_to_review_claus.txt",
+    "title": "Petition pressures City of Edinburgh Council to review clause affecting live music scene",
+    "url": "https://en.wikinews.org/wiki/Petition_pressures_City_of_Edinburgh_Council_to_review_clause_affecting_live_music_scene",
+    "published": "2024-12-18T16:00:16Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Policy": 10
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 15045
+  },
+  {
+    "file": "82732_interview_with_sue_gardner_of_the_wikimedia_foundation.txt",
+    "title": "Interview with Sue Gardner of the Wikimedia Foundation",
+    "url": "https://en.wikinews.org/wiki/Interview_with_Sue_Gardner_of_the_Wikimedia_Foundation",
+    "published": "2024-12-18T13:07:10Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Policy": 8,
+      "Rule": 1
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 16992
+  },
+  {
+    "file": "203779_four_british_energy_suppliers_face_investigation_into_claims.txt",
+    "title": "Four British energy suppliers face investigation into claims of misselling",
+    "url": "https://en.wikinews.org/wiki/Four_British_energy_suppliers_face_investigation_into_claims_of_misselling",
+    "published": "2024-12-18T12:10:07Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Regulation": 4,
+      "Rule": 5
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 6683
+  },
+  {
+    "file": "785148_wikinews_interviews_specialists_on_china_iran_russia_support.txt",
+    "title": "Wikinews interviews specialists on China, Iran, Russia support for al-Assad",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_specialists_on_China,_Iran,_Russia_support_for_al-Assad",
+    "published": "2024-12-19T05:28:55Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Policy": 9
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 23537
+  },
+  {
+    "file": "2787138_wikinews_interviews_rocky_de_la_fuente_us_democratic_party_p.txt",
+    "title": "Wikinews interviews Rocky De La Fuente, U.S. Democratic Party presidential candidate",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Rocky_De_La_Fuente,_U.S._Democratic_Party_presidential_candidate",
+    "published": "2024-12-19T05:26:29Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Policy": 1,
+      "Regulation": 4,
+      "Rule": 3
+    },
+    "distinct_entities_in_article": 17,
+    "char_count": 25299
+  },
+  {
+    "file": "1255035_wikinews_interviews_indiana_state_senator_mike_delph.txt",
+    "title": "Wikinews interviews Indiana State Senator Mike Delph",
+    "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Indiana_State_Senator_Mike_Delph",
+    "published": "2024-12-19T05:24:58Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Policy": 6,
+      "Rule": 2
+    },
+    "distinct_entities_in_article": 14,
+    "char_count": 66165
+  },
+  {
+    "file": "476821_on_the_campaign_trail_july_2012.txt",
+    "title": "On the campaign trail, July 2012",
+    "url": "https://en.wikinews.org/wiki/On_the_campaign_trail,_July_2012",
+    "published": "2024-12-18T15:43:12Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Policy": 6,
+      "Rule": 2
+    },
+    "distinct_entities_in_article": 13,
+    "char_count": 19243
+  },
+  {
+    "file": "5525_report_urges_kenya_to_ban_plastic_bags.txt",
+    "title": "Report urges Kenya to ban plastic bags",
+    "url": "https://en.wikinews.org/wiki/Report_urges_Kenya_to_ban_plastic_bags",
+    "published": "2024-12-18T16:27:28Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Policy": 5,
+      "Regulation": 3
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 9386
+  },
+  {
+    "file": "72182_blow_out_sales_prices_likely_on_mattresses_as_new_us_fire_re.txt",
+    "title": "Blow out sales prices likely on mattresses as new U.S. fire-resistant standards take effect",
+    "url": "https://en.wikinews.org/wiki/Blow_out_sales_prices_likely_on_mattresses_as_new_U.S._fire-resistant_standards_take_effect",
+    "published": "2024-12-18T09:59:12Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Guideline": 3,
+      "Regulation": 5
+    },
+    "distinct_entities_in_article": 7,
+    "char_count": 1582
+  },
+  {
+    "file": "1483_united_states_anti_drug_efforts_in_latin_america_criticized_.txt",
+    "title": "United States anti-drug efforts in Latin America criticized by WOLA report",
+    "url": "https://en.wikinews.org/wiki/United_States_anti-drug_efforts_in_Latin_America_criticized_by_WOLA_report",
+    "published": "2024-12-19T04:57:02Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Policy": 7,
+      "Rule": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 3611
+  }
+]

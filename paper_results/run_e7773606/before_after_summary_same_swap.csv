@@ -1,0 +1,17 @@
+method,strategy,role,n,median_rho_other,mean_dP,mean_abs_dP,swapped_share_before,swapped_share_after,sign_flip_other
+LIME,mask,head,100,0.976,-0.019,0.036,0.061,0.047,0.048
+LIME,mask,tail,100,0.944,-0.054,0.08,0.172,0.149,0.086
+LIME,random,head,100,0.887,-0.019,0.036,0.052,0.043,0.122
+LIME,random,tail,100,0.844,-0.054,0.08,0.198,0.169,0.152
+LIME,ontology_text,head,100,0.966,-0.019,0.036,0.041,0.038,0.065
+LIME,ontology_text,tail,100,0.931,-0.054,0.08,0.13,0.118,0.09
+LIME,ontology,head,100,0.961,-0.019,0.036,0.041,0.038,0.075
+LIME,ontology,tail,100,0.935,-0.054,0.08,0.121,0.111,0.103
+SHAP,mask,head,100,0.939,-0.019,0.036,0.057,0.045,0.08
+SHAP,mask,tail,100,0.897,-0.054,0.08,0.196,0.165,0.132
+SHAP,random,head,100,0.918,-0.019,0.036,0.054,0.042,0.125
+SHAP,random,tail,100,0.885,-0.054,0.08,0.215,0.179,0.157
+SHAP,ontology_text,head,100,0.938,-0.019,0.036,0.032,0.033,0.096
+SHAP,ontology_text,tail,100,0.907,-0.054,0.08,0.156,0.13,0.131
+SHAP,ontology,head,100,0.938,-0.019,0.036,0.032,0.033,0.096
+SHAP,ontology,tail,100,0.907,-0.054,0.08,0.156,0.13,0.131

@@ -1,0 +1,349 @@
+[
+  {
+    "file": "43264_four_incidents_occur_at_australian_reactor_in_a_week.txt",
+    "title": "Four incidents occur at Australian reactor in a week",
+    "url": "https://en.wikinews.org/wiki/Four_incidents_occur_at_Australian_reactor_in_a_week",
+    "published": "2024-12-18T12:11:22Z",
+    "entity_mentions": 17,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Accident": 1,
+      "Incident": 16
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 4336
+  },
+  {
+    "file": "101539_one_year_on_ifalpas_representative_to_icao_pilot_and_lawyer_.txt",
+    "title": "One year on: IFALPA's representative to ICAO, pilot and lawyer on ongoing prosecution of Garuda Indonesia Flight 200 pilot",
+    "url": "https://en.wikinews.org/wiki/One_year_on:_IFALPA%27s_representative_to_ICAO,_pilot_and_lawyer_on_ongoing_prosecution_of_Garuda_Indonesia_Flight_200_pilot",
+    "published": "2024-12-18T15:44:47Z",
+    "entity_mentions": 15,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Accident": 14,
+      "Incident": 1
+    },
+    "distinct_entities_in_article": 11,
+    "char_count": 18318
+  },
+  {
+    "file": "88840_2007_was_particularly_good_year_for_aviation_safety.txt",
+    "title": "2007 was particularly good year for aviation safety",
+    "url": "https://en.wikinews.org/wiki/2007_was_particularly_good_year_for_aviation_safety",
+    "published": "2024-12-18T02:51:37Z",
+    "entity_mentions": 14,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Accident": 13,
+      "Mishap": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 4682
+  },
+  {
+    "file": "71965_ntsb_releases_updates_on_status_of_3_major_us_investigations.txt",
+    "title": "NTSB releases updates on status of 3 major US investigations",
+    "url": "https://en.wikinews.org/wiki/NTSB_releases_updates_on_status_of_3_major_US_investigations",
+    "published": "2024-12-18T15:08:38Z",
+    "entity_mentions": 13,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Accident": 10,
+      "Incident": 3
+    },
+    "distinct_entities_in_article": 12,
+    "char_count": 10247
+  },
+  {
+    "file": "212384_copiapo_chile_mining_accident_in_depth.txt",
+    "title": "Copiapó, Chile mining accident: in depth",
+    "url": "https://en.wikinews.org/wiki/Copiap%C3%B3,_Chile_mining_accident:_in_depth",
+    "published": "2024-12-18T10:56:59Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Accident": 9,
+      "Incident": 1
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 10386
+  },
+  {
+    "file": "44459_report_into_whether_australian_big_brother_breached_online_c.txt",
+    "title": "Report into whether Australian Big Brother breached online content laws to be handed down today",
+    "url": "https://en.wikinews.org/wiki/Report_into_whether_Australian_Big_Brother_breached_online_content_laws_to_be_handed_down_today",
+    "published": "2014-03-16T16:13:21Z",
+    "entity_mentions": 10,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Incident": 10
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 2764
+  },
+  {
+    "file": "128239_washington_metro_collision_kills_nine_injures_many.txt",
+    "title": "Washington Metro collision kills nine, injures many",
+    "url": "https://en.wikinews.org/wiki/Washington_Metro_collision_kills_nine,_injures_many",
+    "published": "2024-12-19T05:09:21Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Accident": 4,
+      "Casualty": 1,
+      "Incident": 4
+    },
+    "distinct_entities_in_article": 3,
+    "char_count": 1728
+  },
+  {
+    "file": "151757_concorde_crash_trial_begins.txt",
+    "title": "Concorde crash trial begins",
+    "url": "https://en.wikinews.org/wiki/Concorde_crash_trial_begins",
+    "published": "2024-12-18T10:53:27Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Accident": 8,
+      "Incident": 1
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 6022
+  },
+  {
+    "file": "146388_uk_wikinews_shorts_december_23_2009.txt",
+    "title": "UK Wikinews Shorts: December 23, 2009",
+    "url": "https://en.wikinews.org/wiki/UK_Wikinews_Shorts:_December_23,_2009",
+    "published": "2024-12-21T05:57:03Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Accident": 4,
+      "Incident": 5
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 4562
+  },
+  {
+    "file": "63121_sydney_ferry_hits_ship_bridge.txt",
+    "title": "Sydney ferry hits ship, bridge",
+    "url": "https://en.wikinews.org/wiki/Sydney_ferry_hits_ship,_bridge",
+    "published": "2024-12-19T03:30:45Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Accident": 4,
+      "Incident": 5
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1912
+  },
+  {
+    "file": "143539_thirteen_dead_several_wounded_in_fort_hood_texas_shooting.txt",
+    "title": "Thirteen dead, several wounded in Fort Hood, Texas shooting",
+    "url": "https://en.wikinews.org/wiki/Thirteen_dead,_several_wounded_in_Fort_Hood,_Texas_shooting",
+    "published": "2024-12-19T03:45:11Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Incident": 9
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 11686
+  },
+  {
+    "file": "74857_ukraine_media_riddles_around_the_phosphorous_cloud.txt",
+    "title": "Ukraine: media riddles around the phosphorous cloud",
+    "url": "https://en.wikinews.org/wiki/Ukraine:_media_riddles_around_the_phosphorous_cloud",
+    "published": "2024-12-19T04:54:09Z",
+    "entity_mentions": 9,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Accident": 9
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 5430
+  },
+  {
+    "file": "221861_british_airport_closed_after_small_jet_transporting_transpla.txt",
+    "title": "British airport closed after small jet transporting transplant organ crashes",
+    "url": "https://en.wikinews.org/wiki/British_airport_closed_after_small_jet_transporting_transplant_organ_crashes",
+    "published": "2024-12-18T10:11:30Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Accident": 5,
+      "Casualty": 1,
+      "Incident": 2
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 3463
+  },
+  {
+    "file": "9334_chili_finger_incident.txt",
+    "title": "Chili Finger Incident",
+    "url": "https://en.wikinews.org/wiki/Chili_Finger_Incident",
+    "published": "2026-04-18T17:20:11Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Accident": 2,
+      "Incident": 6
+    },
+    "distinct_entities_in_article": 8,
+    "char_count": 8818
+  },
+  {
+    "file": "15956_four_small_explosions_strike_londons_transport_system.txt",
+    "title": "Four small explosions strike London's transport system",
+    "url": "https://en.wikinews.org/wiki/Four_small_explosions_strike_London%27s_transport_system",
+    "published": "2024-12-17T16:08:31Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Casualty": 3,
+      "Incident": 5
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 6824
+  },
+  {
+    "file": "1491471_india_and_pakistan_accuse_each_other_of_ceasefire_violation.txt",
+    "title": "India and Pakistan accuse each other of ceasefire violation",
+    "url": "https://en.wikinews.org/wiki/India_and_Pakistan_accuse_each_other_of_ceasefire_violation",
+    "published": "2024-12-18T12:57:54Z",
+    "entity_mentions": 8,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Incident": 8
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 2107
+  },
+  {
+    "file": "2990898_cargo_ship_collides_with_francis_scott_key_bridge_in_baltimo.txt",
+    "title": "Cargo ship collides with Francis Scott Key Bridge in Baltimore, Maryland",
+    "url": "https://en.wikinews.org/wiki/Cargo_ship_collides_with_Francis_Scott_Key_Bridge_in_Baltimore,_Maryland",
+    "published": "2024-12-18T10:35:45Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 3,
+    "matched_labels": {
+      "Accident": 1,
+      "Casualty": 1,
+      "Incident": 5
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 1731
+  },
+  {
+    "file": "144544_uk_lawyer_comments_on_court_case_against_boeing_over_london_.txt",
+    "title": "UK lawyer comments on court case against Boeing over London jet crash",
+    "url": "https://en.wikinews.org/wiki/UK_lawyer_comments_on_court_case_against_Boeing_over_London_jet_crash",
+    "published": "2024-12-19T04:27:16Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Accident": 6,
+      "Incident": 1
+    },
+    "distinct_entities_in_article": 10,
+    "char_count": 8367
+  },
+  {
+    "file": "121073_two_nuclear_submarines_collide_in_the_atlantic_ocean.txt",
+    "title": "Two nuclear submarines collide in the Atlantic Ocean",
+    "url": "https://en.wikinews.org/wiki/Two_nuclear_submarines_collide_in_the_Atlantic_Ocean",
+    "published": "2024-12-19T04:05:34Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Accident": 3,
+      "Incident": 4
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 13408
+  },
+  {
+    "file": "13860_coordinated_terrorist_attack_hits_london.txt",
+    "title": "Coordinated terrorist attack hits London",
+    "url": "https://en.wikinews.org/wiki/Coordinated_terrorist_attack_hits_London",
+    "published": "2024-12-17T16:04:28Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Casualty": 1,
+      "Incident": 6
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 11804
+  },
+  {
+    "file": "712065_outer_hebrides_collision_kills_postman.txt",
+    "title": "Outer Hebrides collision kills postman",
+    "url": "https://en.wikinews.org/wiki/Outer_Hebrides_collision_kills_postman",
+    "published": "2024-12-18T15:49:12Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Accident": 1,
+      "Incident": 6
+    },
+    "distinct_entities_in_article": 6,
+    "char_count": 1305
+  },
+  {
+    "file": "58773_europe_hit_by_storms_45_deaths_reported.txt",
+    "title": "Europe hit by storms, 45 deaths reported",
+    "url": "https://en.wikinews.org/wiki/Europe_hit_by_storms,_45_deaths_reported",
+    "published": "2024-12-18T11:33:31Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Casualty": 5,
+      "Incident": 2
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 5438
+  },
+  {
+    "file": "146536_deaths_in_philippines_ferry_accidents.txt",
+    "title": "Deaths in Philippines ferry accidents",
+    "url": "https://en.wikinews.org/wiki/Deaths_in_Philippines_ferry_accidents",
+    "published": "2024-12-18T11:10:16Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 2,
+    "matched_labels": {
+      "Accident": 4,
+      "Incident": 3
+    },
+    "distinct_entities_in_article": 4,
+    "char_count": 1076
+  },
+  {
+    "file": "2858439_police_warn_new_drone_owners_to_obey_law_after_disruption_at.txt",
+    "title": "Police warn new drone owners to obey law after disruption at UK's Gatwick Airport",
+    "url": "https://en.wikinews.org/wiki/Police_warn_new_drone_owners_to_obey_law_after_disruption_at_UK%27s_Gatwick_Airport",
+    "published": "2024-12-18T16:07:00Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Incident": 7
+    },
+    "distinct_entities_in_article": 9,
+    "char_count": 6335
+  },
+  {
+    "file": "5582_bulgarian_government_says_us_killed_bulgarian_soldier_in_fri.txt",
+    "title": "Bulgarian government says U.S. killed Bulgarian soldier in 'friendly fire' incident",
+    "url": "https://en.wikinews.org/wiki/Bulgarian_government_says_U.S._killed_Bulgarian_soldier_in_%27friendly_fire%27_incident",
+    "published": "2024-12-18T10:18:06Z",
+    "entity_mentions": 7,
+    "entity_distinct_labels": 1,
+    "matched_labels": {
+      "Incident": 7
+    },
+    "distinct_entities_in_article": 5,
+    "char_count": 3325
+  }
+]

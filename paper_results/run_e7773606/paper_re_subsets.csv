@@ -1,0 +1,65 @@
+subset,origin,pairs,positives,negatives,system,F1,positives_found,negatives_rejected
+one relation,all,671,514,157,Ontology only (no model),0.8675105485232067,1.0,0.0
+one relation,all,671,514,157,Type-pair prior (train),0.8078048780487805,0.8054474708171206,0.3821656050955414
+one relation,all,671,514,157,bert-base-cased (no constraint),0.780376650131951,0.8365758754863813,0.8980891719745223
+one relation,all,671,514,157,bert-base-cased (+ constraint),0.8668349781251697,0.8229571984435798,0.929936305732484
+one relation,all,671,514,157,roberta-base (no constraint),0.6978501839044647,0.8715953307392996,0.8301486199575372
+one relation,all,671,514,157,roberta-base (+ constraint),0.8546481175168831,0.7924773022049285,0.870488322717622
+one relation,all,671,514,157,deberta-v3-base (no constraint),0.6793682795698924,0.8994811932555123,0.9150743099787686
+one relation,all,671,514,157,deberta-v3-base (+ constraint),0.8547685070882842,0.8469520103761349,0.9490445859872612
+one relation,corpus,159,27,132,Ontology only (no model),0.2903225806451613,1.0,0.0
+one relation,corpus,159,27,132,Type-pair prior (train),0.3466666666666667,0.9629629629629629,0.26515151515151514
+one relation,corpus,159,27,132,bert-base-cased (no constraint),0.6872582261744823,0.7160493827160493,0.9419191919191919
+one relation,corpus,159,27,132,bert-base-cased (+ constraint),0.7863913954972199,0.7160493827160493,0.9797979797979798
+one relation,corpus,159,27,132,roberta-base (no constraint),0.6707717569786537,0.7283950617283951,0.9242424242424242
+one relation,corpus,159,27,132,roberta-base (+ constraint),0.781437908496732,0.7283950617283951,0.9722222222222223
+one relation,corpus,159,27,132,deberta-v3-base (no constraint),0.585034013605442,0.6666666666666666,0.8989898989898991
+one relation,corpus,159,27,132,deberta-v3-base (+ constraint),0.6785223740331091,0.6666666666666666,0.9393939393939394
+one relation,synthetic,512,487,25,Ontology only (no model),0.974974974974975,1.0,0.0
+one relation,synthetic,512,487,25,Type-pair prior (train),0.8868571428571429,0.7967145790554415,1.0
+one relation,synthetic,512,487,25,bert-base-cased (no constraint),0.785868307970155,0.8432580424366872,0.6666666666666666
+one relation,synthetic,512,487,25,bert-base-cased (+ constraint),0.8710685108297503,0.8288843258042435,0.6666666666666666
+one relation,synthetic,512,487,25,roberta-base (no constraint),0.6992751198840192,0.8795345653661876,0.3333333333333333
+one relation,synthetic,512,487,25,roberta-base (+ constraint),0.858699885152724,0.7960301163586584,0.3333333333333333
+one relation,synthetic,512,487,25,deberta-v3-base (no constraint),0.6853078543686216,0.9123887748117728,1.0
+one relation,synthetic,512,487,25,deberta-v3-base (+ constraint),0.8650119774310733,0.8569472963723476,1.0
+two or more,all,104,101,3,Ontology only (no model),0.0,0.0,1.0
+two or more,all,104,101,3,Type-pair prior (train),0.1375,0.5544554455445545,0.0
+two or more,all,104,101,3,bert-base-cased (no constraint),0.3758169934640523,1.0,0.3333333333333333
+two or more,all,104,101,3,bert-base-cased (+ constraint),0.3783348778227577,1.0,0.7777777777777777
+two or more,all,104,101,3,roberta-base (no constraint),0.6256878529376427,1.0,0.4444444444444444
+two or more,all,104,101,3,roberta-base (+ constraint),0.6272577996715928,1.0,0.6666666666666666
+two or more,all,104,101,3,deberta-v3-base (no constraint),0.7501456027955737,1.0,0.7777777777777777
+two or more,all,104,101,3,deberta-v3-base (+ constraint),0.7546050171519615,1.0,0.8888888888888888
+two or more,corpus,3,0,3,Ontology only (no model),0.0,,1.0
+two or more,corpus,3,0,3,Type-pair prior (train),0.0,,0.0
+two or more,corpus,3,0,3,bert-base-cased (no constraint),0.0,,0.3333333333333333
+two or more,corpus,3,0,3,bert-base-cased (+ constraint),0.0,,0.7777777777777777
+two or more,corpus,3,0,3,roberta-base (no constraint),0.0,,0.4444444444444444
+two or more,corpus,3,0,3,roberta-base (+ constraint),0.0,,0.6666666666666666
+two or more,corpus,3,0,3,deberta-v3-base (no constraint),0.0,,0.7777777777777777
+two or more,corpus,3,0,3,deberta-v3-base (+ constraint),0.0,,0.8888888888888888
+two or more,synthetic,101,101,0,Ontology only (no model),0.0,0.0,
+two or more,synthetic,101,101,0,Type-pair prior (train),0.14012738853503184,0.5544554455445545,
+two or more,synthetic,101,101,0,bert-base-cased (no constraint),0.3795379537953796,1.0,
+two or more,synthetic,101,101,0,bert-base-cased (+ constraint),0.3795379537953796,1.0,
+two or more,synthetic,101,101,0,roberta-base (no constraint),0.6303630363036303,1.0,
+two or more,synthetic,101,101,0,roberta-base (+ constraint),0.6303630363036303,1.0,
+two or more,synthetic,101,101,0,deberta-v3-base (no constraint),0.7524752475247526,1.0,
+two or more,synthetic,101,101,0,deberta-v3-base (+ constraint),0.7557755775577558,1.0,
+HAS_ROLE only,all,20,20,0,Ontology only (no model),0.0,0.0,
+HAS_ROLE only,all,20,20,0,Type-pair prior (train),0.0,0.0,
+HAS_ROLE only,all,20,20,0,bert-base-cased (no constraint),0.65,1.0,
+HAS_ROLE only,all,20,20,0,bert-base-cased (+ constraint),1.0,1.0,
+HAS_ROLE only,all,20,20,0,roberta-base (no constraint),0.47596442596442595,0.9333333333333332,
+HAS_ROLE only,all,20,20,0,roberta-base (+ constraint),0.6078936078936079,0.4833333333333334,
+HAS_ROLE only,all,20,20,0,deberta-v3-base (no constraint),0.09999999999999999,0.7333333333333334,
+HAS_ROLE only,all,20,20,0,deberta-v3-base (+ constraint),0.65684899485741,0.5666666666666667,
+HAS_ROLE only,synthetic,20,20,0,Ontology only (no model),0.0,0.0,
+HAS_ROLE only,synthetic,20,20,0,Type-pair prior (train),0.0,0.0,
+HAS_ROLE only,synthetic,20,20,0,bert-base-cased (no constraint),0.65,1.0,
+HAS_ROLE only,synthetic,20,20,0,bert-base-cased (+ constraint),1.0,1.0,
+HAS_ROLE only,synthetic,20,20,0,roberta-base (no constraint),0.47596442596442595,0.9333333333333332,
+HAS_ROLE only,synthetic,20,20,0,roberta-base (+ constraint),0.6078936078936079,0.4833333333333334,
+HAS_ROLE only,synthetic,20,20,0,deberta-v3-base (no constraint),0.09999999999999999,0.7333333333333334,
+HAS_ROLE only,synthetic,20,20,0,deberta-v3-base (+ constraint),0.65684899485741,0.5666666666666667,
